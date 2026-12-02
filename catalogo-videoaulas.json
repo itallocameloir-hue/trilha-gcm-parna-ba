@@ -2036,23 +2036,44 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "DIREITOS INDIVIDUAIS E COLETIVOS - Resumo do Art. 5º da Constituição | Direito Constitucional",
           "id": "F9Yq-Rxkkfc",
           "url": "https://www.youtube.com/watch?v=F9Yq-Rxkkfc",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "DIREITOS INDIVIDUAIS E COLETIVOS - Resumo do Art. 5º da Constituição | Direito Constitucional",
+            "checkedOn": "2026-12-02"
+          },
+          "test": {
+            "resultado": "Player pronto; avanço da aula não confirmado."
+          }
         },
         {
           "title": "VIDEOAULA ARTIGO 5: tudo que cai na sua prova!",
           "id": "T9tj2bVwQlA",
           "url": "https://www.youtube.com/watch?v=T9tj2bVwQlA",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "VIDEOAULA ARTIGO 5: tudo que cai na sua prova!",
+            "checkedOn": "2026-12-02"
+          },
+          "test": {
+            "resultado": "Player pronto; avanço da aula não confirmado."
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "VIhjN01LfX8",
+        "url": "https://www.youtube.com/watch?v=VIhjN01LfX8",
+        "title": "Aula de Resolução de Questões sobre Remédios Constitucionais | Prof. Marcílio Ferreira",
+        "validated": true,
+        "note": "Questões de remédios constitucionais. Complete o estudo com os incisos do art. 5º sobre prisão e direitos da pessoa presa."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2070,13 +2091,21 @@
           "title": "Direitos Sociais - Direito Constitucional",
           "id": "vB7DbaJ0EKA",
           "url": "https://www.youtube.com/watch?v=vB7DbaJ0EKA",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Sociais - Direito Constitucional",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Das Disposições Constitucionais Gerais - Direito Constitucional",
           "id": "NyVvzbKaq44",
           "url": "https://www.youtube.com/watch?v=NyVvzbKaq44",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Das Disposições Constitucionais Gerais - Direito Constitucional",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2098,13 +2127,21 @@
           "title": "Das Disposições Constitucionais Gerais - Direito Constitucional",
           "id": "NyVvzbKaq44",
           "url": "https://www.youtube.com/watch?v=NyVvzbKaq44",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Das Disposições Constitucionais Gerais - Direito Constitucional",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Advocacia e Defensoria Pública - Direito Constitucional",
           "id": "7MGrrJ77POw",
           "url": "https://www.youtube.com/watch?v=7MGrrJ77POw",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Advocacia e Defensoria Pública - Direito Constitucional",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2126,7 +2163,11 @@
           "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
           "id": "rZl2qewcJJ0",
           "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "04.01. Aula de Organização político-administrativa (Direito Constitucional) arts. 18 e 19 da CF/1988",
@@ -2164,13 +2205,21 @@
           "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
           "id": "rZl2qewcJJ0",
           "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "CONSTITUCIONAL: Organização Político-Administrativa (Aula 06)",
           "id": "Tj_FBkxFT8I",
           "url": "https://www.youtube.com/watch?v=Tj_FBkxFT8I",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CONSTITUCIONAL: Organização Político-Administrativa (Aula 06)",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2203,7 +2252,11 @@
           "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
           "id": "rZl2qewcJJ0",
           "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2226,7 +2279,7 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "🟢 ADMINISTRAÇÃO PÚBLICA (art. 37 da CF) | Direito Constitucional para Concursos | Aula 33",
@@ -2247,7 +2300,14 @@
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "1j_dmLi84g0",
+        "url": "https://www.youtube.com/watch?v=1j_dmLi84g0",
+        "title": "📚 AULA 01 – PRINCÍPIOS DA ADMINISTRAÇÃO PÚBLICA | Direito Administrativo",
+        "validated": true,
+        "note": "Princípios da Administração Pública. Acompanhe a aula com a leitura do caput do art. 37."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2276,7 +2336,11 @@
           "title": "constituição federal de 1988: administração pública (arts. 37 ao 41).",
           "id": "1zWiQ4YqKw0",
           "url": "https://www.youtube.com/watch?v=1zWiQ4YqKw0",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Constituição Federal (Arts. 37 ao 41): Administração Pública Esquematizada + Questões | Concursos",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2316,7 +2380,11 @@
           "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
           "id": "PA3DTS8mnfQ",
           "url": "https://www.youtube.com/watch?v=PA3DTS8mnfQ",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2338,13 +2406,21 @@
           "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
           "id": "PA3DTS8mnfQ",
           "url": "https://www.youtube.com/watch?v=PA3DTS8mnfQ",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "DIREITO CONSTITUCIONAL - SEGURANÇA PÚBLICA (ARTIGO 144 CF/88)",
           "id": "6qQTetMXmVE",
           "url": "https://www.youtube.com/watch?v=6qQTetMXmVE",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "DIREITO CONSTITUCIONAL - SEGURANÇA PÚBLICA (ARTIGO 144 CF/88)",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2400,13 +2476,21 @@
           "title": "🟢 Direitos Individuais e Coletivos | Direito Constitucional para Concursos | Aula 11",
           "id": "xbPyVJkRoAs",
           "url": "https://www.youtube.com/watch?v=xbPyVJkRoAs",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🟢 Direitos Individuais e Coletivos | Direito Constitucional para Concursos | Aula 11",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "🟢 Direitos Individuais e Coletivos (parte 2) | Direito Constitucional para Concursos | Aula 12",
           "id": "aDt4YZ4MbP4",
           "url": "https://www.youtube.com/watch?v=aDt4YZ4MbP4",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🟢 Direitos Individuais e Coletivos (parte 2) | Direito Constitucional para Concursos | Aula 12",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2422,23 +2506,38 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "🟢 Municípios e Distrito Federal | Direito Constitucional para Concursos | Aula 31",
           "id": "X7ICwETn95c",
           "url": "https://www.youtube.com/watch?v=X7ICwETn95c",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🟢 MUNICÍPIOS (arts. 29 a 31) | Direito Constitucional para Concursos | Aula 31",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
           "id": "rZl2qewcJJ0",
           "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "X7ICwETn95c",
+        "url": "https://www.youtube.com/watch?v=X7ICwETn95c",
+        "title": "🟢 Municípios e Distrito Federal | Direito Constitucional para Concursos | Aula 31",
+        "validated": true,
+        "note": "Revisão sobre municípios. Priorize as competências municipais e os arts. 29 a 31."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2450,17 +2549,28 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "Advocacia e Defensoria Pública - Direito Constitucional",
           "id": "7MGrrJ77POw",
           "url": "https://www.youtube.com/watch?v=7MGrrJ77POw",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Advocacia e Defensoria Pública - Direito Constitucional",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "NxnkMqr0ZfM",
+        "url": "https://www.youtube.com/watch?v=NxnkMqr0ZfM",
+        "title": "CF 88 – ARTIGOS 37 A 41 | Administração Pública e Servidores",
+        "validated": true,
+        "note": "Revisão dos arts. 37 a 41. O art. 144 permanece no roteiro de leitura."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2478,13 +2588,21 @@
           "title": "CONCURSO GCM SP 2026 | Questões Comentadas da Constituição Federal!",
           "id": "MVRUqC4mIKE",
           "url": "https://www.youtube.com/watch?v=MVRUqC4mIKE",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CONCURSO GCM SP 2026 | Questões Comentadas da Constituição Federal!",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "🟢 Conceito e Classificação da Constituição | Direito Constitucional para Concursos | Aula 01",
           "id": "pm6ajcFagPM",
           "url": "https://www.youtube.com/watch?v=pm6ajcFagPM",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🟢 Conceito e Classificação da Constituição | Direito Constitucional para Concursos | Aula 01",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2506,13 +2624,21 @@
           "title": "🟢 Exercícios de revisão da matéria toda | Direito Constitucional para Concursos | Aula 10",
           "id": "9ADPbbdJizY",
           "url": "https://www.youtube.com/watch?v=9ADPbbdJizY",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🟢 Exercícios de revisão da matéria toda | Direito Constitucional para Concursos | Aula 10",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Concurso Nacional Unificado - Aula de Direito Constitucional: Normas programáticas",
           "id": "xPYTufgCEls",
           "url": "https://www.youtube.com/watch?v=xPYTufgCEls",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Concurso Nacional Unificado - Aula de Direito Constitucional: Normas programáticas",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2568,7 +2694,11 @@
           "title": "Direito Administrativo para Concursos | Aula 01: Introdução, Fontes e Princípios Fundamentais",
           "id": "0zfRw4BUZ64",
           "url": "https://www.youtube.com/watch?v=0zfRw4BUZ64",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direito Administrativo para Concursos | Aula 01: Introdução, Fontes e Princípios Fundamentais",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "📚 AULA 01 – PRINCÍPIOS DA ADMINISTRAÇÃO PÚBLICA | Direito Administrativo",
@@ -2632,7 +2762,7 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "Direito Administrativo para Concursos | Aula 03: Poderes Administrativos e Poder de Polícia",
@@ -2649,11 +2779,22 @@
           "title": "PODERES DA ADMINISTRAÇÃO PÚBLICA (Aula Completa) | Poderes Administrativos + Questões de Concursos",
           "id": "H1m99HrzyFc",
           "url": "https://www.youtube.com/watch?v=H1m99HrzyFc",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "PODERES DA ADMINISTRAÇÃO PÚBLICA (Aula Completa) | Poderes Administrativos + Questões de Concursos",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "DwEVDNltS_g",
+        "url": "https://www.youtube.com/watch?v=DwEVDNltS_g",
+        "title": "PODERES ADMINISTRATIVOS - Poder Hierárquico, Disciplinar, Regulamentar e de Polícia",
+        "validated": true,
+        "note": "A aula apresenta os poderes administrativos. Priorize o trecho sobre poder de polícia e complemente o ciclo e os limites pelo roteiro."
+      }
     },
     {
       "subject": "Administrativo",
@@ -2671,7 +2812,11 @@
           "title": "Ato Administrativo Vinculado x Discricionário | Direito Administrativo para Concursos",
           "id": "jbyo6fMRQ8w",
           "url": "https://www.youtube.com/watch?v=jbyo6fMRQ8w",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Ato Administrativo Vinculado x Discricionário | Direito Administrativo para Concursos",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2693,13 +2838,21 @@
           "title": "🔴 Atributos do Ato Administrativo | Direito Administrativo para Concursos | Aula 14",
           "id": "U1939ykaugY",
           "url": "https://www.youtube.com/watch?v=U1939ykaugY",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🔴 Atributos do Ato Administrativo | Direito Administrativo para Concursos | Aula 14",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "🔴 Atributos do Ato Administrativo (continuação + exercícios) | Dir. Adm. para Concursos | Aula 16",
           "id": "q2iDELIY1LQ",
           "url": "https://www.youtube.com/watch?v=q2iDELIY1LQ",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🔴 Atributos do Ato Administrativo (continuação + exercícios) | Dir. Adm. para Concursos | Aula 16",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2775,7 +2928,11 @@
           "title": "Concessão, Permissão e Autorização Entenda as Diferenças (parte 1)",
           "id": "P_AUYPbM9uY",
           "url": "https://www.youtube.com/watch?v=P_AUYPbM9uY",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Concessão, Permissão e Autorização Entenda as Diferenças (parte 1)",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2797,13 +2954,21 @@
           "title": "Direito Administrativo Você Precisa Saber: Utilização de bens públicos",
           "id": "BtUs436pwA4",
           "url": "https://www.youtube.com/watch?v=BtUs436pwA4",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direito Administrativo Você Precisa Saber: Utilização de bens públicos",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "09.01.03. Aula de Afetação e Desafetação de Bens Públicos (Direito Administrativo)",
           "id": "Nh64nJkTm0E",
           "url": "https://www.youtube.com/watch?v=Nh64nJkTm0E",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "09.01.03. Aula de Afetação e Desafetação de Bens Públicos (Direito Administrativo)",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2825,13 +2990,21 @@
           "title": "REGIME JURÍDICO ADMINISTRATIVO: APRENDA DE VEZ! | AULA COMPLETA PARA CONCURSOS",
           "id": "iVF6pBGxsOw",
           "url": "https://www.youtube.com/watch?v=iVF6pBGxsOw",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "REGIME JURÍDICO ADMINISTRATIVO: APRENDA DE VEZ! | AULA COMPLETA PARA CONCURSOS",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Direito Administrativo Você Precisa Saber: Utilização de bens públicos",
           "id": "BtUs436pwA4",
           "url": "https://www.youtube.com/watch?v=BtUs436pwA4",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direito Administrativo Você Precisa Saber: Utilização de bens públicos",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2864,7 +3037,11 @@
           "title": "1 Direito Administrativo para Concursos - Tudo sobre Responsabilidade Civil do Estado",
           "id": "SIqOIZz4f1s",
           "url": "https://www.youtube.com/watch?v=SIqOIZz4f1s",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "1 Direito Administrativo para Concursos - Tudo sobre Responsabilidade Civil do Estado",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2893,13 +3070,21 @@
           "title": "Direito Administrativo Você Precisa Saber:⁠Ações regressivas na responsabilidade civil do Estado",
           "id": "rCaNZBYKx7o",
           "url": "https://www.youtube.com/watch?v=rCaNZBYKx7o",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direito Administrativo Você Precisa Saber:⁠Ações regressivas na responsabilidade civil do Estado",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Responsabilidade Civil do Estado -Excludentes/Atenuantes parte 2- Aula 144 -Tanaka-D Administrativo",
           "id": "zBa4RJwDcmA",
           "url": "https://www.youtube.com/watch?v=zBa4RJwDcmA",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Responsabilidade Civil do Estado -Excludentes/Atenuantes parte 2- Aula 144 -Tanaka-D Administrativo",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2921,13 +3106,21 @@
           "title": "🔴 Revisão Completa + exercícios | Direito Administrativo para Concursos | Aula 09",
           "id": "do1lmuSdUog",
           "url": "https://www.youtube.com/watch?v=do1lmuSdUog",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🔴 Revisão Completa + exercícios | Direito Administrativo para Concursos | Aula 09",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Direito Administrativo para concursos: princípios e conceitos gerais",
           "id": "bUTLeUVV-CU",
           "url": "https://www.youtube.com/watch?v=bUTLeUVV-CU",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direito Administrativo para concursos: princípios e conceitos gerais",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2949,13 +3142,21 @@
           "title": "🔴 Atributos do Ato Administrativo | Direito Administrativo para Concursos | Aula 14",
           "id": "U1939ykaugY",
           "url": "https://www.youtube.com/watch?v=U1939ykaugY",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🔴 Atributos do Ato Administrativo | Direito Administrativo para Concursos | Aula 14",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Direitos e Deveres Individuais e Coletivos - Direito Constitucional - Parte 4",
           "id": "rK6bJjMdiTU",
           "url": "https://www.youtube.com/watch?v=rK6bJjMdiTU",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos e Deveres Individuais e Coletivos - Direito Constitucional - Parte 4",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2977,13 +3178,21 @@
           "title": "Princípios dos Serviços Públicos - Curso de Direito Administrativo",
           "id": "lQHpKIQplGU",
           "url": "https://www.youtube.com/watch?v=lQHpKIQplGU",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Princípios dos Serviços Públicos - Curso de Direito Administrativo",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "12.01.09. Aula Do Recurso Administrativo e da Revisão (Direito Administrativo) - Parte 1",
           "id": "jOfDEEhgBME",
           "url": "https://www.youtube.com/watch?v=jOfDEEhgBME",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "12.01.09. Aula Do Recurso Administrativo e da Revisão (Direito Administrativo) - Parte 1",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -2999,23 +3208,38 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "Direito Administrativo para Concursos | Aula 03: Poderes Administrativos e Poder de Polícia",
           "id": "jnY2o_1oeug",
           "url": "https://www.youtube.com/watch?v=jnY2o_1oeug",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direito Administrativo para Concursos | Aula 03: Poderes Administrativos e Poder de Polícia",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "🔴 Revisão de Exercícios (Poderes Administrativos) | Direito Administrativo para Concursos | Aula 05",
           "id": "jC9go6ybOKI",
           "url": "https://www.youtube.com/watch?v=jC9go6ybOKI",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🔴 Revisão de Exercícios (Poderes Administrativos) | Direito Administrativo para Concursos | Aula 05",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "DwEVDNltS_g",
+        "url": "https://www.youtube.com/watch?v=DwEVDNltS_g",
+        "title": "PODERES ADMINISTRATIVOS - Poder Hierárquico, Disciplinar, Regulamentar e de Polícia",
+        "validated": true,
+        "note": "Revisão de poderes administrativos, incluindo poder de polícia. Atos e responsabilidade permanecem no roteiro de revisão."
+      }
     },
     {
       "subject": "Administrativo",
@@ -3033,13 +3257,21 @@
           "title": "SUPER REVISÃO DE VÉSPERA - PF ADMINISTRATIVO",
           "id": "LdD2jEqXyYI",
           "url": "https://www.youtube.com/watch?v=LdD2jEqXyYI",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "SUPER REVISÃO DE VÉSPERA - PF ADMINISTRATIVO",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "🔴 Exercícios sobre Ato Administrativo (revisão geral) | Dir. Administrativo para Concursos | Aula 17",
           "id": "GDjXwrz2pzE",
           "url": "https://www.youtube.com/watch?v=GDjXwrz2pzE",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "🔴 Exercícios sobre Ato Administrativo (revisão geral) | Dir. Administrativo para Concursos | Aula 17",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3078,13 +3310,21 @@
           "title": "DUDH (ART. 1 AO 10) | AULA RESUMO PARA CONCURSOS",
           "id": "Ode4Edj8SlQ",
           "url": "https://www.youtube.com/watch?v=Ode4Edj8SlQ",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "DUDH (ART. 1 AO 10) | AULA RESUMO PARA CONCURSOS",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Direitos de IGUALDADE e NÃO DISCRIMINAÇÃO - Combate ao Racismo e Proteção das Minorias | D. Humanos",
           "id": "pbZyWVIurIE",
           "url": "https://www.youtube.com/watch?v=pbZyWVIurIE",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos de IGUALDADE e NÃO DISCRIMINAÇÃO - Combate ao Racismo e Proteção das Minorias | D. Humanos",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3144,7 +3384,11 @@
           "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
           "id": "5xJDPDdf4oo",
           "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3184,7 +3428,11 @@
           "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
           "id": "5xJDPDdf4oo",
           "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3206,13 +3454,21 @@
           "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
           "id": "qAw2pzaQdGg",
           "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
           "id": "5xJDPDdf4oo",
           "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3234,13 +3490,21 @@
           "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
           "id": "8LEPdVizEmg",
           "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "GMA 2026 | DIREITOS HUMANOS – REVISÃO POR QUESTÕES | AULA GRATUITA",
           "id": "MV456eTSZzs",
           "url": "https://www.youtube.com/watch?v=MV456eTSZzs",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "GMA 2026 | DIREITOS HUMANOS – REVISÃO POR QUESTÕES | AULA GRATUITA",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3262,13 +3526,21 @@
           "title": "Prisão em Flagrante: espécies (arts. 301 e 302 do CPP)",
           "id": "dnFWpSW1ryU",
           "url": "https://www.youtube.com/watch?v=dnFWpSW1ryU",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Prisão em Flagrante: espécies (arts. 301 e 302 do CPP)",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Prisão em Flagrante (Arts. 301/310 do CPP) - Live #006 Concurso Polícia Civil",
           "id": "6XQ_MbsWd40",
           "url": "https://www.youtube.com/watch?v=6XQ_MbsWd40",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Prisão em Flagrante (Arts. 301/310 do CPP) - Live #006 Concurso Polícia Civil",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3290,13 +3562,21 @@
           "title": "CÓDIGO DE PROCESSO PENAL (CPP) | ARTIGOS 301 AO 310-A",
           "id": "IY7_2o5zxJc",
           "url": "https://www.youtube.com/watch?v=IY7_2o5zxJc",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CÓDIGO DE PROCESSO PENAL (CPP) | ARTIGOS 301 AO 310-A",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Prisão em Flagrante (Arts. 301/310 do CPP) - Live #006 Concurso Polícia Civil",
           "id": "6XQ_MbsWd40",
           "url": "https://www.youtube.com/watch?v=6XQ_MbsWd40",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Prisão em Flagrante (Arts. 301/310 do CPP) - Live #006 Concurso Polícia Civil",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3318,13 +3598,21 @@
           "title": "DicasDSO - Processo Penal -  Flagrante: Esperado e Preparado - Com Juliano Yamakawa",
           "id": "9fDNEN_WYek",
           "url": "https://www.youtube.com/watch?v=9fDNEN_WYek",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "DicasDSO - Processo Penal -  Flagrante: Esperado e Preparado - Com Juliano Yamakawa",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Bate Papo com Milena Sapienza - Aula de Direito Penal: Flagrante preparado x Flagrante esperado",
           "id": "FIsqIEjD90E",
           "url": "https://www.youtube.com/watch?v=FIsqIEjD90E",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Bate Papo com Milena Sapienza - Aula de Direito Penal: Flagrante preparado x Flagrante esperado",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3346,13 +3634,21 @@
           "title": "CÓDIGO DE PROCESSO PENAL (CPP) | ARTIGOS 240 AO 250",
           "id": "Dwro0d-Wmag",
           "url": "https://www.youtube.com/watch?v=Dwro0d-Wmag",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CÓDIGO DE PROCESSO PENAL (CPP) | ARTIGOS 240 AO 250",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "CPP: Arts. 240 a 250 - Da busca e apreensão em processos penais",
           "id": "08m7HDMYBQQ",
           "url": "https://www.youtube.com/watch?v=08m7HDMYBQQ",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "CPP: Arts. 240 a 250 - Da busca e apreensão em processos penais",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3374,13 +3670,21 @@
           "title": "AULA 02: Fundada Suspeita - Não pode na Busca Veicular",
           "id": "3D0PI_AnV9A",
           "url": "https://www.youtube.com/watch?v=3D0PI_AnV9A",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "AULA 02: Fundada Suspeita - Não pode na Busca Veicular",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "AULA 05: Fundada Suspeita - Não pode na entrada em Domicílio",
           "id": "oP5cb2Ud6xc",
           "url": "https://www.youtube.com/watch?v=oP5cb2Ud6xc",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "AULA 05: Fundada Suspeita - Não pode na entrada em Domicílio",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3402,7 +3706,11 @@
           "title": "Aula 14 - Direitos e Deveres Individuais e Coletivos | Parte 2",
           "id": "eY6bzpBgIuU",
           "url": "https://www.youtube.com/watch?v=eY6bzpBgIuU",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Aula 14 - Direitos e Deveres Individuais e Coletivos | Parte 2",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3424,13 +3732,21 @@
           "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
           "id": "8LEPdVizEmg",
           "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
           "id": "5xJDPDdf4oo",
           "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3452,13 +3768,21 @@
           "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
           "id": "qAw2pzaQdGg",
           "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "TURMA DE QUESTÕES - Regras de Mandela - Direitos Humanos para o  Concurso Público da PPCE",
           "id": "YIyRvl4aPZU",
           "url": "https://www.youtube.com/watch?v=YIyRvl4aPZU",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "TURMA DE QUESTÕES - Regras de Mandela - Direitos Humanos para o  Concurso Público da PPCE",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3480,13 +3804,21 @@
           "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
           "id": "8LEPdVizEmg",
           "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+            "checkedOn": "2026-12-02"
+          }
         },
         {
           "title": "#1 - O que é a audiência de custódia?",
           "id": "TnRkl3oEqg4",
           "url": "https://www.youtube.com/watch?v=TnRkl3oEqg4",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "#1 - O que é a audiência de custódia?",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3518,7 +3850,11 @@
           "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
           "id": "8LEPdVizEmg",
           "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -3546,7 +3882,11 @@
           "title": "ECA ATUALIZADO: Estatuto da Criança e do adolescente | Eca para Concursos",
           "id": "gIXZ1YFTOJY",
           "url": "https://www.youtube.com/watch?v=gIXZ1YFTOJY",
-          "status": "a triar"
+          "status": "a triar",
+          "embedMetadata": {
+            "title": "ECA ATUALIZADO: Estatuto da Criança e do adolescente | Eca para Concursos",
+            "checkedOn": "2026-12-02"
+          }
         }
       ],
       "batch": 2,
@@ -5781,7 +6121,7 @@
     "batch": 2,
     "firstUnresolvedBlock": "21-1",
     "firstUnresolvedTopic": "Art. 5º: prisão, direitos do preso e remédios constitucionais",
-    "action": "Triar as candidatas F9Yq-Rxkkfc e T9tj2bVwQlA e confirmar a reprodução no player. Depois, seguir pelos demais registros do lote 2 sem teste ou com cobertura parcial.",
+    "action": "Completar o bloco 21-1 com aula de prisão e direitos da pessoa presa. Em seguida, priorizar direitos sociais e nacionalidade. Metadados de incorporação não confirmam reprodução.",
     "research": "Busca inicial registrada para todos os lotes. Resultados da busca exigem triagem didática e reprodução confirmada antes do cadastro.",
     "deferred": {
       "batch": 1,
