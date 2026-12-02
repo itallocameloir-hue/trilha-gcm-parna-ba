@@ -56,15 +56,49 @@
           "id": "7j9mHufvbAc",
           "url": "https://www.youtube.com/watch?v=7j9mHufvbAc",
           "status": "a triar"
+        },
+        {
+          "id": "g5YqlT-42kQ",
+          "title": "SNT — disposições gerais",
+          "url": "https://www.youtube.com/watch?v=g5YqlT-42kQ",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 2385
+          }
+        },
+        {
+          "id": "uhD2MpEU1i8",
+          "title": "CONTRAN — arts. 9º a 13",
+          "url": "https://www.youtube.com/watch?v=uhD2MpEU1i8",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 2977
+          }
         }
       ],
       "video": {
         "id": "0k3YR14dABs",
         "url": "https://www.youtube.com/watch?v=0k3YR14dABs",
-        "note": "A aula cobre os arts. 7º a 11. Consulte o CTB no roteiro para completar a leitura dos arts. 5º, 6º, 12 e 13."
+        "note": "As aulas complementares abordam as disposições gerais do SNT e o CONTRAN. Confira a redação vigente dos arts. 5º a 13 no CTB do roteiro."
       },
       "batch": 1,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "supplements": [
+        {
+          "id": "g5YqlT-42kQ",
+          "title": "SNT — disposições gerais",
+          "url": "https://www.youtube.com/watch?v=g5YqlT-42kQ",
+          "validated": true
+        },
+        {
+          "id": "uhD2MpEU1i8",
+          "title": "CONTRAN — arts. 9º a 13",
+          "url": "https://www.youtube.com/watch?v=uhD2MpEU1i8",
+          "validated": true
+        }
+      ]
     },
     {
       "subject": "Trânsito",
@@ -81,7 +115,7 @@
           "shift": "manhã"
         }
       ],
-      "status": "parcial",
+      "status": "publicado",
       "candidates": [
         {
           "title": "CTB - CONTRANDIFE | CETRAN | Art 14 ao 15 - aula 06/119 - Luiz Antônio de Carvalho",
@@ -93,16 +127,28 @@
           "title": "CTB - JARI | | Art 16 e 17 - aula 07/119 - Luiz Antônio de Carvalho",
           "id": "eyhsmGEwOpM",
           "url": "https://www.youtube.com/watch?v=eyhsmGEwOpM",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1172
+          }
         }
       ],
       "video": {
         "id": "O-N-t1mc8dg",
         "url": "https://www.youtube.com/watch?v=O-N-t1mc8dg",
-        "note": "A aula trata de CETRAN e CONTRANDIFE. Para JARI, leia os arts. 16 e 17 do CTB no roteiro."
+        "note": "A aula principal aborda CETRAN e CONTRANDIFE. Selecione a aula complementar para estudar a JARI."
       },
       "batch": 1,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "supplements": [
+        {
+          "id": "eyhsmGEwOpM",
+          "title": "JARI — arts. 16 e 17",
+          "url": "https://www.youtube.com/watch?v=eyhsmGEwOpM",
+          "validated": true
+        }
+      ]
     },
     {
       "subject": "Trânsito",
@@ -178,7 +224,7 @@
           "shift": "manhã"
         }
       ],
-      "status": "parcial",
+      "status": "publicado",
       "candidates": [
         {
           "title": "Aula 23 - CTB -  Pedestres e Condutores Não Motorizados",
@@ -191,15 +237,33 @@
           "id": "v39Z9BRMhxE",
           "url": "https://www.youtube.com/watch?v=v39Z9BRMhxE",
           "status": "já publicado"
+        },
+        {
+          "id": "saPl9zjcgoU",
+          "title": "Educação para o trânsito — arts. 74 a 79",
+          "url": "https://www.youtube.com/watch?v=saPl9zjcgoU",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 2372
+          }
         }
       ],
       "video": {
         "id": "v39Z9BRMhxE",
         "url": "https://www.youtube.com/watch?v=v39Z9BRMhxE",
-        "note": "A aula aborda pedestres e veículos não motorizados. Complemente educação para o trânsito com os arts. 74 a 79 do CTB."
+        "note": "A aula principal aborda pedestres e veículos não motorizados. A aula complementar trata da educação para o trânsito."
       },
       "batch": 1,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "supplements": [
+        {
+          "id": "saPl9zjcgoU",
+          "title": "Educação para o trânsito — arts. 74 a 79",
+          "url": "https://www.youtube.com/watch?v=saPl9zjcgoU",
+          "validated": true
+        }
+      ]
     },
     {
       "subject": "Trânsito",
@@ -216,7 +280,7 @@
           "shift": "manhã"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "CFC Virtual - Aula 02 - Sinalização de Trânsito: Tipos, Hierarquia e Regras do CTB 🚦",
@@ -237,10 +301,26 @@
             "resultado": "inconclusivo",
             "observacao": "reprodução após anúncios inconclusiva"
           }
+        },
+        {
+          "id": "_28UiUxOOIk",
+          "title": "Sinalização de trânsito — arts. 80 a 90",
+          "url": "https://www.youtube.com/watch?v=_28UiUxOOIk",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1396
+          }
         }
       ],
       "batch": 1,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "_28UiUxOOIk",
+        "title": "Sinalização de trânsito — arts. 80 a 90",
+        "url": "https://www.youtube.com/watch?v=_28UiUxOOIk",
+        "validated": true
+      }
     },
     {
       "subject": "Trânsito",
@@ -5571,8 +5651,8 @@
   "resume": {
     "batch": 1,
     "firstUnresolvedBlock": "8-0",
-    "firstUnresolvedTopic": "SNT: composição, finalidade e órgãos; arts. 5º a 13",
-    "action": "Procurar aula que cubra os arts. 5º e 6º, 12 e 13, ou substituta que cubra todo o intervalo. Depois continuar a triagem dos assuntos pendentes do lote 1.",
+    "firstUnresolvedTopic": "Sistema Nacional de Trânsito",
+    "action": "Conferir a redação vigente dos arts. 5º a 13 nas aulas complementares do SNT. Em seguida, validar alternativas para competências municipais no bloco 22-0.",
     "research": "Busca inicial registrada para todos os lotes. Resultados da busca exigem triagem didática e reprodução confirmada antes do cadastro."
   }
 }
