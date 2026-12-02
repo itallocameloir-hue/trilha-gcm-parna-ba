@@ -2120,7 +2120,7 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
@@ -2132,11 +2132,21 @@
           "title": "04.01. Aula de Organização político-administrativa (Direito Constitucional) arts. 18 e 19 da CF/1988",
           "id": "j4Yxx1dOZTk",
           "url": "https://www.youtube.com/watch?v=j4Yxx1dOZTk",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1691
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "j4Yxx1dOZTk",
+        "url": "https://www.youtube.com/watch?v=j4Yxx1dOZTk",
+        "title": "04.01. Aula de Organização político-administrativa (Direito Constitucional) arts. 18 e 19 da CF/1988",
+        "validated": true
+      }
     },
     {
       "subject": "Constitucional",
@@ -2176,13 +2186,18 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "🟢 Municípios e Distrito Federal | Direito Constitucional para Concursos | Aula 31",
           "id": "X7ICwETn95c",
           "url": "https://www.youtube.com/watch?v=X7ICwETn95c",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 3163,
+            "observacao": "A aula também abrange o Distrito Federal. Neste bloco, priorize o trecho sobre Municípios e confira os arts. 29 a 31 no roteiro."
+          }
         },
         {
           "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
@@ -2192,7 +2207,14 @@
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "X7ICwETn95c",
+        "url": "https://www.youtube.com/watch?v=X7ICwETn95c",
+        "title": "🟢 Municípios e Distrito Federal | Direito Constitucional para Concursos | Aula 31",
+        "validated": true,
+        "note": "A aula também abrange o Distrito Federal. Neste bloco, priorize o trecho sobre Municípios e confira os arts. 29 a 31 no roteiro."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2210,7 +2232,12 @@
           "title": "🟢 ADMINISTRAÇÃO PÚBLICA (art. 37 da CF) | Direito Constitucional para Concursos | Aula 33",
           "id": "cNs3PX0zpns",
           "url": "https://www.youtube.com/watch?v=cNs3PX0zpns",
-          "status": "a triar"
+          "status": "alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 4459,
+            "observacao": "74 min. Buscar recorte do caput e dos princípios."
+          }
         },
         {
           "title": "🟢 ADMINISTRAÇÃO PÚBLICA: art. 37 (parte 2) | Direito Constitucional para Concursos | Aula 35",
@@ -2232,13 +2259,18 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "CF 88 – ARTIGOS 37 A 41 | Administração Pública e Servidores",
           "id": "NxnkMqr0ZfM",
           "url": "https://www.youtube.com/watch?v=NxnkMqr0ZfM",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 377,
+            "observacao": "Revisão breve dos arts. 37 a 41. Falta aprofundar concurso, acumulação e estabilidade."
+          }
         },
         {
           "title": "constituição federal de 1988: administração pública (arts. 37 ao 41).",
@@ -2248,7 +2280,14 @@
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "NxnkMqr0ZfM",
+        "url": "https://www.youtube.com/watch?v=NxnkMqr0ZfM",
+        "title": "CF 88 – ARTIGOS 37 A 41 | Administração Pública e Servidores",
+        "validated": true,
+        "note": "Revisão breve dos arts. 37 a 41. Falta aprofundar concurso, acumulação e estabilidade."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2266,7 +2305,12 @@
           "title": "GCM GUARULHOS 2026 | Dia 01 Aula 01 - Constituição Federal: Arts. 5º, 6º e 144",
           "id": "2V_OYgO5zp0",
           "url": "https://www.youtube.com/watch?v=2V_OYgO5zp0",
-          "status": "a triar"
+          "status": "alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 3336,
+            "observacao": "56 min sobre três artigos. Verificar capítulo sobre o art. 144, § 8º."
+          }
         },
         {
           "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
@@ -2316,17 +2360,29 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "Aula de Resolução de Questões sobre Remédios Constitucionais | Prof. Marcílio Ferreira",
           "id": "VIhjN01LfX8",
           "url": "https://www.youtube.com/watch?v=VIhjN01LfX8",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1271,
+            "observacao": "Aula de resolução de questões. Falta aula expositiva sobre HC, HD, MS, MI e ação popular."
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "VIhjN01LfX8",
+        "url": "https://www.youtube.com/watch?v=VIhjN01LfX8",
+        "title": "Aula de Resolução de Questões sobre Remédios Constitucionais | Prof. Marcílio Ferreira",
+        "validated": true,
+        "note": "Aula de resolução de questões. Falta aula expositiva sobre HC, HD, MS, MI e ação popular."
+      }
     },
     {
       "subject": "Constitucional",
@@ -2506,7 +2562,7 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "Direito Administrativo para Concursos | Aula 01: Introdução, Fontes e Princípios Fundamentais",
@@ -2518,11 +2574,21 @@
           "title": "📚 AULA 01 – PRINCÍPIOS DA ADMINISTRAÇÃO PÚBLICA | Direito Administrativo",
           "id": "1j_dmLi84g0",
           "url": "https://www.youtube.com/watch?v=1j_dmLi84g0",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1132
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "1j_dmLi84g0",
+        "url": "https://www.youtube.com/watch?v=1j_dmLi84g0",
+        "title": "📚 AULA 01 – PRINCÍPIOS DA ADMINISTRAÇÃO PÚBLICA | Direito Administrativo",
+        "validated": true
+      }
     },
     {
       "subject": "Administrativo",
@@ -2534,17 +2600,27 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "PODERES ADMINISTRATIVOS - Poder Hierárquico, Disciplinar, Regulamentar e de Polícia",
           "id": "DwEVDNltS_g",
           "url": "https://www.youtube.com/watch?v=DwEVDNltS_g",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1376
+          }
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "DwEVDNltS_g",
+        "url": "https://www.youtube.com/watch?v=DwEVDNltS_g",
+        "title": "PODERES ADMINISTRATIVOS - Poder Hierárquico, Disciplinar, Regulamentar e de Polícia",
+        "validated": true
+      }
     },
     {
       "subject": "Administrativo",
@@ -2562,7 +2638,12 @@
           "title": "Direito Administrativo para Concursos | Aula 03: Poderes Administrativos e Poder de Polícia",
           "id": "jnY2o_1oeug",
           "url": "https://www.youtube.com/watch?v=jnY2o_1oeug",
-          "status": "a triar"
+          "status": "alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 5203,
+            "observacao": "87 min. Buscar aula focada em poder de polícia."
+          }
         },
         {
           "title": "PODERES DA ADMINISTRAÇÃO PÚBLICA (Aula Completa) | Poderes Administrativos + Questões de Concursos",
@@ -2662,7 +2743,11 @@
           "title": "Direito Administrativo para Concursos | Aula 07: Serviços Públicos, Concessões e Permissões",
           "id": "FHVYcPB9Ar8",
           "url": "https://www.youtube.com/watch?v=FHVYcPB9Ar8",
-          "status": "a triar"
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "Reprodução pós-anúncio inconclusiva."
+          }
         }
       ],
       "batch": 2,
@@ -2762,13 +2847,18 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "parcial",
       "candidates": [
         {
           "title": "Responsabilidade Civil do Estado: art. 37, §6º da CF explicado para concursos",
           "id": "QZK_dwzmrwk",
           "url": "https://www.youtube.com/watch?v=QZK_dwzmrwk",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 173,
+            "observacao": "Resumo breve do art. 37, § 6º. Falta uma aula que aprofunde a responsabilidade civil do Estado."
+          }
         },
         {
           "title": "1 Direito Administrativo para Concursos - Tudo sobre Responsabilidade Civil do Estado",
@@ -2778,7 +2868,14 @@
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "QZK_dwzmrwk",
+        "url": "https://www.youtube.com/watch?v=QZK_dwzmrwk",
+        "title": "Responsabilidade Civil do Estado: art. 37, §6º da CF explicado para concursos",
+        "validated": true,
+        "note": "Resumo breve do art. 37, § 6º. Falta uma aula que aprofunde a responsabilidade civil do Estado."
+      }
     },
     {
       "subject": "Administrativo",
@@ -3009,7 +3106,12 @@
           "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
           "id": "qAw2pzaQdGg",
           "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
-          "status": "a triar"
+          "status": "alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 5025,
+            "observacao": "84 min. Buscar aula mais curta."
+          }
         }
       ],
       "batch": 2,
@@ -3025,13 +3127,18 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "Concurso PC SP: Aula de Direitos Humanos | Convenção Americana de Direitos Humanos",
           "id": "HZqZygyBhTs",
           "url": "https://www.youtube.com/watch?v=HZqZygyBhTs",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 2923,
+            "observacao": "A aula tem 49 min. Divida em duas sessões se usar apenas o tempo de teoria do bloco."
+          }
         },
         {
           "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
@@ -3041,7 +3148,14 @@
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "HZqZygyBhTs",
+        "url": "https://www.youtube.com/watch?v=HZqZygyBhTs",
+        "title": "Concurso PC SP: Aula de Direitos Humanos | Convenção Americana de Direitos Humanos",
+        "validated": true,
+        "note": "A aula tem 49 min. Divida em duas sessões se usar apenas o tempo de teoria do bloco."
+      }
     },
     {
       "subject": "Direitos Humanos",
@@ -3059,7 +3173,12 @@
           "title": "DIREITOS HUMANOS - COMISSÃO E CORTE INTERAMERICANA - PROF. NILTON MATOS",
           "id": "8T_uMdTuc4k",
           "url": "https://www.youtube.com/watch?v=8T_uMdTuc4k",
-          "status": "a triar"
+          "status": "alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 3844,
+            "observacao": "64 min. Buscar aula mais curta ou verificar capítulos adequados."
+          }
         },
         {
           "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
@@ -3383,13 +3502,17 @@
           "shift": "noite"
         }
       ],
-      "status": "pendente",
+      "status": "publicado",
       "candidates": [
         {
           "title": "Law 9.099/95 - Arts. 69 to 76 (Preliminary Phase)",
           "id": "bWeatJyzqZQ",
           "url": "https://www.youtube.com/watch?v=bWeatJyzqZQ",
-          "status": "a triar"
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 2340
+          }
         },
         {
           "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
@@ -3399,7 +3522,13 @@
         }
       ],
       "batch": 2,
-      "research": "consulta_inicial_realizada"
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "bWeatJyzqZQ",
+        "url": "https://www.youtube.com/watch?v=bWeatJyzqZQ",
+        "title": "Law 9.099/95 - Arts. 69 to 76 (Preliminary Phase)",
+        "validated": true
+      }
     },
     {
       "subject": "Direitos Humanos",
@@ -5649,10 +5778,16 @@
     }
   ],
   "resume": {
-    "batch": 1,
-    "firstUnresolvedBlock": "8-0",
-    "firstUnresolvedTopic": "Sistema Nacional de Trânsito",
-    "action": "Conferir a redação vigente dos arts. 5º a 13 nas aulas complementares do SNT. Em seguida, validar alternativas para competências municipais no bloco 22-0.",
-    "research": "Busca inicial registrada para todos os lotes. Resultados da busca exigem triagem didática e reprodução confirmada antes do cadastro."
+    "batch": 2,
+    "firstUnresolvedBlock": "21-1",
+    "firstUnresolvedTopic": "Art. 5º: prisão, direitos do preso e remédios constitucionais",
+    "action": "Triar as candidatas F9Yq-Rxkkfc e T9tj2bVwQlA e confirmar a reprodução no player. Depois, seguir pelos demais registros do lote 2 sem teste ou com cobertura parcial.",
+    "research": "Busca inicial registrada para todos os lotes. Resultados da busca exigem triagem didática e reprodução confirmada antes do cadastro.",
+    "deferred": {
+      "batch": 1,
+      "block": "8-0",
+      "topic": "Sistema Nacional de Trânsito",
+      "action": "Conferir os arts. 5º a 13 na redação vigente e depois retomar as competências municipais no bloco 22-0."
+    }
   }
 }
