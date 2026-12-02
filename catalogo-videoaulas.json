@@ -1,0 +1,5578 @@
+{
+  "schemaVersion": 1,
+  "schedule": {
+    "from": "2026-12-01",
+    "to": "2027-04-10"
+  },
+  "batchSize": 50,
+  "topics": [
+    {
+      "subject": "Trânsito",
+      "title": "CTB: arts. 1º a 4º; objetivos, segurança e responsabilidades",
+      "blocks": [
+        {
+          "key": "1-0",
+          "date": "02/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "6-0",
+          "date": "07/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "f421IbsRKoU",
+        "url": "https://www.youtube.com/watch?v=f421IbsRKoU"
+      }
+    },
+    {
+      "subject": "Trânsito",
+      "title": "SNT: composição, finalidade e órgãos; arts. 5º a 13",
+      "blocks": [
+        {
+          "key": "8-0",
+          "date": "09/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "13-0",
+          "date": "14/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "ÓRGÃOS DE TRÂNSITO: APRENDA O SNT E NÃO ERRE MAIS NA PROVA DO DETRAN .AULA 01",
+          "id": "E1BVcHVhEEg",
+          "url": "https://www.youtube.com/watch?v=E1BVcHVhEEg",
+          "status": "a triar"
+        },
+        {
+          "title": "Legislação de Trânsito 2026 — Aula 14: Sistema Nacional de Trânsito (SNT) | CTB p/ Concurso PRF",
+          "id": "7j9mHufvbAc",
+          "url": "https://www.youtube.com/watch?v=7j9mHufvbAc",
+          "status": "a triar"
+        }
+      ],
+      "video": {
+        "id": "0k3YR14dABs",
+        "url": "https://www.youtube.com/watch?v=0k3YR14dABs",
+        "note": "A aula cobre os arts. 7º a 11. Consulte o CTB no roteiro para completar a leitura dos arts. 5º, 6º, 12 e 13."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "CETRAN e JARI: competências; arts. 14, 16 e 17",
+      "blocks": [
+        {
+          "key": "15-0",
+          "date": "16/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "20-0",
+          "date": "21/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "CTB - CONTRANDIFE | CETRAN | Art 14 ao 15 - aula 06/119 - Luiz Antônio de Carvalho",
+          "id": "O-N-t1mc8dg",
+          "url": "https://www.youtube.com/watch?v=O-N-t1mc8dg",
+          "status": "já publicado"
+        },
+        {
+          "title": "CTB - JARI | | Art 16 e 17 - aula 07/119 - Luiz Antônio de Carvalho",
+          "id": "eyhsmGEwOpM",
+          "url": "https://www.youtube.com/watch?v=eyhsmGEwOpM",
+          "status": "a triar"
+        }
+      ],
+      "video": {
+        "id": "O-N-t1mc8dg",
+        "url": "https://www.youtube.com/watch?v=O-N-t1mc8dg",
+        "note": "A aula trata de CETRAN e CONTRANDIFE. Para JARI, leia os arts. 16 e 17 do CTB no roteiro."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Competências municipais: arts. 21, 24 e 25; foco no órgão municipal",
+      "blocks": [
+        {
+          "key": "22-0",
+          "date": "23/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "27-0",
+          "date": "28/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aulas Grátis CTB - Órgão Executivo Municipal - Legislação de Transito - 03/84",
+          "id": "5-nNGZTcQX0",
+          "url": "https://www.youtube.com/watch?v=5-nNGZTcQX0",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        },
+        {
+          "title": "Atribuições Municipais dos Órgãos Municipais de Trânsito - Parte 1",
+          "id": "kEDJX_nbvIo",
+          "url": "https://www.youtube.com/watch?v=kEDJX_nbvIo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Normas gerais de circulação e conduta: deveres do condutor",
+      "blocks": [
+        {
+          "key": "29-0",
+          "date": "30/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "34-0",
+          "date": "04/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "onkjfsz1kfw",
+        "url": "https://www.youtube.com/watch?v=onkjfsz1kfw"
+      }
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Pedestres, ciclistas e veículos não motorizados; educação para o trânsito",
+      "blocks": [
+        {
+          "key": "36-0",
+          "date": "06/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "41-0",
+          "date": "11/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "Aula 23 - CTB -  Pedestres e Condutores Não Motorizados",
+          "id": "hc_888E0dL0",
+          "url": "https://www.youtube.com/watch?v=hc_888E0dL0",
+          "status": "a triar"
+        },
+        {
+          "title": "Dos Pedestres e Condutores de Veículos Não Motorizados - CTB - Aula 33/60",
+          "id": "v39Z9BRMhxE",
+          "url": "https://www.youtube.com/watch?v=v39Z9BRMhxE",
+          "status": "já publicado"
+        }
+      ],
+      "video": {
+        "id": "v39Z9BRMhxE",
+        "url": "https://www.youtube.com/watch?v=v39Z9BRMhxE",
+        "note": "A aula aborda pedestres e veículos não motorizados. Complemente educação para o trânsito com os arts. 74 a 79 do CTB."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Sinalização: tipos, hierarquia e obediência",
+      "blocks": [
+        {
+          "key": "43-0",
+          "date": "13/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "48-0",
+          "date": "18/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CFC Virtual - Aula 02 - Sinalização de Trânsito: Tipos, Hierarquia e Regras do CTB 🚦",
+          "id": "s2caWz3Y8-w",
+          "url": "https://www.youtube.com/watch?v=s2caWz3Y8-w",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "controle de reprodução indisponível no teste"
+          }
+        },
+        {
+          "title": "SINALIZAÇÃO DE TRÂNSITO 2022 - Tipos, classificações e aplicações da sinalização - AULA 1",
+          "id": "OGPYLVZyu0E",
+          "url": "https://www.youtube.com/watch?v=OGPYLVZyu0E",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Fiscalização, policiamento, engenharia e operação de trânsito",
+      "blocks": [
+        {
+          "key": "50-0",
+          "date": "20/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "55-0",
+          "date": "25/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Operação PRF: Aula Especial PRF – Trânsito Prof Jonathann Jakson",
+          "id": "WWf3QbOUnTo",
+          "url": "https://www.youtube.com/watch?v=WWf3QbOUnTo",
+          "status": "a triar"
+        },
+        {
+          "title": "AULA 1- LEGISLAÇÃO ÓRGÃOS QUE COMPÕEM SNT - COM EXERCÍCIOS QUE CAEM NA PROVA DO DETRAN",
+          "id": "CqHFjkh2cQs",
+          "url": "https://www.youtube.com/watch?v=CqHFjkh2cQs",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Infrações: conceito, responsabilidade e competência municipal",
+      "blocks": [
+        {
+          "key": "57-0",
+          "date": "27/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "62-0",
+          "date": "01/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aula 11 - CTB - Órgãos Executivos de Trânsito Municipal",
+          "id": "yL23j2_Ti9I",
+          "url": "https://www.youtube.com/watch?v=yL23j2_Ti9I",
+          "status": "a triar"
+        },
+        {
+          "title": "Órgão Executivo de Trânsito Municipal - CTB - Aula 15/60",
+          "id": "Yoo1QhSw1jo",
+          "url": "https://www.youtube.com/watch?v=Yoo1QhSw1jo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Agente da autoridade e auto de infração: art. 280, §4º; requisitos do auto",
+      "blocks": [
+        {
+          "key": "64-0",
+          "date": "03/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "69-0",
+          "date": "08/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "CTB + Lei 14.071/20   ATUALIZADO + QUESTÕES - CAPÍTULO XVIII - DO PROCESSO ADMINISTRATIVO",
+          "id": "yV3d3gxv7Uk",
+          "url": "https://www.youtube.com/watch?v=yV3d3gxv7Uk",
+          "status": "a triar"
+        },
+        {
+          "title": "Processo Administrativo de Trânsito || Artigos 280 ao 290 - CTB - Aula 52/60",
+          "id": "kh7o5Q86jZI",
+          "url": "https://www.youtube.com/watch?v=kh7o5Q86jZI",
+          "status": "a triar"
+        }
+      ],
+      "video": {
+        "id": "BbsfqLANQMY",
+        "url": "https://www.youtube.com/watch?v=BbsfqLANQMY",
+        "note": "A aula aborda a autuação pelo Manual Brasileiro de Fiscalização de Trânsito. Confira os requisitos do auto e a competência do agente no art. 280 do CTB."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Penalidades: espécies, aplicação e responsabilidade",
+      "blocks": [
+        {
+          "key": "71-0",
+          "date": "10/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "76-0",
+          "date": "15/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [
+        {
+          "title": "AULA PRÉ-EDITAL CONCURSO PRF - LEGISLAÇÃO DE TRÂNSITO (PENALIDADES E MEDIDAS ADMINISTRATIVAS)",
+          "id": "OO2jx2SHfQo",
+          "url": "https://www.youtube.com/watch?v=OO2jx2SHfQo",
+          "status": "a triar"
+        },
+        {
+          "title": "Aulas Grátis CTB - Penalidades 256 ao  268 - Legislação de Transito - 45/84",
+          "id": "E7bBk6IvY5g",
+          "url": "https://www.youtube.com/watch?v=E7bBk6IvY5g",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1492
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "E7bBk6IvY5g",
+        "url": "https://www.youtube.com/watch?v=E7bBk6IvY5g",
+        "title": "Aulas Grátis CTB - Penalidades 256 ao  268 - Legislação de Transito - 45/84",
+        "validated": true
+      }
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Medidas administrativas: retenção, remoção e recolhimento de documentos",
+      "blocks": [
+        {
+          "key": "78-0",
+          "date": "17/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "83-0",
+          "date": "22/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "WDrUt-ZxII4",
+        "url": "https://www.youtube.com/watch?v=WDrUt-ZxII4"
+      }
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Processo administrativo: autuação, notificação e prazos",
+      "blocks": [
+        {
+          "key": "85-0",
+          "date": "24/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "90-0",
+          "date": "01/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [
+        {
+          "title": "Processo Administrativo de Trânsito Aprofundado | Res. CONTRAN n° 918/2022 - Oficina Concursos",
+          "id": "SRjRVxhDk6w",
+          "url": "https://www.youtube.com/watch?v=SRjRVxhDk6w",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1507
+          }
+        },
+        {
+          "title": "Órgão Executivo de Trânsito Municipal - CTB - Aula 15/60",
+          "id": "Yoo1QhSw1jo",
+          "url": "https://www.youtube.com/watch?v=Yoo1QhSw1jo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "SRjRVxhDk6w",
+        "url": "https://www.youtube.com/watch?v=SRjRVxhDk6w",
+        "title": "Processo Administrativo de Trânsito Aprofundado | Res. CONTRAN n° 918/2022 - Oficina Concursos",
+        "validated": true
+      }
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Defesa da autuação; recursos à JARI e ao CETRAN",
+      "blocks": [
+        {
+          "key": "92-0",
+          "date": "03/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "97-0",
+          "date": "08/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Multa de velocidade: quantas defesas posso apresentar?",
+          "id": "HR8kP6K1tos",
+          "url": "https://www.youtube.com/watch?v=HR8kP6K1tos",
+          "status": "a triar"
+        },
+        {
+          "title": "Processo Administrativo de Trânsito Aprofundado | Res. CONTRAN n° 918/2022 - Oficina Concursos",
+          "id": "SRjRVxhDk6w",
+          "url": "https://www.youtube.com/watch?v=SRjRVxhDk6w",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Veículos: classificação, segurança, registro, licenciamento e identificação",
+      "blocks": [
+        {
+          "key": "99-0",
+          "date": "10/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "104-0",
+          "date": "15/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aula 11 - CTB - Órgãos Executivos de Trânsito Municipal",
+          "id": "yL23j2_Ti9I",
+          "url": "https://www.youtube.com/watch?v=yL23j2_Ti9I",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Habilitação: requisitos e categorias; revisão de circulação e sinalização",
+      "blocks": [
+        {
+          "key": "106-0",
+          "date": "17/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "111-0",
+          "date": "22/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "PROVA DA CNH BRASIL 2026: Requisitos, Sinalização, Vias e Infrações que Mais Caem",
+          "id": "Ddr5FXUBMME",
+          "url": "https://www.youtube.com/watch?v=Ddr5FXUBMME",
+          "status": "a triar"
+        },
+        {
+          "title": "CTB - Disposições Preliminares | parte 1 - aula 01/119 - Luiz Antônio de Carvalho",
+          "id": "f421IbsRKoU",
+          "url": "https://www.youtube.com/watch?v=f421IbsRKoU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Crimes de trânsito: arts. 291 a 312-B (parte 1)",
+      "blocks": [
+        {
+          "key": "113-0",
+          "date": "24/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "118-0",
+          "date": "29/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Lei 9.503/97 - Código de Trânsito Brasileiro (Art. 291 a 312B) - Dos Crimes de Trânsito",
+          "id": "vIC8-SK0gg4",
+          "url": "https://www.youtube.com/watch?v=vIC8-SK0gg4",
+          "status": "a triar"
+        },
+        {
+          "title": "LEITURA DOS CRIMES DE TRÂNSITO (CTB - ART. 291 AO 312-B) COM SOM DE CHUVA",
+          "id": "2qoZsjmEYyY",
+          "url": "https://www.youtube.com/watch?v=2qoZsjmEYyY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Crimes de trânsito: arts. 291 a 312-B (parte 2); revisão integral CTB",
+      "blocks": [
+        {
+          "key": "120-0",
+          "date": "31/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "125-0",
+          "date": "05/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "TRAFFIC CRIMES - From art. 291 to 312-B - CTB in audio",
+          "id": "8fAKhhGewhw",
+          "url": "https://www.youtube.com/watch?v=8fAKhhGewhw",
+          "status": "a triar"
+        },
+        {
+          "title": "CTB - MP 882/2019 | | Altera as Disposições do CONTRAN - aula 04/119 - Luiz Antônio de Carvalho",
+          "id": "agh8EDSozww",
+          "url": "https://www.youtube.com/watch?v=agh8EDSozww",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Trânsito",
+      "title": "Revisão final CTB: competências, infrações, penalidades, processo e questões",
+      "blocks": [
+        {
+          "key": "127-0",
+          "date": "07/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Órgão Executivo de Trânsito Municipal - CTB - Aula 15/60",
+          "id": "Yoo1QhSw1jo",
+          "url": "https://www.youtube.com/watch?v=Yoo1QhSw1jo",
+          "status": "a triar"
+        },
+        {
+          "title": "SENATRAN - CTB - Aula 07/60",
+          "id": "YhM4vrCZHAQ",
+          "url": "https://www.youtube.com/watch?v=YhM4vrCZHAQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Interpretação: ideia central, finalidade, inferência e informação explícita",
+      "blocks": [
+        {
+          "key": "2-0",
+          "date": "03/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "6-1",
+          "date": "07/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "GXyFAA5GZuU",
+        "url": "https://www.youtube.com/watch?v=GXyFAA5GZuU"
+      }
+    },
+    {
+      "subject": "Português",
+      "title": "Gêneros e tipos textuais; textos oficiais e de segurança",
+      "blocks": [
+        {
+          "key": "9-0",
+          "date": "10/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "13-1",
+          "date": "14/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "Tipos e Gêneros Textuais: como NUNCA MAIS errar essas questões | Português para Concursos",
+          "id": "Yj0cJ3D9WUg",
+          "url": "https://www.youtube.com/watch?v=Yj0cJ3D9WUg",
+          "status": "já publicado"
+        },
+        {
+          "title": "PORTUGUÊS PARA CONCURSOS:RECONHECIMENTO DE TIPOS E GÊNEROS TEXTUAIS | Com o Profº. Anderson Oliveira",
+          "id": "NUhw82XnrdQ",
+          "url": "https://www.youtube.com/watch?v=NUhw82XnrdQ",
+          "status": "a triar"
+        }
+      ],
+      "video": {
+        "id": "Yj0cJ3D9WUg",
+        "url": "https://www.youtube.com/watch?v=Yj0cJ3D9WUg",
+        "note": "A aula cobre tipos e gêneros. Para redação oficial, consulte o manual no roteiro."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Coesão: referenciação, substituição, repetição e conectores",
+      "blocks": [
+        {
+          "key": "16-0",
+          "date": "17/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "20-1",
+          "date": "21/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "Np6WfJvNMNs",
+        "url": "https://www.youtube.com/watch?v=Np6WfJvNMNs"
+      }
+    },
+    {
+      "subject": "Português",
+      "title": "Coerência, sequência textual e relações lógico-discursivas",
+      "blocks": [
+        {
+          "key": "23-0",
+          "date": "24/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "27-1",
+          "date": "28/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "COESÃO E COERÊNCIA - Anáfora, catáfora e muito mais!",
+          "id": "f1vCAm294i8",
+          "url": "https://www.youtube.com/watch?v=f1vCAm294i8",
+          "status": "a triar"
+        },
+        {
+          "title": "Coesão e Coerência Textual para Concursos | Português e Questões",
+          "id": "MW3h3hBPFaA",
+          "url": "https://www.youtube.com/watch?v=MW3h3hBPFaA",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Pontuação: vírgula, ponto e vírgula, dois-pontos e efeitos de sentido",
+      "blocks": [
+        {
+          "key": "30-0",
+          "date": "31/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "34-1",
+          "date": "04/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "K9PRjM8POy0",
+        "url": "https://www.youtube.com/watch?v=K9PRjM8POy0"
+      }
+    },
+    {
+      "subject": "Português",
+      "title": "Concordância verbal e nominal",
+      "blocks": [
+        {
+          "key": "37-0",
+          "date": "07/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "41-1",
+          "date": "11/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concordância Verbal e Nominal: Regras e Pegadinhas de Concurso | Português para Concursos | Aula 08",
+          "id": "4bZOSQo-YGE",
+          "url": "https://www.youtube.com/watch?v=4bZOSQo-YGE",
+          "status": "avaliar alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 5720,
+            "observacao": "duração de 95 min, procurar aula mais curta"
+          }
+        },
+        {
+          "title": "🔴 CONCORDÂNCIA NOMINAL - Teoria e Questões para Concurso",
+          "id": "WWk4ef_x_sw",
+          "url": "https://www.youtube.com/watch?v=WWk4ef_x_sw",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Classes de palavras e emprego no contexto",
+      "blocks": [
+        {
+          "key": "44-0",
+          "date": "14/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "48-1",
+          "date": "18/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "MORFOLOGIA: CLASSES DE PALAVRAS (Para Concurso)",
+          "id": "ltrzPijgKi4",
+          "url": "https://www.youtube.com/watch?v=ltrzPijgKi4",
+          "status": "a triar"
+        },
+        {
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "id": "8MWNzazS40E",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Verbos: tempos, modos, vozes e correlação verbal",
+      "blocks": [
+        {
+          "key": "51-0",
+          "date": "21/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "55-1",
+          "date": "25/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Verbos para Concursos: Tempos, Modos, Vozes e Correlação | Português para Concursos | Aula 05",
+          "id": "mDKmFyMAgsw",
+          "url": "https://www.youtube.com/watch?v=mDKmFyMAgsw",
+          "status": "avaliar alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 6550,
+            "observacao": "duração de 109 min, procurar aula mais curta"
+          }
+        },
+        {
+          "title": "VERBO para CONCURSO: aula completa do zero",
+          "id": "i3prewIwQiY",
+          "url": "https://www.youtube.com/watch?v=i3prewIwQiY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Período simples: termos da oração e estrutura sintática",
+      "blocks": [
+        {
+          "key": "58-0",
+          "date": "28/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "62-1",
+          "date": "01/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ANÁLISE SINTÁTICA para CONCURSO: Entenda a oração (do zero)",
+          "id": "pp-QLuf0w3Y",
+          "url": "https://www.youtube.com/watch?v=pp-QLuf0w3Y",
+          "status": "a triar"
+        },
+        {
+          "title": "AULÃO sobre SINTAXE da ORAÇÃO e do PERÍODO - TEORIA + QUESTÕES  - Parte I -PORTUGUÊS para CONCURSOS",
+          "id": "1MdkYYJrims",
+          "url": "https://www.youtube.com/watch?v=1MdkYYJrims",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Coordenação: orações e termos coordenados",
+      "blocks": [
+        {
+          "key": "65-0",
+          "date": "04/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "69-1",
+          "date": "08/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ORAÇÕES COORDENADAS – Aula Completa para Concursos Públicos | Português para Provas",
+          "id": "RQaRBhPJZ_4",
+          "url": "https://www.youtube.com/watch?v=RQaRBhPJZ_4",
+          "status": "avaliar alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 5627,
+            "observacao": "duração de 94 min, procurar aula mais curta"
+          }
+        },
+        {
+          "title": "TERMOS DA ORAÇÃO e ORAÇÕES COORDENADAS  - Aula Completa para Concursos #sintaxe",
+          "id": "POUjcVc69KU",
+          "url": "https://www.youtube.com/watch?v=POUjcVc69KU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Subordinação: orações substantivas, adjetivas e adverbiais",
+      "blocks": [
+        {
+          "key": "72-0",
+          "date": "11/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "76-1",
+          "date": "15/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ORAÇÕES SUBORDINADAS para CONCURSO: Muito fácil de entender",
+          "id": "mXlFi4ZPUF0",
+          "url": "https://www.youtube.com/watch?v=mXlFi4ZPUF0",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Regência verbal e nominal; crase",
+      "blocks": [
+        {
+          "key": "79-0",
+          "date": "18/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "83-1",
+          "date": "22/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "LÍNGUA PORTUGUESA | AULA 03 | Regência Verbal, Crase e Concordância Verbal",
+          "id": "FM0uZqFVbpw",
+          "url": "https://www.youtube.com/watch?v=FM0uZqFVbpw",
+          "status": "já publicado"
+        }
+      ],
+      "video": {
+        "id": "FM0uZqFVbpw",
+        "url": "https://www.youtube.com/watch?v=FM0uZqFVbpw",
+        "note": "A aula aborda regência verbal e crase. Consulte o manual no roteiro para complementar a regência nominal."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Colocação pronominal e pronomes átonos",
+      "blocks": [
+        {
+          "key": "86-0",
+          "date": "25/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "90-1",
+          "date": "01/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "PORTUGUÊS PARA CONCURSOS - Empregos dos pronomes Átonos | Com o Profº. Anderson Oliveira",
+          "id": "Xx9WLEFR5NE",
+          "url": "https://www.youtube.com/watch?v=Xx9WLEFR5NE",
+          "status": "a triar"
+        },
+        {
+          "title": "COLOCAÇÃO PRONOMINAL (Para Concurso)",
+          "id": "6zsVwix7Uh0",
+          "url": "https://www.youtube.com/watch?v=6zsVwix7Uh0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Ortografia oficial, emprego de letras, acentuação e hífen",
+      "blocks": [
+        {
+          "key": "93-0",
+          "date": "04/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "97-1",
+          "date": "08/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ORTOGRAFIA OFICIAL: As palavras MAIS COBRADAS em concurso público",
+          "id": "cQOl7Ejes00",
+          "url": "https://www.youtube.com/watch?v=cQOl7Ejes00",
+          "status": "a triar"
+        },
+        {
+          "title": "ORTOGRAFIA OFICIAL | AULA RESUMO PARA CONCURSOS",
+          "id": "mHLTIFtN4es",
+          "url": "https://www.youtube.com/watch?v=mHLTIFtN4es",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Semântica: sinônimos, antônimos, sentido contextual e substituição",
+      "blocks": [
+        {
+          "key": "100-0",
+          "date": "11/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "104-1",
+          "date": "15/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "SINÔNIMO E ANTÔNIMO || Teoria + Questões de Concurso",
+          "id": "jXgaKQZDb_M",
+          "url": "https://www.youtube.com/watch?v=jXgaKQZDb_M",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1479
+          }
+        },
+        {
+          "title": "Sinônimos e Antônimos (Sinonímia e Antonímia)",
+          "id": "0h9QWu12k2k",
+          "url": "https://www.youtube.com/watch?v=0h9QWu12k2k",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "jXgaKQZDb_M",
+        "url": "https://www.youtube.com/watch?v=jXgaKQZDb_M",
+        "title": "SINÔNIMO E ANTÔNIMO || Teoria + Questões de Concurso",
+        "validated": true,
+        "note": "A aula aborda sinonímia e antonímia com questões. Ainda falta uma aula que aprofunde sentido contextual e substituição."
+      }
+    },
+    {
+      "subject": "Português",
+      "title": "Reescrita de frases e parágrafos sem alteração de sentido",
+      "blocks": [
+        {
+          "key": "107-0",
+          "date": "18/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "111-1",
+          "date": "22/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "REESCRITA DE FRASES NOS CONCURSOS PÚBLICOS",
+          "id": "40O0NVne4ho",
+          "url": "https://www.youtube.com/watch?v=40O0NVne4ho",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        },
+        {
+          "title": "REESCRITA DE FRASES (LÍNGUA PORTUGUESA)",
+          "id": "-p45Zwdw-S4",
+          "url": "https://www.youtube.com/watch?v=-p45Zwdw-S4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Interpretação avançada: inferência, pressupostos e implícitos",
+      "blocks": [
+        {
+          "key": "114-0",
+          "date": "25/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "118-1",
+          "date": "29/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "AULA 2 - PORTUGUÊS (IFCE 2026) - Inferência, pressupostos e implícitos",
+          "id": "wKBbNdOsr-c",
+          "url": "https://www.youtube.com/watch?v=wKBbNdOsr-c",
+          "status": "avaliar alternativa",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 3485,
+            "observacao": "duração de 58 min para um bloco de 60 min, procurar aula mais curta"
+          }
+        },
+        {
+          "title": "🔵 Interpretação de Texto | Português para Concursos | Aula 01",
+          "id": "GXyFAA5GZuU",
+          "url": "https://www.youtube.com/watch?v=GXyFAA5GZuU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Revisão gramatical integrada com questões",
+      "blocks": [
+        {
+          "key": "121-0",
+          "date": "01/04/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "125-1",
+          "date": "05/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "GRAMÁTICA para CONCURSO: Comece a estudar do jeito certo!",
+          "id": "9_hrdkndspc",
+          "url": "https://www.youtube.com/watch?v=9_hrdkndspc",
+          "status": "a triar"
+        },
+        {
+          "title": "PORTUGUÊS PARA CONCURSOS - ORTOGRAFIA E ACENTUAÇÃO",
+          "id": "NN0IQAx0hA4",
+          "url": "https://www.youtube.com/watch?v=NN0IQAx0hA4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Português",
+      "title": "Revisão final: interpretação, coesão, pontuação e gramática",
+      "blocks": [
+        {
+          "key": "128-0",
+          "date": "08/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🔵 Interpretação de Texto | Português para Concursos | Aula 01",
+          "id": "GXyFAA5GZuU",
+          "url": "https://www.youtube.com/watch?v=GXyFAA5GZuU",
+          "status": "a triar"
+        },
+        {
+          "title": "GRAMÁTICA para CONCURSO: Comece a estudar do jeito certo!",
+          "id": "9_hrdkndspc",
+          "url": "https://www.youtube.com/watch?v=9_hrdkndspc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Lei penal no tempo e no espaço; aplicação da lei penal",
+      "blocks": [
+        {
+          "key": "0-0",
+          "date": "01/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "3-0",
+          "date": "04/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "VbqDBxPVknY",
+        "url": "https://www.youtube.com/watch?v=VbqDBxPVknY"
+      }
+    },
+    {
+      "subject": "Penal",
+      "title": "Crime: conduta, resultado, nexo causal e tipicidade",
+      "blocks": [
+        {
+          "key": "7-0",
+          "date": "08/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "10-0",
+          "date": "11/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "Aula de Direito Penal: Funções e Elementos do Tipo - Profº Alexandre Salim",
+          "id": "y_ZGwARnbPo",
+          "url": "https://www.youtube.com/watch?v=y_ZGwARnbPo",
+          "status": "já publicado"
+        },
+        {
+          "title": "Direito Penal para Concursos (aula 5): NEXO CAUSAL e IMPUTAÇÃO OBJETIVA",
+          "id": "dSn2ZH3NwyM",
+          "url": "https://www.youtube.com/watch?v=dSn2ZH3NwyM",
+          "status": "a triar"
+        }
+      ],
+      "video": {
+        "id": "y_ZGwARnbPo",
+        "url": "https://www.youtube.com/watch?v=y_ZGwARnbPo",
+        "note": "A aula aborda os elementos do tipo. Consulte os arts. 13 a 19 do Código Penal para complementar conduta, resultado e nexo causal."
+      },
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Consumação, tentativa, desistência voluntária e arrependimento eficaz/posterior",
+      "blocks": [
+        {
+          "key": "14-0",
+          "date": "15/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "17-0",
+          "date": "18/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "J3vpLRVaX14",
+        "url": "https://www.youtube.com/watch?v=J3vpLRVaX14"
+      }
+    },
+    {
+      "subject": "Penal",
+      "title": "Excludentes de ilicitude, legítima defesa, estado de necessidade e excesso",
+      "blocks": [
+        {
+          "key": "21-0",
+          "date": "22/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "24-0",
+          "date": "25/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [
+        {
+          "title": "Direito Penal: Ilicitude e Causas de Exclusão (Aula 04) | Prof. Kim Nunes",
+          "id": "fEjvQ5xAVX8",
+          "url": "https://www.youtube.com/watch?v=fEjvQ5xAVX8",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 1940
+          }
+        },
+        {
+          "title": "LEGÍTIMA DEFESA (art. 25, CP): Excludente da Ilicitude Penal [Aula Completa p/ Concurso]",
+          "id": "FYLRFw-HT9M",
+          "url": "https://www.youtube.com/watch?v=FYLRFw-HT9M",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "fEjvQ5xAVX8",
+        "url": "https://www.youtube.com/watch?v=fEjvQ5xAVX8",
+        "title": "Direito Penal: Ilicitude e Causas de Exclusão (Aula 04) | Prof. Kim Nunes",
+        "validated": true
+      }
+    },
+    {
+      "subject": "Penal",
+      "title": "Culpabilidade, imputabilidade, menoridade e embriaguez",
+      "blocks": [
+        {
+          "key": "28-0",
+          "date": "29/12/2026",
+          "shift": "manhã"
+        },
+        {
+          "key": "31-0",
+          "date": "01/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "parcial",
+      "candidates": [
+        {
+          "title": "Culpabilidade no Direito Penal: Elementos, Causas de Exclusão, Imputabilidade e Erro de Proibição",
+          "id": "Ykf3K-6Yv3o",
+          "url": "https://www.youtube.com/watch?v=Ykf3K-6Yv3o",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 419
+          }
+        },
+        {
+          "title": "EXCLUSÃO DA CULPABILIDADE | Direito Penal",
+          "id": "XJeImIoLaLA",
+          "url": "https://www.youtube.com/watch?v=XJeImIoLaLA",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "Ykf3K-6Yv3o",
+        "url": "https://www.youtube.com/watch?v=Ykf3K-6Yv3o",
+        "title": "Culpabilidade no Direito Penal: Elementos, Causas de Exclusão, Imputabilidade e Erro de Proibição",
+        "validated": true,
+        "note": "A aula introduz culpabilidade e imputabilidade. Consulte os arts. 26 a 28 do Código Penal para menoridade e embriaguez."
+      }
+    },
+    {
+      "subject": "Penal",
+      "title": "Concurso de pessoas e concurso de crimes",
+      "blocks": [
+        {
+          "key": "35-0",
+          "date": "05/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "38-0",
+          "date": "08/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONCURSO DE PESSOAS: aula completa [Direito Penal Parte Geral]",
+          "id": "UFiw10ByKEg",
+          "url": "https://www.youtube.com/watch?v=UFiw10ByKEg",
+          "status": "a triar"
+        },
+        {
+          "title": "Concurso de Pessoas - Direito Penal - Prof. Alexandre Salim",
+          "id": "13NMx0p7gSI",
+          "url": "https://www.youtube.com/watch?v=13NMx0p7gSI",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes contra a pessoa: vida, lesões e perigo à vida/saúde",
+      "blocks": [
+        {
+          "key": "42-0",
+          "date": "12/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "45-0",
+          "date": "15/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Penal: Crimes Contra a Pessoa | Aula Completa com Delegado da PCGO",
+          "id": "LSjjbot0UfU",
+          "url": "https://www.youtube.com/watch?v=LSjjbot0UfU",
+          "status": "a triar"
+        },
+        {
+          "title": "CRIMES CONTRA A VIDA 🔥AULA PRESENCIAL PP-MG | HOMICÍDIO, FEMINICÍDIO E ABORTO | PROF. MATEUS ÓLIVER",
+          "id": "1W5zOCGSQtc",
+          "url": "https://www.youtube.com/watch?v=1W5zOCGSQtc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes contra a liberdade: ameaça, constrangimento, cárcere, perseguição e violência psicológica",
+      "blocks": [
+        {
+          "key": "49-0",
+          "date": "19/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "52-0",
+          "date": "22/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Crimes contra a liberdade individual | Direito Penal Para Concursos",
+          "id": "xiotdSC30P0",
+          "url": "https://www.youtube.com/watch?v=xiotdSC30P0",
+          "status": "a triar"
+        },
+        {
+          "title": "Crimes contra a liberdade individual | Direito Penal Para Concursos",
+          "id": "P0nOlLi952c",
+          "url": "https://www.youtube.com/watch?v=P0nOlLi952c",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes patrimoniais: furto, roubo, extorsão e dano",
+      "blocks": [
+        {
+          "key": "56-0",
+          "date": "26/01/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "59-0",
+          "date": "29/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Crimes Contra o Patrimônio | Aula Completa PPMG 2025",
+          "id": "l4LP93bFkhE",
+          "url": "https://www.youtube.com/watch?v=l4LP93bFkhE",
+          "status": "a triar"
+        },
+        {
+          "title": "Crimes contra o Patrimônio (Roubo) | Direito Penal Para Concursos",
+          "id": "BF_A_k55Agk",
+          "url": "https://www.youtube.com/watch?v=BF_A_k55Agk",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes patrimoniais: apropriação indébita, estelionato e receptação",
+      "blocks": [
+        {
+          "key": "63-0",
+          "date": "02/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "66-0",
+          "date": "05/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🚨 PPRN : DIREITO PENAL AO VIVO | CRIMES CONTRA O PATRIMÔNIO | ESTELIONATO, RECEPTAÇÃO E MAIS 🚨",
+          "id": "ZLVKpEpy488",
+          "url": "https://www.youtube.com/watch?v=ZLVKpEpy488",
+          "status": "a triar"
+        },
+        {
+          "title": "Crimes Contra o Patrimônio | Aula Completa PPMG 2025",
+          "id": "l4LP93bFkhE",
+          "url": "https://www.youtube.com/watch?v=l4LP93bFkhE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes contra a Administração: peculato, concussão e corrupção passiva",
+      "blocks": [
+        {
+          "key": "70-0",
+          "date": "09/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "73-0",
+          "date": "12/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [
+        {
+          "title": "CRIMES CONTRA A ADMINISTRAÇÃO PÚBLICA (Art. 312 a 327 CP)",
+          "id": "4hcwp8RkHFc",
+          "url": "https://www.youtube.com/watch?v=4hcwp8RkHFc",
+          "status": "selecionado",
+          "test": {
+            "resultado": "reproduziu após anúncios",
+            "duracaoSegundos": 861
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada",
+      "video": {
+        "id": "4hcwp8RkHFc",
+        "url": "https://www.youtube.com/watch?v=4hcwp8RkHFc",
+        "title": "CRIMES CONTRA A ADMINISTRAÇÃO PÚBLICA (Art. 312 a 327 CP)",
+        "validated": true
+      }
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes contra a Administração: prevaricação, resistência, desobediência, desacato e corrupção ativa",
+      "blocks": [
+        {
+          "key": "77-0",
+          "date": "16/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "80-0",
+          "date": "19/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CRIMES contra a Administração Pública - Corrupção, Peculato, Prevaricação e Outros | Direito Penal",
+          "id": "d5P1ODdPj2o",
+          "url": "https://www.youtube.com/watch?v=d5P1ODdPj2o",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Lei 13.869/2019: abuso de autoridade, sujeito, dolo específico e tipos do edital",
+      "blocks": [
+        {
+          "key": "84-0",
+          "date": "23/02/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "87-0",
+          "date": "26/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "LEI 13.869/2019 (LEI DE ABUSO DE AUTORIDADE) - RESUMO PARTE 1 - AulasCast",
+          "id": "rJwimGezHX8",
+          "url": "https://www.youtube.com/watch?v=rJwimGezHX8",
+          "status": "a triar"
+        },
+        {
+          "title": "Abuso de Autoridade — Tudo sobre a Lei 13.869/2019 para a sua prova PPMG 2025",
+          "id": "kw21CzLFh18",
+          "url": "https://www.youtube.com/watch?v=kw21CzLFh18",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Lei 10.826/2003: SINARM, posse, porte, GCM art. 6º e crimes arts. 12 a 21",
+      "blocks": [
+        {
+          "key": "91-0",
+          "date": "02/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "94-0",
+          "date": "05/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ESTATUTO DO DESARMAMENTO | ARTIGOS 6º AO 21 (LEI 10.826/2003)",
+          "id": "FoMJIsZt-zU",
+          "url": "https://www.youtube.com/watch?v=FoMJIsZt-zU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Lei 11.340/2006: formas de violência, medidas protetivas, arts. 12-C e 24-A",
+      "blocks": [
+        {
+          "key": "98-0",
+          "date": "09/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "101-0",
+          "date": "12/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Lei Maria da Penha (Lei 11.340/06) - Guia Completo para Concursos | Resumo e Prazos",
+          "id": "umGbGevaTpE",
+          "url": "https://www.youtube.com/watch?v=umGbGevaTpE",
+          "status": "retestar",
+          "test": {
+            "resultado": "inconclusivo",
+            "observacao": "reprodução após anúncios inconclusiva"
+          }
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Lei 11.343/2006: art. 28, tráfico, arts. 33 a 39 e aumento do art. 40",
+      "blocks": [
+        {
+          "key": "105-0",
+          "date": "16/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "108-0",
+          "date": "19/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🚨 LEI DE DROGAS (11.343/06): O que as bancas NÃO te contam! (STF 2026) | Prof. Rodrigo Assumpção",
+          "id": "nzap7SUGsC8",
+          "url": "https://www.youtube.com/watch?v=nzap7SUGsC8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Leis especiais: racismo, hediondos e tortura; ECA, pessoa idosa e deficiência",
+      "blocks": [
+        {
+          "key": "112-0",
+          "date": "23/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "115-0",
+          "date": "26/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Leis Penais Especiais - Sinopse para Concursos (Juspodivm)",
+          "id": "sE1vxTsSwj0",
+          "url": "https://www.youtube.com/watch?v=sE1vxTsSwj0",
+          "status": "a triar"
+        },
+        {
+          "title": "Lei de Tortura - Lei 9.455/97 | AULA COMPLETA",
+          "id": "2e-vx4UGNeU",
+          "url": "https://www.youtube.com/watch?v=2e-vx4UGNeU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Crimes sexuais, fé pública e paz pública; revisão da parte especial",
+      "blocks": [
+        {
+          "key": "119-0",
+          "date": "30/03/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "122-0",
+          "date": "02/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concurso PC-PE - Aula de Direito Penal: Crimes Contra a Fé Pública - Falsificação documental",
+          "id": "TnDeNW5LMiA",
+          "url": "https://www.youtube.com/watch?v=TnDeNW5LMiA",
+          "status": "a triar"
+        },
+        {
+          "title": "Concurso PC SP: aula de Direito Penal | Crimes contra a fé pública",
+          "id": "qRC65ZYf6x4",
+          "url": "https://www.youtube.com/watch?v=qRC65ZYf6x4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Penal",
+      "title": "Revisão final penal: parte geral, crimes funcionais e leis especiais",
+      "blocks": [
+        {
+          "key": "126-0",
+          "date": "06/04/2027",
+          "shift": "manhã"
+        },
+        {
+          "key": "129-0",
+          "date": "09/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONCURSO DE PESSOAS: aula completa [Direito Penal Parte Geral]",
+          "id": "UFiw10ByKEg",
+          "url": "https://www.youtube.com/watch?v=UFiw10ByKEg",
+          "status": "a triar"
+        },
+        {
+          "title": "⚖️ APRENDA Direito Penal HOJE | AULÃO de Direito Penal Parte Geral | OAB e Concursos",
+          "id": "0-okj3BXKLk",
+          "url": "https://www.youtube.com/watch?v=0-okj3BXKLk",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Princípios fundamentais: arts. 1º a 4º",
+      "blocks": [
+        {
+          "key": "0-1",
+          "date": "01/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "dHTXl5s239M",
+        "url": "https://www.youtube.com/watch?v=dHTXl5s239M"
+      }
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Art. 5º: legalidade, igualdade, intimidade e vida privada",
+      "blocks": [
+        {
+          "key": "7-1",
+          "date": "08/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "xbPyVJkRoAs",
+        "url": "https://www.youtube.com/watch?v=xbPyVJkRoAs"
+      }
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Art. 5º: domicílio, sigilo das comunicações e garantias processuais",
+      "blocks": [
+        {
+          "key": "14-1",
+          "date": "15/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟢 Direitos Individuais e Coletivos | Direito Constitucional para Concursos | Aula 11",
+          "id": "xbPyVJkRoAs",
+          "url": "https://www.youtube.com/watch?v=xbPyVJkRoAs",
+          "status": "a triar"
+        }
+      ],
+      "batch": 1,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Art. 5º: prisão, direitos do preso e remédios constitucionais",
+      "blocks": [
+        {
+          "key": "21-1",
+          "date": "22/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "DIREITOS INDIVIDUAIS E COLETIVOS - Resumo do Art. 5º da Constituição | Direito Constitucional",
+          "id": "F9Yq-Rxkkfc",
+          "url": "https://www.youtube.com/watch?v=F9Yq-Rxkkfc",
+          "status": "a triar"
+        },
+        {
+          "title": "VIDEOAULA ARTIGO 5: tudo que cai na sua prova!",
+          "id": "T9tj2bVwQlA",
+          "url": "https://www.youtube.com/watch?v=T9tj2bVwQlA",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Direitos sociais: art. 6º; nacionalidade: arts. 12 e 13",
+      "blocks": [
+        {
+          "key": "28-1",
+          "date": "29/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direitos Sociais - Direito Constitucional",
+          "id": "vB7DbaJ0EKA",
+          "url": "https://www.youtube.com/watch?v=vB7DbaJ0EKA",
+          "status": "a triar"
+        },
+        {
+          "title": "Das Disposições Constitucionais Gerais - Direito Constitucional",
+          "id": "NyVvzbKaq44",
+          "url": "https://www.youtube.com/watch?v=NyVvzbKaq44",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Direitos políticos: arts. 14 a 16",
+      "blocks": [
+        {
+          "key": "35-1",
+          "date": "05/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Das Disposições Constitucionais Gerais - Direito Constitucional",
+          "id": "NyVvzbKaq44",
+          "url": "https://www.youtube.com/watch?v=NyVvzbKaq44",
+          "status": "a triar"
+        },
+        {
+          "title": "Advocacia e Defensoria Pública - Direito Constitucional",
+          "id": "7MGrrJ77POw",
+          "url": "https://www.youtube.com/watch?v=7MGrrJ77POw",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Organização político-administrativa: arts. 18 e 19",
+      "blocks": [
+        {
+          "key": "42-1",
+          "date": "12/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+          "id": "rZl2qewcJJ0",
+          "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
+          "status": "a triar"
+        },
+        {
+          "title": "04.01. Aula de Organização político-administrativa (Direito Constitucional) arts. 18 e 19 da CF/1988",
+          "id": "j4Yxx1dOZTk",
+          "url": "https://www.youtube.com/watch?v=j4Yxx1dOZTk",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Competências da União, Estados e Municípios: arts. 21 a 24 e 30",
+      "blocks": [
+        {
+          "key": "49-1",
+          "date": "19/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+          "id": "rZl2qewcJJ0",
+          "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
+          "status": "a triar"
+        },
+        {
+          "title": "CONSTITUCIONAL: Organização Político-Administrativa (Aula 06)",
+          "id": "Tj_FBkxFT8I",
+          "url": "https://www.youtube.com/watch?v=Tj_FBkxFT8I",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Município na Constituição: arts. 29 a 31",
+      "blocks": [
+        {
+          "key": "56-1",
+          "date": "26/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟢 Municípios e Distrito Federal | Direito Constitucional para Concursos | Aula 31",
+          "id": "X7ICwETn95c",
+          "url": "https://www.youtube.com/watch?v=X7ICwETn95c",
+          "status": "a triar"
+        },
+        {
+          "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+          "id": "rZl2qewcJJ0",
+          "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Administração Pública: art. 37, caput; princípios",
+      "blocks": [
+        {
+          "key": "63-1",
+          "date": "02/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟢 ADMINISTRAÇÃO PÚBLICA (art. 37 da CF) | Direito Constitucional para Concursos | Aula 33",
+          "id": "cNs3PX0zpns",
+          "url": "https://www.youtube.com/watch?v=cNs3PX0zpns",
+          "status": "a triar"
+        },
+        {
+          "title": "🟢 ADMINISTRAÇÃO PÚBLICA: art. 37 (parte 2) | Direito Constitucional para Concursos | Aula 35",
+          "id": "UfINdql_psM",
+          "url": "https://www.youtube.com/watch?v=UfINdql_psM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Concurso, cargos, estabilidade e acumulação: arts. 37 a 41",
+      "blocks": [
+        {
+          "key": "70-1",
+          "date": "09/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CF 88 – ARTIGOS 37 A 41 | Administração Pública e Servidores",
+          "id": "NxnkMqr0ZfM",
+          "url": "https://www.youtube.com/watch?v=NxnkMqr0ZfM",
+          "status": "a triar"
+        },
+        {
+          "title": "constituição federal de 1988: administração pública (arts. 37 ao 41).",
+          "id": "1zWiQ4YqKw0",
+          "url": "https://www.youtube.com/watch?v=1zWiQ4YqKw0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Segurança pública: art. 144, §8º; guardas municipais",
+      "blocks": [
+        {
+          "key": "77-1",
+          "date": "16/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "GCM GUARULHOS 2026 | Dia 01 Aula 01 - Constituição Federal: Arts. 5º, 6º e 144",
+          "id": "2V_OYgO5zp0",
+          "url": "https://www.youtube.com/watch?v=2V_OYgO5zp0",
+          "status": "a triar"
+        },
+        {
+          "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
+          "id": "PA3DTS8mnfQ",
+          "url": "https://www.youtube.com/watch?v=PA3DTS8mnfQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Segurança viária: art. 144, §10; competências e integração",
+      "blocks": [
+        {
+          "key": "84-1",
+          "date": "23/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ART. 144 DA CONSTITUIÇÃO FEDERAL | AULA 02 | Competências",
+          "id": "PA3DTS8mnfQ",
+          "url": "https://www.youtube.com/watch?v=PA3DTS8mnfQ",
+          "status": "a triar"
+        },
+        {
+          "title": "DIREITO CONSTITUCIONAL - SEGURANÇA PÚBLICA (ARTIGO 144 CF/88)",
+          "id": "6qQTetMXmVE",
+          "url": "https://www.youtube.com/watch?v=6qQTetMXmVE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Remédios constitucionais: HC, HD, MS, MI e ação popular",
+      "blocks": [
+        {
+          "key": "91-1",
+          "date": "02/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aula de Resolução de Questões sobre Remédios Constitucionais | Prof. Marcílio Ferreira",
+          "id": "VIhjN01LfX8",
+          "url": "https://www.youtube.com/watch?v=VIhjN01LfX8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Revisão art. 5º e direitos fundamentais",
+      "blocks": [
+        {
+          "key": "98-1",
+          "date": "09/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟢 Direitos Individuais e Coletivos | Direito Constitucional para Concursos | Aula 11",
+          "id": "xbPyVJkRoAs",
+          "url": "https://www.youtube.com/watch?v=xbPyVJkRoAs",
+          "status": "a triar"
+        },
+        {
+          "title": "🟢 Direitos Individuais e Coletivos (parte 2) | Direito Constitucional para Concursos | Aula 12",
+          "id": "aDt4YZ4MbP4",
+          "url": "https://www.youtube.com/watch?v=aDt4YZ4MbP4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Revisão arts. 29 a 31, 30 e competências municipais",
+      "blocks": [
+        {
+          "key": "105-1",
+          "date": "16/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟢 Municípios e Distrito Federal | Direito Constitucional para Concursos | Aula 31",
+          "id": "X7ICwETn95c",
+          "url": "https://www.youtube.com/watch?v=X7ICwETn95c",
+          "status": "a triar"
+        },
+        {
+          "title": "CONSTITUIÇÃO FEDERAL (ART. 18 AO 31) | AULA RESUMO PARA CONCURSOS",
+          "id": "rZl2qewcJJ0",
+          "url": "https://www.youtube.com/watch?v=rZl2qewcJJ0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Revisão arts. 37 a 41 e art. 144",
+      "blocks": [
+        {
+          "key": "112-1",
+          "date": "23/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Advocacia e Defensoria Pública - Direito Constitucional",
+          "id": "7MGrrJ77POw",
+          "url": "https://www.youtube.com/watch?v=7MGrrJ77POw",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Questões integradas de Constituição e atuação da GCM",
+      "blocks": [
+        {
+          "key": "119-1",
+          "date": "30/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONCURSO GCM SP 2026 | Questões Comentadas da Constituição Federal!",
+          "id": "MVRUqC4mIKE",
+          "url": "https://www.youtube.com/watch?v=MVRUqC4mIKE",
+          "status": "a triar"
+        },
+        {
+          "title": "🟢 Conceito e Classificação da Constituição | Direito Constitucional para Concursos | Aula 01",
+          "id": "pm6ajcFagPM",
+          "url": "https://www.youtube.com/watch?v=pm6ajcFagPM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Constitucional",
+      "title": "Revisão final dos artigos expressamente previstos",
+      "blocks": [
+        {
+          "key": "126-1",
+          "date": "06/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟢 Exercícios de revisão da matéria toda | Direito Constitucional para Concursos | Aula 10",
+          "id": "9ADPbbdJizY",
+          "url": "https://www.youtube.com/watch?v=9ADPbbdJizY",
+          "status": "a triar"
+        },
+        {
+          "title": "Concurso Nacional Unificado - Aula de Direito Constitucional: Normas programáticas",
+          "id": "xPYTufgCEls",
+          "url": "https://www.youtube.com/watch?v=xPYTufgCEls",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Administração Pública: conceito, direta, indireta e órgãos",
+      "blocks": [
+        {
+          "key": "1-1",
+          "date": "02/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "0zX81-CaZwY",
+        "url": "https://www.youtube.com/watch?v=0zX81-CaZwY"
+      }
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Agentes públicos: espécies e noções",
+      "blocks": [
+        {
+          "key": "8-1",
+          "date": "09/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "3rXfAHL5Bzc",
+        "url": "https://www.youtube.com/watch?v=3rXfAHL5Bzc"
+      }
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Princípios expressos e reconhecidos da Administração",
+      "blocks": [
+        {
+          "key": "15-1",
+          "date": "16/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo para Concursos | Aula 01: Introdução, Fontes e Princípios Fundamentais",
+          "id": "0zfRw4BUZ64",
+          "url": "https://www.youtube.com/watch?v=0zfRw4BUZ64",
+          "status": "a triar"
+        },
+        {
+          "title": "📚 AULA 01 – PRINCÍPIOS DA ADMINISTRAÇÃO PÚBLICA | Direito Administrativo",
+          "id": "1j_dmLi84g0",
+          "url": "https://www.youtube.com/watch?v=1j_dmLi84g0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Poderes administrativos: hierárquico, disciplinar e regulamentar",
+      "blocks": [
+        {
+          "key": "22-1",
+          "date": "23/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "PODERES ADMINISTRATIVOS - Poder Hierárquico, Disciplinar, Regulamentar e de Polícia",
+          "id": "DwEVDNltS_g",
+          "url": "https://www.youtube.com/watch?v=DwEVDNltS_g",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Poder de polícia: conceito, atributos, ciclo e limites",
+      "blocks": [
+        {
+          "key": "29-1",
+          "date": "30/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo para Concursos | Aula 03: Poderes Administrativos e Poder de Polícia",
+          "id": "jnY2o_1oeug",
+          "url": "https://www.youtube.com/watch?v=jnY2o_1oeug",
+          "status": "a triar"
+        },
+        {
+          "title": "PODERES DA ADMINISTRAÇÃO PÚBLICA (Aula Completa) | Poderes Administrativos + Questões de Concursos",
+          "id": "H1m99HrzyFc",
+          "url": "https://www.youtube.com/watch?v=H1m99HrzyFc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Vinculação, discricionariedade, abuso e desvio de finalidade",
+      "blocks": [
+        {
+          "key": "36-1",
+          "date": "06/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Ato Administrativo Vinculado x Discricionário | Direito Administrativo para Concursos",
+          "id": "jbyo6fMRQ8w",
+          "url": "https://www.youtube.com/watch?v=jbyo6fMRQ8w",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Ato administrativo: elementos e atributos",
+      "blocks": [
+        {
+          "key": "43-1",
+          "date": "13/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🔴 Atributos do Ato Administrativo | Direito Administrativo para Concursos | Aula 14",
+          "id": "U1939ykaugY",
+          "url": "https://www.youtube.com/watch?v=U1939ykaugY",
+          "status": "a triar"
+        },
+        {
+          "title": "🔴 Atributos do Ato Administrativo (continuação + exercícios) | Dir. Adm. para Concursos | Aula 16",
+          "id": "q2iDELIY1LQ",
+          "url": "https://www.youtube.com/watch?v=q2iDELIY1LQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Atos vinculados/discricionários; anulação e revogação",
+      "blocks": [
+        {
+          "key": "50-1",
+          "date": "20/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo para Concursos | Aula 04: Atos Administrativos, Requisitos e Atributos",
+          "id": "dYHXa_OPeDI",
+          "url": "https://www.youtube.com/watch?v=dYHXa_OPeDI",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Serviços públicos: princípios, prestação e delegação",
+      "blocks": [
+        {
+          "key": "57-1",
+          "date": "27/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo para Concursos | Aula 07: Serviços Públicos, Concessões e Permissões",
+          "id": "FHVYcPB9Ar8",
+          "url": "https://www.youtube.com/watch?v=FHVYcPB9Ar8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Concessão, permissão e autorização; direitos do usuário",
+      "blocks": [
+        {
+          "key": "64-1",
+          "date": "03/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo para Concursos | Aula 07: Serviços Públicos, Concessões e Permissões",
+          "id": "FHVYcPB9Ar8",
+          "url": "https://www.youtube.com/watch?v=FHVYcPB9Ar8",
+          "status": "a triar"
+        },
+        {
+          "title": "Concessão, Permissão e Autorização Entenda as Diferenças (parte 1)",
+          "id": "P_AUYPbM9uY",
+          "url": "https://www.youtube.com/watch?v=P_AUYPbM9uY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Bens públicos: classificação, afetação e desafetação",
+      "blocks": [
+        {
+          "key": "71-1",
+          "date": "10/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo Você Precisa Saber: Utilização de bens públicos",
+          "id": "BtUs436pwA4",
+          "url": "https://www.youtube.com/watch?v=BtUs436pwA4",
+          "status": "a triar"
+        },
+        {
+          "title": "09.01.03. Aula de Afetação e Desafetação de Bens Públicos (Direito Administrativo)",
+          "id": "Nh64nJkTm0E",
+          "url": "https://www.youtube.com/watch?v=Nh64nJkTm0E",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Regime jurídico dos bens e uso por particulares",
+      "blocks": [
+        {
+          "key": "78-1",
+          "date": "17/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "REGIME JURÍDICO ADMINISTRATIVO: APRENDA DE VEZ! | AULA COMPLETA PARA CONCURSOS",
+          "id": "iVF6pBGxsOw",
+          "url": "https://www.youtube.com/watch?v=iVF6pBGxsOw",
+          "status": "a triar"
+        },
+        {
+          "title": "Direito Administrativo Você Precisa Saber: Utilização de bens públicos",
+          "id": "BtUs436pwA4",
+          "url": "https://www.youtube.com/watch?v=BtUs436pwA4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Responsabilidade civil do Estado: art. 37, §6º",
+      "blocks": [
+        {
+          "key": "85-1",
+          "date": "24/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Responsabilidade Civil do Estado: art. 37, §6º da CF explicado para concursos",
+          "id": "QZK_dwzmrwk",
+          "url": "https://www.youtube.com/watch?v=QZK_dwzmrwk",
+          "status": "a triar"
+        },
+        {
+          "title": "1 Direito Administrativo para Concursos - Tudo sobre Responsabilidade Civil do Estado",
+          "id": "SIqOIZz4f1s",
+          "url": "https://www.youtube.com/watch?v=SIqOIZz4f1s",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Excludentes/atenuantes e ação regressiva",
+      "blocks": [
+        {
+          "key": "92-1",
+          "date": "03/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo Você Precisa Saber:⁠Ações regressivas na responsabilidade civil do Estado",
+          "id": "rCaNZBYKx7o",
+          "url": "https://www.youtube.com/watch?v=rCaNZBYKx7o",
+          "status": "a triar"
+        },
+        {
+          "title": "Responsabilidade Civil do Estado -Excludentes/Atenuantes parte 2- Aula 144 -Tanaka-D Administrativo",
+          "id": "zBa4RJwDcmA",
+          "url": "https://www.youtube.com/watch?v=zBa4RJwDcmA",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Lei 13.022/2014: princípios e competências gerais/específicas",
+      "blocks": [
+        {
+          "key": "99-1",
+          "date": "10/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🔴 Revisão Completa + exercícios | Direito Administrativo para Concursos | Aula 09",
+          "id": "do1lmuSdUog",
+          "url": "https://www.youtube.com/watch?v=do1lmuSdUog",
+          "status": "a triar"
+        },
+        {
+          "title": "Direito Administrativo para concursos: princípios e conceitos gerais",
+          "id": "bUTLeUVV-CU",
+          "url": "https://www.youtube.com/watch?v=bUTLeUVV-CU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Lei 13.022/2014: requisitos, direitos, vedações e controle",
+      "blocks": [
+        {
+          "key": "106-1",
+          "date": "17/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🔴 Atributos do Ato Administrativo | Direito Administrativo para Concursos | Aula 14",
+          "id": "U1939ykaugY",
+          "url": "https://www.youtube.com/watch?v=U1939ykaugY",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos e Deveres Individuais e Coletivos - Direito Constitucional - Parte 4",
+          "id": "rK6bJjMdiTU",
+          "url": "https://www.youtube.com/watch?v=rK6bJjMdiTU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Corregedoria, ouvidoria e proteção de bens/serviços municipais",
+      "blocks": [
+        {
+          "key": "113-1",
+          "date": "24/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Princípios dos Serviços Públicos - Curso de Direito Administrativo",
+          "id": "lQHpKIQplGU",
+          "url": "https://www.youtube.com/watch?v=lQHpKIQplGU",
+          "status": "a triar"
+        },
+        {
+          "title": "12.01.09. Aula Do Recurso Administrativo e da Revisão (Direito Administrativo) - Parte 1",
+          "id": "jOfDEEhgBME",
+          "url": "https://www.youtube.com/watch?v=jOfDEEhgBME",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Revisão integrada: poderes, atos, polícia e responsabilidade",
+      "blocks": [
+        {
+          "key": "120-1",
+          "date": "31/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direito Administrativo para Concursos | Aula 03: Poderes Administrativos e Poder de Polícia",
+          "id": "jnY2o_1oeug",
+          "url": "https://www.youtube.com/watch?v=jnY2o_1oeug",
+          "status": "a triar"
+        },
+        {
+          "title": "🔴 Revisão de Exercícios (Poderes Administrativos) | Direito Administrativo para Concursos | Aula 05",
+          "id": "jC9go6ybOKI",
+          "url": "https://www.youtube.com/watch?v=jC9go6ybOKI",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Administrativo",
+      "title": "Revisão final com questões no padrão da banca",
+      "blocks": [
+        {
+          "key": "127-1",
+          "date": "07/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "SUPER REVISÃO DE VÉSPERA - PF ADMINISTRATIVO",
+          "id": "LdD2jEqXyYI",
+          "url": "https://www.youtube.com/watch?v=LdD2jEqXyYI",
+          "status": "a triar"
+        },
+        {
+          "title": "🔴 Exercícios sobre Ato Administrativo (revisão geral) | Dir. Administrativo para Concursos | Aula 17",
+          "id": "GDjXwrz2pzE",
+          "url": "https://www.youtube.com/watch?v=GDjXwrz2pzE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Conceito, características, universalidade, indivisibilidade e interdependência",
+      "blocks": [
+        {
+          "key": "2-1",
+          "date": "03/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "WpNv6qwnCS0",
+        "url": "https://www.youtube.com/watch?v=WpNv6qwnCS0"
+      }
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Dignidade humana, igualdade e não discriminação",
+      "blocks": [
+        {
+          "key": "9-1",
+          "date": "10/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "DUDH (ART. 1 AO 10) | AULA RESUMO PARA CONCURSOS",
+          "id": "Ode4Edj8SlQ",
+          "url": "https://www.youtube.com/watch?v=Ode4Edj8SlQ",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos de IGUALDADE e NÃO DISCRIMINAÇÃO - Combate ao Racismo e Proteção das Minorias | D. Humanos",
+          "id": "pbZyWVIurIE",
+          "url": "https://www.youtube.com/watch?v=pbZyWVIurIE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Declaração Universal dos Direitos Humanos: direitos fundamentais",
+      "blocks": [
+        {
+          "key": "16-1",
+          "date": "17/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
+          "id": "qAw2pzaQdGg",
+          "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Convenção Americana: integridade, liberdade e garantias judiciais",
+      "blocks": [
+        {
+          "key": "23-1",
+          "date": "24/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concurso PC SP: Aula de Direitos Humanos | Convenção Americana de Direitos Humanos",
+          "id": "HZqZygyBhTs",
+          "url": "https://www.youtube.com/watch?v=HZqZygyBhTs",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+          "id": "5xJDPDdf4oo",
+          "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Comissão e Corte Interamericanas; proteção judicial",
+      "blocks": [
+        {
+          "key": "30-1",
+          "date": "31/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "DIREITOS HUMANOS - COMISSÃO E CORTE INTERAMERICANA - PROF. NILTON MATOS",
+          "id": "8T_uMdTuc4k",
+          "url": "https://www.youtube.com/watch?v=8T_uMdTuc4k",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+          "id": "5xJDPDdf4oo",
+          "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Direitos humanos na CF; tratados e art. 5º, §§2º e 3º",
+      "blocks": [
+        {
+          "key": "37-1",
+          "date": "07/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
+          "id": "qAw2pzaQdGg",
+          "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+          "id": "5xJDPDdf4oo",
+          "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Aplicação na GCM: atendimento, vítimas, custódia e não discriminação",
+      "blocks": [
+        {
+          "key": "44-1",
+          "date": "14/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+          "id": "8LEPdVizEmg",
+          "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
+          "status": "a triar"
+        },
+        {
+          "title": "GMA 2026 | DIREITOS HUMANOS – REVISÃO POR QUESTÕES | AULA GRATUITA",
+          "id": "MV456eTSZzs",
+          "url": "https://www.youtube.com/watch?v=MV456eTSZzs",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Prisão em flagrante: CPP arts. 301 e 302",
+      "blocks": [
+        {
+          "key": "51-1",
+          "date": "21/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Prisão em Flagrante: espécies (arts. 301 e 302 do CPP)",
+          "id": "dnFWpSW1ryU",
+          "url": "https://www.youtube.com/watch?v=dnFWpSW1ryU",
+          "status": "a triar"
+        },
+        {
+          "title": "Prisão em Flagrante (Arts. 301/310 do CPP) - Live #006 Concurso Polícia Civil",
+          "id": "6XQ_MbsWd40",
+          "url": "https://www.youtube.com/watch?v=6XQ_MbsWd40",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Procedimentos da prisão: arts. 303 a 310; comunicação e nota de culpa",
+      "blocks": [
+        {
+          "key": "58-1",
+          "date": "28/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CÓDIGO DE PROCESSO PENAL (CPP) | ARTIGOS 301 AO 310-A",
+          "id": "IY7_2o5zxJc",
+          "url": "https://www.youtube.com/watch?v=IY7_2o5zxJc",
+          "status": "a triar"
+        },
+        {
+          "title": "Prisão em Flagrante (Arts. 301/310 do CPP) - Live #006 Concurso Polícia Civil",
+          "id": "6XQ_MbsWd40",
+          "url": "https://www.youtube.com/watch?v=6XQ_MbsWd40",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Flagrante preparado e esperado; Súmula 145 STF",
+      "blocks": [
+        {
+          "key": "65-1",
+          "date": "04/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "DicasDSO - Processo Penal -  Flagrante: Esperado e Preparado - Com Juliano Yamakawa",
+          "id": "9fDNEN_WYek",
+          "url": "https://www.youtube.com/watch?v=9fDNEN_WYek",
+          "status": "a triar"
+        },
+        {
+          "title": "Bate Papo com Milena Sapienza - Aula de Direito Penal: Flagrante preparado x Flagrante esperado",
+          "id": "FIsqIEjD90E",
+          "url": "https://www.youtube.com/watch?v=FIsqIEjD90E",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Busca pessoal e domiciliar: CPP arts. 240 a 250",
+      "blocks": [
+        {
+          "key": "72-1",
+          "date": "11/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CÓDIGO DE PROCESSO PENAL (CPP) | ARTIGOS 240 AO 250",
+          "id": "Dwro0d-Wmag",
+          "url": "https://www.youtube.com/watch?v=Dwro0d-Wmag",
+          "status": "a triar"
+        },
+        {
+          "title": "CPP: Arts. 240 a 250 - Da busca e apreensão em processos penais",
+          "id": "08m7HDMYBQQ",
+          "url": "https://www.youtube.com/watch?v=08m7HDMYBQQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Fundada suspeita: art. 244; limites e ingresso domiciliar",
+      "blocks": [
+        {
+          "key": "79-1",
+          "date": "18/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "AULA 02: Fundada Suspeita - Não pode na Busca Veicular",
+          "id": "3D0PI_AnV9A",
+          "url": "https://www.youtube.com/watch?v=3D0PI_AnV9A",
+          "status": "a triar"
+        },
+        {
+          "title": "AULA 05: Fundada Suspeita - Não pode na entrada em Domicílio",
+          "id": "oP5cb2Ud6xc",
+          "url": "https://www.youtube.com/watch?v=oP5cb2Ud6xc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Presunção de inocência, custódia e controle judicial",
+      "blocks": [
+        {
+          "key": "86-1",
+          "date": "25/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aula 14 - Direitos e Deveres Individuais e Coletivos | Parte 2",
+          "id": "eY6bzpBgIuU",
+          "url": "https://www.youtube.com/watch?v=eY6bzpBgIuU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Direitos da pessoa presa: silêncio, advogado e comunicação",
+      "blocks": [
+        {
+          "key": "93-1",
+          "date": "04/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+          "id": "8LEPdVizEmg",
+          "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos Humanos para Concursos Públicos - Profª. Elisa Moreira",
+          "id": "5xJDPDdf4oo",
+          "url": "https://www.youtube.com/watch?v=5xJDPDdf4oo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Integridade, tortura, tratamentos cruéis e Regras de Mandela",
+      "blocks": [
+        {
+          "key": "100-1",
+          "date": "11/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
+          "id": "qAw2pzaQdGg",
+          "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
+          "status": "a triar"
+        },
+        {
+          "title": "TURMA DE QUESTÕES - Regras de Mandela - Direitos Humanos para o  Concurso Público da PPCE",
+          "id": "YIyRvl4aPZU",
+          "url": "https://www.youtube.com/watch?v=YIyRvl4aPZU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "SV 11, audiência de custódia, relaxamento e liberdade provisória",
+      "blocks": [
+        {
+          "key": "107-1",
+          "date": "18/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+          "id": "8LEPdVizEmg",
+          "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
+          "status": "a triar"
+        },
+        {
+          "title": "#1 - O que é a audiência de custódia?",
+          "id": "TnRkl3oEqg4",
+          "url": "https://www.youtube.com/watch?v=TnRkl3oEqg4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Lei 9.099/1995: TCO e arts. 69 a 76",
+      "blocks": [
+        {
+          "key": "114-1",
+          "date": "25/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Law 9.099/95 - Arts. 69 to 76 (Preliminary Phase)",
+          "id": "bWeatJyzqZQ",
+          "url": "https://www.youtube.com/watch?v=bWeatJyzqZQ",
+          "status": "a triar"
+        },
+        {
+          "title": "Direitos Humanos para Concursos em UMA AULA - Prof. Géssica Ehle",
+          "id": "8LEPdVizEmg",
+          "url": "https://www.youtube.com/watch?v=8LEPdVizEmg",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "ECA: apreensão de adolescente, arts. 171 a 178",
+      "blocks": [
+        {
+          "key": "121-1",
+          "date": "01/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "ECA ATUALIZADO: Estatuto da Criança e do adolescente | Eca para Concursos",
+          "id": "gIXZ1YFTOJY",
+          "url": "https://www.youtube.com/watch?v=gIXZ1YFTOJY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 2,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Direitos Humanos",
+      "title": "Revisão final de direitos humanos, prisão e busca",
+      "blocks": [
+        {
+          "key": "128-1",
+          "date": "08/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Declaração Universal dos Direitos Humanos - artigo por artigo",
+          "id": "qAw2pzaQdGg",
+          "url": "https://www.youtube.com/watch?v=qAw2pzaQdGg",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei Orgânica: organização municipal e competências",
+      "blocks": [
+        {
+          "key": "3-1",
+          "date": "04/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        },
+        {
+          "title": "CONCURSO PALHANO/CE 2026 | LEI ORGÂNICA DE PALHANO | Aula 02 | Competências e Vedações",
+          "id": "jTo2UTW6E2g",
+          "url": "https://www.youtube.com/watch?v=jTo2UTW6E2g",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei Orgânica: Poderes municipais e composição",
+      "blocks": [
+        {
+          "key": "10-1",
+          "date": "11/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "DMAE Uberlândia MG 2026: Todo Poder Emana do Povo | Lei Orgânica Aula 03",
+          "id": "dFoNEuwkOwA",
+          "url": "https://www.youtube.com/watch?v=dFoNEuwkOwA",
+          "status": "a triar"
+        },
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei Orgânica: Administração Pública e servidores",
+      "blocks": [
+        {
+          "key": "17-1",
+          "date": "18/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        },
+        {
+          "title": "CONCURSO PREF. VISEU/PA: Lei Orgânica do Município de Viseu | Com o Profº. CAYNÃ GAZELE",
+          "id": "wJE_AgleyG0",
+          "url": "https://www.youtube.com/watch?v=wJE_AgleyG0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei 1.989/2003: criação, organização e atribuições da GCM",
+      "blocks": [
+        {
+          "key": "24-1",
+          "date": "25/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONHECIMENTOS ESPECÍFICOS  PARA CONCURSOS DE GUARDA CIVIL MUNICIPAL - Constituição Federal/88.",
+          "id": "JvQf9BRsplc",
+          "url": "https://www.youtube.com/watch?v=JvQf9BRsplc",
+          "status": "a triar"
+        },
+        {
+          "title": "🚨 GCM VALENÇA-BA | LEI 1.968/2008 - CRIAÇÃO DA GUARDA MUNICIPAL",
+          "id": "p3wPvgjy-XU",
+          "url": "https://www.youtube.com/watch?v=p3wPvgjy-XU",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei 1.989/2003: jornada, regime de trabalho e escalas; arts. 28 a 31",
+      "blocks": [
+        {
+          "key": "31-1",
+          "date": "01/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Legislação Municipal - Lei Complementar 01/1991 - Aula 01",
+          "id": "ijMOTrPIeOo",
+          "url": "https://www.youtube.com/watch?v=ijMOTrPIeOo",
+          "status": "a triar"
+        },
+        {
+          "title": "Jornada ESTATUTO DO SERVIDOR PÚBLICO MUNICIPAL DE MANAUS - AULA 1",
+          "id": "41Yk8cSMQNY",
+          "url": "https://www.youtube.com/watch?v=41Yk8cSMQNY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "LC 023/2013: estrutura administrativa pertinente",
+      "blocks": [
+        {
+          "key": "38-1",
+          "date": "08/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        },
+        {
+          "title": "Aula 02 - Lei Orgânica Municipal - Processo Legislativo - Prof. Alan Vinícius e Acerte Concursos",
+          "id": "48mQdUuEgvM",
+          "url": "https://www.youtube.com/watch?v=48mQdUuEgvM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "LC 010/2017: cargo de GCM, requisitos e atribuições",
+      "blocks": [
+        {
+          "key": "45-1",
+          "date": "15/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concurso Guarda Municipal (Lei 13.022 artigos 1, 2 e 3 explicados) Aula 01",
+          "id": "GvHqxiwp1pc",
+          "url": "https://www.youtube.com/watch?v=GvHqxiwp1pc",
+          "status": "a triar"
+        },
+        {
+          "title": "CONHECIMENTOS ESPECÍFICOS  PARA CONCURSOS DE GUARDA CIVIL MUNICIPAL - Constituição Federal/88.",
+          "id": "JvQf9BRsplc",
+          "url": "https://www.youtube.com/watch?v=JvQf9BRsplc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "LCs 014/2017 e 020/2018: alterações pertinentes ao cargo",
+      "blocks": [
+        {
+          "key": "52-1",
+          "date": "22/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Legislação Municipal - Lei Complementar 01/1991 - Aula 01",
+          "id": "ijMOTrPIeOo",
+          "url": "https://www.youtube.com/watch?v=ijMOTrPIeOo",
+          "status": "a triar"
+        },
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "LC 053/2021 e LC 096/2025: alterações e estrutura atual",
+      "blocks": [
+        {
+          "key": "59-1",
+          "date": "29/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei 1.366/1992: deveres dos servidores",
+      "blocks": [
+        {
+          "key": "66-1",
+          "date": "05/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Direitos, Deveres e Responsabilizações dos Servidores Públicos - Aula Completa",
+          "id": "dEBehNk6EUU",
+          "url": "https://www.youtube.com/watch?v=dEBehNk6EUU",
+          "status": "a triar"
+        },
+        {
+          "title": "Direito Administrativo: Lei 8112-90 - Comentada para Concursos Públicos",
+          "id": "mHupt05GFso",
+          "url": "https://www.youtube.com/watch?v=mHupt05GFso",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Lei 1.366/1992: proibições, responsabilidades e disciplina",
+      "blocks": [
+        {
+          "key": "73-1",
+          "date": "12/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONCURSO PBH - AULA LEI  7.169 DE 1996  | Do Regime Disciplinar do Servidor - PARTE 1",
+          "id": "hscdv24NSvc",
+          "url": "https://www.youtube.com/watch?v=hscdv24NSvc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Revisão comparativa das leis municipais do edital",
+      "blocks": [
+        {
+          "key": "80-1",
+          "date": "19/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        },
+        {
+          "title": "Revisão por Questões - Leis Municipais - Serafina Corrêa",
+          "id": "N5lWsqrmjEs",
+          "url": "https://www.youtube.com/watch?v=N5lWsqrmjEs",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Questões sobre Lei Orgânica e competências",
+      "blocks": [
+        {
+          "key": "87-1",
+          "date": "26/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        },
+        {
+          "title": "TOP 4 - Direito Constitucional | GABARITE LEI ORGÂNICA MUNICIPAL: O Guia Definitivo Para Concursos!",
+          "id": "CPt4O0OT5h8",
+          "url": "https://www.youtube.com/watch?v=CPt4O0OT5h8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Questões sobre Lei 1.989/2003 e jornada",
+      "blocks": [
+        {
+          "key": "94-1",
+          "date": "05/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Questões sobre LCs e requisitos do cargo",
+      "blocks": [
+        {
+          "key": "101-1",
+          "date": "12/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "✅Concurso GCM - Caderno de QUESTÕES ESPECÍFICAS",
+          "id": "iMf4lM6X_cE",
+          "url": "https://www.youtube.com/watch?v=iMf4lM6X_cE",
+          "status": "a triar"
+        },
+        {
+          "title": "CONTENDA/PR: Questões de Legislação Comentadas para o Concurso",
+          "id": "JxrqQIR15hQ",
+          "url": "https://www.youtube.com/watch?v=JxrqQIR15hQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Questões sobre Estatuto dos Servidores",
+      "blocks": [
+        {
+          "key": "108-1",
+          "date": "19/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "AULA 01 - QUESTÕES DO ESTATUTO DOS SERVIDORES PÚBLICOS - DL 220/75 E D.2479/79 - PC - PGE - TJ - TCE",
+          "id": "RdzTmy66vj0",
+          "url": "https://www.youtube.com/watch?v=RdzTmy66vj0",
+          "status": "a triar"
+        },
+        {
+          "title": "Como estudar para concursos municipais: pontos mais cobrados de Estatuto dos Servidores Públicos",
+          "id": "OodQIh5jYP4",
+          "url": "https://www.youtube.com/watch?v=OodQIh5jYP4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Revisão de artigos e literalidade das leis locais",
+      "blocks": [
+        {
+          "key": "115-1",
+          "date": "26/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Legislação Municipal: Segredos Que as Bancas Escondem",
+          "id": "7yXuFBFLgyU",
+          "url": "https://www.youtube.com/watch?v=7yXuFBFLgyU",
+          "status": "a triar"
+        },
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Revisão integrada das normas municipais",
+      "blocks": [
+        {
+          "key": "122-1",
+          "date": "02/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concursos Municipais - Como Estudar QUALQUER Lei Orgânica do jeito certo",
+          "id": "HqoFkHO8VXE",
+          "url": "https://www.youtube.com/watch?v=HqoFkHO8VXE",
+          "status": "a triar"
+        },
+        {
+          "title": "LEGISLAÇÃO MUNICIPAL – REVISÃO GRATUITA | GM ARACAJU | MISSÃO GABARITAR",
+          "id": "HhhCS_OVuKQ",
+          "url": "https://www.youtube.com/watch?v=HhhCS_OVuKQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Municipal",
+      "title": "Revisão final legislação municipal",
+      "blocks": [
+        {
+          "key": "129-1",
+          "date": "09/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "REVISÃO FINAL SMS/BH: Legislação Municipal | Com o Profº. Caynã Gazele",
+          "id": "c5EGJ1uc-Tk",
+          "url": "https://www.youtube.com/watch?v=c5EGJ1uc-Tk",
+          "status": "a triar"
+        },
+        {
+          "title": "REVISÃO FINAL GCM NITERÓI-RJ | AULA 03 - LEGISLAÇÃO MUNICIPAL",
+          "id": "Afds9Gd3swY",
+          "url": "https://www.youtube.com/watch?v=Afds9Gd3swY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Proposições simples e compostas; conectivos",
+      "blocks": [
+        {
+          "key": "4-0",
+          "date": "05/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "2oSnGJdutLg",
+        "url": "https://www.youtube.com/watch?v=2oSnGJdutLg"
+      }
+    },
+    {
+      "subject": "RLM",
+      "title": "Tabelas-verdade e valores lógicos",
+      "blocks": [
+        {
+          "key": "11-0",
+          "date": "12/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "9cq5MZu8Pxs",
+        "url": "https://www.youtube.com/watch?v=9cq5MZu8Pxs"
+      }
+    },
+    {
+      "subject": "RLM",
+      "title": "Negação, equivalência, tautologia, contradição e contingência",
+      "blocks": [
+        {
+          "key": "18-0",
+          "date": "19/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Proposição, Conectivos, Tabela Verdade, Tautologia, Contradição e Contingência - RLM",
+          "id": "zXNI9Jtjuog",
+          "url": "https://www.youtube.com/watch?v=zXNI9Jtjuog",
+          "status": "a triar"
+        },
+        {
+          "title": "🧠 Tautologia Contradição Contingência 🧑🏻‍🚀 Teoria + Resolução de Questões de concursos #Concursos",
+          "id": "0sC4UM_Mnxk",
+          "url": "https://www.youtube.com/watch?v=0sC4UM_Mnxk",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Argumentos, validade e diagramas lógicos",
+      "blocks": [
+        {
+          "key": "25-0",
+          "date": "26/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "RLM para Concursos: Aprenda o que são Argumentações Lógicas de uma forma fácil e rápida",
+          "id": "5NPPjMh_ulo",
+          "url": "https://www.youtube.com/watch?v=5NPPjMh_ulo",
+          "status": "a triar"
+        },
+        {
+          "title": "RLM - Aula 6: Argumentos Lógicos: dedução, indução, analogia, falácia, silogismos e validade.",
+          "id": "ufqsMQqgdw4",
+          "url": "https://www.youtube.com/watch?v=ufqsMQqgdw4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Sequências numéricas, letras e figuras",
+      "blocks": [
+        {
+          "key": "32-0",
+          "date": "02/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Curso de Raciocínio Lógico Sequência de letras e números Teste Psicotécnico Detran e concursos RLM",
+          "id": "LsDj819fGK8",
+          "url": "https://www.youtube.com/watch?v=LsDj819fGK8",
+          "status": "a triar"
+        },
+        {
+          "title": "Curso de Raciocínio Lógico Sequência de letras e números Teste Psicotécnico Detran e concursos",
+          "id": "JljVDZo4X7I",
+          "url": "https://www.youtube.com/watch?v=JljVDZo4X7I",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Conjuntos numéricos e operações; expressões",
+      "blocks": [
+        {
+          "key": "39-0",
+          "date": "09/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concurso BANPARÁ - Aula de RLM: Operações com Conjuntos - Resolução de questões",
+          "id": "0TS_CCylGDg",
+          "url": "https://www.youtube.com/watch?v=0TS_CCylGDg",
+          "status": "a triar"
+        },
+        {
+          "title": "🟡 Números Inteiros e Decimais | RLM para Concursos | Aula 01",
+          "id": "yHQqRb7YMsE",
+          "url": "https://www.youtube.com/watch?v=yHQqRb7YMsE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Múltiplos, divisores, MMC e MDC",
+      "blocks": [
+        {
+          "key": "46-0",
+          "date": "16/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Múltiplos e Divisores (MMC e MDC) | Descomplicando RLM com Waguinho.",
+          "id": "PLPXS25M-4A",
+          "url": "https://www.youtube.com/watch?v=PLPXS25M-4A",
+          "status": "a triar"
+        },
+        {
+          "title": "Matemática para Concursos 2026 — Aula 01: Múltiplos e Divisores (Conjuntos Numéricos) | Concurso",
+          "id": "YtD6drOWjJ8",
+          "url": "https://www.youtube.com/watch?v=YtD6drOWjJ8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Razão, proporção e regra de três simples",
+      "blocks": [
+        {
+          "key": "53-0",
+          "date": "23/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "✅ Regra de Três Simples x Composta: o que muda na hora de resolver",
+          "id": "RBpDIg_a5Nw",
+          "url": "https://www.youtube.com/watch?v=RBpDIg_a5Nw",
+          "status": "a triar"
+        },
+        {
+          "title": "RLM 04 – Proporcionalidade | Razão, proporção e regra de três para concursos",
+          "id": "Tvi04HuzZ0w",
+          "url": "https://www.youtube.com/watch?v=Tvi04HuzZ0w",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Grandezas direta e inversamente proporcionais",
+      "blocks": [
+        {
+          "key": "60-0",
+          "date": "30/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟡 Grandezas Diretamente e Inversamente Proporcionais | RLM para Concursos | Aula 12",
+          "id": "sjM1WWPPh_8",
+          "url": "https://www.youtube.com/watch?v=sjM1WWPPh_8",
+          "status": "a triar"
+        },
+        {
+          "title": "Grandezas diretamente e inversamente proporcionais",
+          "id": "WCy0M6coR24",
+          "url": "https://www.youtube.com/watch?v=WCy0M6coR24",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Porcentagem e problemas aplicados",
+      "blocks": [
+        {
+          "key": "67-0",
+          "date": "06/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aprendendo Porcentagem e Proporção - RLM para CONCURSOS",
+          "id": "tr0YjMS22T0",
+          "url": "https://www.youtube.com/watch?v=tr0YjMS22T0",
+          "status": "a triar"
+        },
+        {
+          "title": "🟡 Porcentagem | RLM para Concursos | Aula 07",
+          "id": "3BBXXQcGDSE",
+          "url": "https://www.youtube.com/watch?v=3BBXXQcGDSE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Médias e problemas com dados",
+      "blocks": [
+        {
+          "key": "74-0",
+          "date": "13/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟡 Números Inteiros e Decimais | RLM para Concursos | Aula 01",
+          "id": "yHQqRb7YMsE",
+          "url": "https://www.youtube.com/watch?v=yHQqRb7YMsE",
+          "status": "a triar"
+        },
+        {
+          "title": "AULA EXTRA SEMANA GABARITANDO RLM PARA CONCURSOS",
+          "id": "GIfVGAbSpz0",
+          "url": "https://www.youtube.com/watch?v=GIfVGAbSpz0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Equações e inequações do 1º grau",
+      "blocks": [
+        {
+          "key": "81-0",
+          "date": "20/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Equações do 1º grau PARA CONCURSO - Curso completo - aula 1",
+          "id": "IxFblgd8Atc",
+          "url": "https://www.youtube.com/watch?v=IxFblgd8Atc",
+          "status": "a triar"
+        },
+        {
+          "title": "Como Interpretar Problemas envolvendo Equações do 1º Grau.",
+          "id": "ryf8lecNU-g",
+          "url": "https://www.youtube.com/watch?v=ryf8lecNU-g",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Equações do 2º grau e problemas",
+      "blocks": [
+        {
+          "key": "88-0",
+          "date": "27/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🔴 Equação do 2° Grau  - Resolução de Problemas  - Professora Angela Matemática",
+          "id": "AXyRnYvfgoU",
+          "url": "https://www.youtube.com/watch?v=AXyRnYvfgoU",
+          "status": "a triar"
+        },
+        {
+          "title": "PROBLEMA DE MATEMÁTICA COM EQUAÇÃO DO 2º GRAU #2  - Prof Robson Liers - Mathematicamente",
+          "id": "4fK1lou06Bk",
+          "url": "https://www.youtube.com/watch?v=4fK1lou06Bk",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Contagem, princípio multiplicativo e combinatória",
+      "blocks": [
+        {
+          "key": "95-0",
+          "date": "06/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "O Princípio Fundamental da Contagem (PFC) | Análise Combinatória - Curso Completo (Aula 01)",
+          "id": "6QsrR9QFLro",
+          "url": "https://www.youtube.com/watch?v=6QsrR9QFLro",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Probabilidade básica",
+      "blocks": [
+        {
+          "key": "102-0",
+          "date": "13/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Como Gabaritar PROBABILIDADE em Concursos | Felippe Loureiro",
+          "id": "ik1PPMMoMng",
+          "url": "https://www.youtube.com/watch?v=ik1PPMMoMng",
+          "status": "a triar"
+        },
+        {
+          "title": "🟡 Números Inteiros e Decimais | RLM para Concursos | Aula 01",
+          "id": "yHQqRb7YMsE",
+          "url": "https://www.youtube.com/watch?v=yHQqRb7YMsE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Problemas mistos com operações e proporções",
+      "blocks": [
+        {
+          "key": "109-0",
+          "date": "20/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aprendendo Porcentagem e Proporção - RLM para CONCURSOS",
+          "id": "tr0YjMS22T0",
+          "url": "https://www.youtube.com/watch?v=tr0YjMS22T0",
+          "status": "a triar"
+        },
+        {
+          "title": "🟡 Operações com Frações | RLM para Concursos | Aula 04",
+          "id": "483ErtDlc0o",
+          "url": "https://www.youtube.com/watch?v=483ErtDlc0o",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Revisão de lógica proposicional",
+      "blocks": [
+        {
+          "key": "116-0",
+          "date": "27/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Como gabaritar Raciocínio Lógico Matemático (RLM) em concursos públicos",
+          "id": "QnRd-Cq2rAM",
+          "url": "https://www.youtube.com/watch?v=QnRd-Cq2rAM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "RLM",
+      "title": "Revisão de matemática aplicada com questões",
+      "blocks": [
+        {
+          "key": "123-0",
+          "date": "03/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟡 Exercícios de Revisão (tudo até aqui) | RLM para Concursos | Aula 09",
+          "id": "fQEB-POR3gg",
+          "url": "https://www.youtube.com/watch?v=fQEB-POR3gg",
+          "status": "a triar"
+        },
+        {
+          "title": "🟡 Números Inteiros e Decimais | RLM para Concursos | Aula 01",
+          "id": "yHQqRb7YMsE",
+          "url": "https://www.youtube.com/watch?v=yHQqRb7YMsE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Hardware, software, sistemas operacionais e periféricos",
+      "blocks": [
+        {
+          "key": "4-1",
+          "date": "05/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "publicado",
+      "candidates": [],
+      "video": {
+        "id": "3WjPXjhH4zY",
+        "url": "https://www.youtube.com/watch?v=3WjPXjhH4zY"
+      }
+    },
+    {
+      "subject": "TIC",
+      "title": "Arquivos, pastas e gerenciamento de programas",
+      "blocks": [
+        {
+          "key": "11-1",
+          "date": "12/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "📕Aula 01 | Noções de sistema operacional (ambientes Linux e Windows) | Pastas e Arquivos #cebraspe",
+          "id": "uPifIroWQ_A",
+          "url": "https://www.youtube.com/watch?v=uPifIroWQ_A",
+          "status": "a triar"
+        },
+        {
+          "title": "Conceitos de organização e gerenciamento de arquivos, pastas e programas, instalação de periféricos",
+          "id": "XyL9hK0OrWM",
+          "url": "https://www.youtube.com/watch?v=XyL9hK0OrWM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Editor de textos: recursos e operações básicas",
+      "blocks": [
+        {
+          "key": "18-1",
+          "date": "19/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Editores de textos eletrônicos, conceitos básicos de operação com arquivos em ambiente Windows, Word",
+          "id": "ooBsSayJNZI",
+          "url": "https://www.youtube.com/watch?v=ooBsSayJNZI",
+          "status": "a triar"
+        },
+        {
+          "title": "Editor de Textos: LibreOffice/Apache OpenOffice – Writer | Concurso São Caetano do Sul 2023 | IDECAN",
+          "id": "TJEXR20OQXQ",
+          "url": "https://www.youtube.com/watch?v=TJEXR20OQXQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Planilhas: células, fórmulas e operações básicas",
+      "blocks": [
+        {
+          "key": "25-1",
+          "date": "26/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Excel para concurso: o que cai em prova de concurso?",
+          "id": "Q7bsk0Ho8C8",
+          "url": "https://www.youtube.com/watch?v=Q7bsk0Ho8C8",
+          "status": "a triar"
+        },
+        {
+          "title": "EXCEL | AULA RESUMO PARA CONCURSOS",
+          "id": "YIReg28EgZ4",
+          "url": "https://www.youtube.com/watch?v=YIReg28EgZ4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Apresentações e suítes livres/proprietárias",
+      "blocks": [
+        {
+          "key": "32-1",
+          "date": "02/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "01 | Conceitos básicos e modos de utilização de tecnologias | Concurso Estância Turística de Salto",
+          "id": "7HIeqLz1zOE",
+          "url": "https://www.youtube.com/watch?v=7HIeqLz1zOE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Redes: LAN, MAN, WAN e comunicação de dados",
+      "blocks": [
+        {
+          "key": "39-1",
+          "date": "09/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "TIPOS DE REDES I ATENDENTE COMERCIAL I Concurso Correios 2025",
+          "id": "EqFaVdVGFf4",
+          "url": "https://www.youtube.com/watch?v=EqFaVdVGFf4",
+          "status": "a triar"
+        },
+        {
+          "title": "Explicando Classificação das Redes PAN, LAN, MAN... #02 Curso de Rede de Computadores",
+          "id": "JvgBG7fatJY",
+          "url": "https://www.youtube.com/watch?v=JvgBG7fatJY",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Meios de transmissão e equipamentos de rede",
+      "blocks": [
+        {
+          "key": "46-1",
+          "date": "16/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Questões de Meios de Transmissão | Cabos, Coaxial, fibra | Informática Para Concursos",
+          "id": "SQJc0YWTKys",
+          "url": "https://www.youtube.com/watch?v=SQJc0YWTKys",
+          "status": "a triar"
+        },
+        {
+          "title": "quais são os EQUIPAMENTOS DE REDE? | Redes de computadores do ZERO! Iniciante, comece aqui!",
+          "id": "wx4EskDVksQ",
+          "url": "https://www.youtube.com/watch?v=wx4EskDVksQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Internet, intranet, navegação, pesquisa e e-mail",
+      "blocks": [
+        {
+          "key": "53-1",
+          "date": "23/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "06 | Internet: Intranet, Extranet | NOÇÕES DE INFORMÁTICA | Banca IDECAN 2023 / 2024.",
+          "id": "XI91PKtdHr0",
+          "url": "https://www.youtube.com/watch?v=XI91PKtdHr0",
+          "status": "a triar"
+        },
+        {
+          "title": "Concurso Correios - Aula de Informática: Conceitos De Internet E Intranet - Resolução de questões",
+          "id": "y_oBdBkw7jo",
+          "url": "https://www.youtube.com/watch?v=y_oBdBkw7jo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Nuvem: sincronização, compartilhamento e backup",
+      "blocks": [
+        {
+          "key": "60-1",
+          "date": "30/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Procedimentos de backup. Armazenamento de dados na nuvem (cloud storage) | Informática Concurso 2026",
+          "id": "9cIorTvn28s",
+          "url": "https://www.youtube.com/watch?v=9cIorTvn28s",
+          "status": "a triar"
+        },
+        {
+          "title": "Concurso PRF - Aula de Informática: Nuvem (\"cloud computing\" e \"cloud storage\")",
+          "id": "sXlrt8Lg3uo",
+          "url": "https://www.youtube.com/watch?v=sXlrt8Lg3uo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Segurança: confidencialidade, integridade e disponibilidade",
+      "blocks": [
+        {
+          "key": "67-1",
+          "date": "06/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Informática para Concursos: Segurança da informação",
+          "id": "9-vBec_KJfM",
+          "url": "https://www.youtube.com/watch?v=9-vBec_KJfM",
+          "status": "a triar"
+        },
+        {
+          "title": "Segurança da Informação p Concursos | Confidencialidade Integridade Disponibilidade e Autenticidade",
+          "id": "C8ZTng3xRiA",
+          "url": "https://www.youtube.com/watch?v=C8ZTng3xRiA",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Senhas, controle de acesso, vírus e malware",
+      "blocks": [
+        {
+          "key": "74-1",
+          "date": "13/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Informática para Concursos: Segurança da informação",
+          "id": "9-vBec_KJfM",
+          "url": "https://www.youtube.com/watch?v=9-vBec_KJfM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Engenharia social, phishing e golpes digitais",
+      "blocks": [
+        {
+          "key": "81-1",
+          "date": "20/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Ninguém te explicou Phishing ASSIM! (O Guia Definitivo)",
+          "id": "xh3rFtmGFmM",
+          "url": "https://www.youtube.com/watch?v=xh3rFtmGFmM",
+          "status": "a triar"
+        },
+        {
+          "title": "Fraudes e Engenharia Social: Identifique e Previna Ataques",
+          "id": "43MZDus9H54",
+          "url": "https://www.youtube.com/watch?v=43MZDus9H54",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Prevenção e orientação à vítima de fraude eletrônica",
+      "blocks": [
+        {
+          "key": "88-1",
+          "date": "27/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Gestão de Prevenção a Fraudes",
+          "id": "tXMzlUAgE2o",
+          "url": "https://www.youtube.com/watch?v=tXMzlUAgE2o",
+          "status": "a triar"
+        },
+        {
+          "title": "Phishing e a segurança da informação | Informática para concursos",
+          "id": "bKO3jVz2Roo",
+          "url": "https://www.youtube.com/watch?v=bKO3jVz2Roo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "IA, aprendizado de máquina, IA generativa e prompts",
+      "blocks": [
+        {
+          "key": "95-1",
+          "date": "06/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONCURSO PÚBLICO: como resolver questões usando Inteligência Artificial (PROMPT PRONTO na descrição)",
+          "id": "UgW95AwMl-k",
+          "url": "https://www.youtube.com/watch?v=UgW95AwMl-k",
+          "status": "a triar"
+        },
+        {
+          "title": "Inteligência Artificial para Concursos: Dominando o Gemini | Aula 03",
+          "id": "4wgoKyNxkag",
+          "url": "https://www.youtube.com/watch?v=4wgoKyNxkag",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "IA na segurança pública: vídeo e reconhecimento facial",
+      "blocks": [
+        {
+          "key": "102-1",
+          "date": "13/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Reconhecimento facial - o uso na segurança pública | O ASSUNTO",
+          "id": "uj9G-tVeOiU",
+          "url": "https://www.youtube.com/watch?v=uj9G-tVeOiU",
+          "status": "a triar"
+        },
+        {
+          "title": "Como usar a Inteligência Artificial na segurança pública? Comentaristas analisam",
+          "id": "V5WxyoUBBaw",
+          "url": "https://www.youtube.com/watch?v=V5WxyoUBBaw",
+          "status": "a triar"
+        }
+      ],
+      "batch": 3,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Limites da IA: erro de identificação e viés algorítmico",
+      "blocks": [
+        {
+          "key": "109-1",
+          "date": "20/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Técnicas de Detecção de conteúdos Gerados Por Inteligência Artificial",
+          "id": "GqaHRh4vFrs",
+          "url": "https://www.youtube.com/watch?v=GqaHRh4vFrs",
+          "status": "a triar"
+        },
+        {
+          "title": "Vieses em IA: Desvendando Preconceitos na I.A! - @CursoemVideo Inteligência Artificial",
+          "id": "jsr_ObQ291o",
+          "url": "https://www.youtube.com/watch?v=jsr_ObQ291o",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Videomonitoramento urbano e registro eletrônico de ocorrências",
+      "blocks": [
+        {
+          "key": "116-1",
+          "date": "27/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Videomonitoramento e o Gestor de Segurança",
+          "id": "QmLihmDDdPI",
+          "url": "https://www.youtube.com/watch?v=QmLihmDDdPI",
+          "status": "a triar"
+        },
+        {
+          "title": "Videomonitoramento: função, atribuição, competência da guarda municipal de imbe",
+          "id": "_zvQeJUp-hc",
+          "url": "https://www.youtube.com/watch?v=_zvQeJUp-hc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "TIC",
+      "title": "Revisão integrada de informática e segurança digital",
+      "blocks": [
+        {
+          "key": "123-1",
+          "date": "03/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Revisão Geral Informática para Concursos 2026",
+          "id": "UVFEJVgm0JM",
+          "url": "https://www.youtube.com/watch?v=UVFEJVgm0JM",
+          "status": "a triar"
+        },
+        {
+          "title": "AULA 12 - REVISÃO GERAL – MÓDULO I | SEGURANÇA DA INFORMAÇÃO. Prof. Thiago Alves",
+          "id": "sDCZlprbGsQ",
+          "url": "https://www.youtube.com/watch?v=sDCZlprbGsQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Origem, povoamento e formação histórica de Parnaíba",
+      "blocks": [
+        {
+          "key": "5-0",
+          "date": "06/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "CONCURSO ALPB: HISTÓRIA DA PARAÍBA | HISTÓRIA REGIONAL PARA CONCURSOS",
+          "id": "enYh5nF3hD8",
+          "url": "https://www.youtube.com/watch?v=enYh5nF3hD8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Evolução político-administrativa e organização territorial",
+      "blocks": [
+        {
+          "key": "12-0",
+          "date": "13/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Organização Político-Administrativa do Brasil | Geografia Fundamental",
+          "id": "bdQAzwGRO4o",
+          "url": "https://www.youtube.com/watch?v=bdQAzwGRO4o",
+          "status": "a triar"
+        },
+        {
+          "title": "04.01. Aula de Organização político-administrativa (Direito Constitucional) arts. 18 e 19 da CF/1988",
+          "id": "j4Yxx1dOZTk",
+          "url": "https://www.youtube.com/watch?v=j4Yxx1dOZTk",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Localização, limites e posição geográfica",
+      "blocks": [
+        {
+          "key": "19-0",
+          "date": "20/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Localização — coordenadas geográficas, latitude, longitude e altitude | Cartografia Básica",
+          "id": "_0LMdpmOYdc",
+          "url": "https://www.youtube.com/watch?v=_0LMdpmOYdc",
+          "status": "a triar"
+        },
+        {
+          "title": "Geografia › Cartografia Básica › Localização — coordenadas geográficas, latitude, longitude e a",
+          "id": "FhwoIytFqzA",
+          "url": "https://www.youtube.com/watch?v=FhwoIytFqzA",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Relevo, clima e vegetação",
+      "blocks": [
+        {
+          "key": "26-0",
+          "date": "27/12/2026",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Região Norte: Relevo, Vegetação e Clima (aula do 7° ano)",
+          "id": "R9zpfyc3XVw",
+          "url": "https://www.youtube.com/watch?v=R9zpfyc3XVw",
+          "status": "a triar"
+        },
+        {
+          "title": "Geografia do Brasil - A natureza brasileira | Relevo e hidrografia | PM SP",
+          "id": "RlPtA_mIbM8",
+          "url": "https://www.youtube.com/watch?v=RlPtA_mIbM8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Rio Parnaíba e Delta: hidrografia e características",
+      "blocks": [
+        {
+          "key": "33-0",
+          "date": "03/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Hidrografia (AULA COMPLETA) | Ricardo Marcílio",
+          "id": "kaHwgUCIKFI",
+          "url": "https://www.youtube.com/watch?v=kaHwgUCIKFI",
+          "status": "a triar"
+        },
+        {
+          "title": "HIDROGRAFIA DO PIAUÍ/RIO PARNAÍBA",
+          "id": "ZEPul49ddwM",
+          "url": "https://www.youtube.com/watch?v=ZEPul49ddwM",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "População e dados oficiais do IBGE",
+      "blocks": [
+        {
+          "key": "40-0",
+          "date": "10/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Quantas pessoas moram no Brasil e onde vivem? • IBGE Explica Censo 2022 #01",
+          "id": "BAlR2C7CFRU",
+          "url": "https://www.youtube.com/watch?v=BAlR2C7CFRU",
+          "status": "a triar"
+        },
+        {
+          "title": "🚨PROVAS DO IBGE EM SETEMBRO! Trabalhei 7 anos no IBGE e vou explicar TUDO sobre esse concurso...",
+          "id": "J_19VnxbJNc",
+          "url": "https://www.youtube.com/watch?v=J_19VnxbJNc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Patrimônio histórico, artístico e arquitetônico",
+      "blocks": [
+        {
+          "key": "47-0",
+          "date": "17/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "PATRIMÔNIO HISTÓRICO, CULTURAL E PAISAGÍSTICO | Meio Ambiente Cultural | Direito Ambiental",
+          "id": "_ggmUr0BPx8",
+          "url": "https://www.youtube.com/watch?v=_ggmUr0BPx8",
+          "status": "a triar"
+        },
+        {
+          "title": "IPHAN Conhecimentos Específicos - Preservação do Patrimônio - ÁREA 3 ARQUITETURA",
+          "id": "4Fzqkfr_-RQ",
+          "url": "https://www.youtube.com/watch?v=4Fzqkfr_-RQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Manifestações culturais, festas populares e personalidades",
+      "blocks": [
+        {
+          "key": "54-0",
+          "date": "24/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aula 32 | Realidade Brasileira - Manifestações Culturais, Patrimônio e Diversidade - CNU",
+          "id": "uh4j30ikPbY",
+          "url": "https://www.youtube.com/watch?v=uh4j30ikPbY",
+          "status": "a triar"
+        },
+        {
+          "title": "2021 | 7º Ano | Geografia | Aula 94 - Região Nordeste: Manifestações Culturais",
+          "id": "RPl7JBS2-t8",
+          "url": "https://www.youtube.com/watch?v=RPl7JBS2-t8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Símbolos municipais e organização político-administrativa",
+      "blocks": [
+        {
+          "key": "61-0",
+          "date": "31/01/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Organização Politico Administrativa Art 18 e Art 19 da CF 88 - Direito Constitucional",
+          "id": "3Wb41EhPG80",
+          "url": "https://www.youtube.com/watch?v=3Wb41EhPG80",
+          "status": "a triar"
+        },
+        {
+          "title": "Organização Político-Administrativa do Brasil | Geografia Fundamental",
+          "id": "bdQAzwGRO4o",
+          "url": "https://www.youtube.com/watch?v=bdQAzwGRO4o",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Economia: comércio e serviços",
+      "blocks": [
+        {
+          "key": "68-0",
+          "date": "07/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "SEFA PA Revisão Final: Economia Regional",
+          "id": "rL6FAuLhF8Q",
+          "url": "https://www.youtube.com/watch?v=rL6FAuLhF8Q",
+          "status": "a triar"
+        },
+        {
+          "title": "Como Gabaritar Economia Regional do Pará | SEFAZ PA (Análise + Questões)",
+          "id": "pYhIWKIJrW0",
+          "url": "https://www.youtube.com/watch?v=pYhIWKIJrW0",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Turismo, agropecuária e extrativismo",
+      "blocks": [
+        {
+          "key": "75-0",
+          "date": "14/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "AULA 216 - Extensão Rural para Concursos 2026 [AGRONOMIA PARA CONCURSOS]",
+          "id": "XYjwARuPWC4",
+          "url": "https://www.youtube.com/watch?v=XYjwARuPWC4",
+          "status": "a triar"
+        },
+        {
+          "title": "CONCURSO TCE PA AULA 03 |PARTE 01|  - HISTÓRIA DO PARÁ ASPECTOS SOCIOECONÔMICOS - Prof Luiz Fernando",
+          "id": "MtqDgZAIheQ",
+          "url": "https://www.youtube.com/watch?v=MtqDgZAIheQ",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Revisão de história e geografia municipal",
+      "blocks": [
+        {
+          "key": "82-0",
+          "date": "21/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Questões com dados oficiais do IBGE",
+      "blocks": [
+        {
+          "key": "89-0",
+          "date": "28/02/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🔥 Concurso IBGE 2026: SÓ QUESTÕES DURANTE 3 HORAS (Português, RLQ e Conhecimentos Técnicos)",
+          "id": "HbVhCDErMXQ",
+          "url": "https://www.youtube.com/watch?v=HbVhCDErMXQ",
+          "status": "a triar"
+        },
+        {
+          "title": "Concurso IBGE: Aula de questões de Conhecimentos do IBGE",
+          "id": "JlyYFSQlPz4",
+          "url": "https://www.youtube.com/watch?v=JlyYFSQlPz4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Revisão de cultura, patrimônio e símbolos",
+      "blocks": [
+        {
+          "key": "96-0",
+          "date": "07/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Aula 32 | Realidade Brasileira - Manifestações Culturais, Patrimônio e Diversidade - CNU",
+          "id": "uh4j30ikPbY",
+          "url": "https://www.youtube.com/watch?v=uh4j30ikPbY",
+          "status": "a triar"
+        },
+        {
+          "title": "IPHAN Atualidades do Patrimônio Cultural - Parte II",
+          "id": "3e2tFC_t_o8",
+          "url": "https://www.youtube.com/watch?v=3e2tFC_t_o8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Revisão de economia e turismo",
+      "blocks": [
+        {
+          "key": "103-0",
+          "date": "14/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "SEFA PA Revisão Final: Economia Regional",
+          "id": "rL6FAuLhF8Q",
+          "url": "https://www.youtube.com/watch?v=rL6FAuLhF8Q",
+          "status": "a triar"
+        },
+        {
+          "title": "SEFA PA - REVISÃO FINAL  | Correção do Simulado de Economia Regional | Prof. José Luiz",
+          "id": "fWyUWvypmBo",
+          "url": "https://www.youtube.com/watch?v=fWyUWvypmBo",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Questões integradas de Parnaíba",
+      "blocks": [
+        {
+          "key": "110-0",
+          "date": "21/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concurso em Parnaíba - PI - CORREÇÃO DE QUESTÕES - PARTE 01",
+          "id": "NubwXUKccYg",
+          "url": "https://www.youtube.com/watch?v=NubwXUKccYg",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Revisão das fontes oficiais e pontos de confusão",
+      "blocks": [
+        {
+          "key": "117-0",
+          "date": "28/03/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "FONTES DO DIREITO ADMINISTRATIVO, ESTADO E GOVERNO | AULA COMPLETA PARA CONCURSOS",
+          "id": "FFoB--2oXhs",
+          "url": "https://www.youtube.com/watch?v=FFoB--2oXhs",
+          "status": "a triar"
+        },
+        {
+          "title": "Redação Oficial para Concursos em UMA AULA - Prof. Luiz Felipe",
+          "id": "QEKV2IL7yq8",
+          "url": "https://www.youtube.com/watch?v=QEKV2IL7yq8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Regional",
+      "title": "Questões e revisão de erros",
+      "blocks": [
+        {
+          "key": "124-0",
+          "date": "04/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "AULA: Como as questões de concurso são produzidas | Gerson Aragão",
+          "id": "oYJCmteRzEI",
+          "url": "https://www.youtube.com/watch?v=oYJCmteRzEI",
+          "status": "a triar"
+        },
+        {
+          "title": "AULA 01 - REVISÃO FINAL REGULAÇÃO (RESOLUÇÃO 70 QUESTÕES)",
+          "id": "avKndTw2QDg",
+          "url": "https://www.youtube.com/watch?v=avKndTw2QDg",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão semanal",
+      "title": "Revisar os dias estudados: 20 questões mistas e correção",
+      "blocks": [
+        {
+          "key": "5-1",
+          "date": "06/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Como fazer revisão para concursos públicos?",
+          "id": "K71kF1nxjQc",
+          "url": "https://www.youtube.com/watch?v=K71kF1nxjQc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão semanal",
+      "title": "Revisar os 6 dias: 20 questões mistas + corrigir todos os erros",
+      "blocks": [
+        {
+          "key": "12-1",
+          "date": "13/12/2026",
+          "shift": "noite"
+        },
+        {
+          "key": "19-1",
+          "date": "20/12/2026",
+          "shift": "noite"
+        },
+        {
+          "key": "26-1",
+          "date": "27/12/2026",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Pare de Esquecer o que Estuda: Revisão Inteligente | Episódio 5",
+          "id": "3BD2u2YGRck",
+          "url": "https://www.youtube.com/watch?v=3BD2u2YGRck",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão semanal",
+      "title": "Mini-simulado de 30 questões; corrigir e classificar erros",
+      "blocks": [
+        {
+          "key": "33-1",
+          "date": "03/01/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "40-1",
+          "date": "10/01/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "47-1",
+          "date": "17/01/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "54-1",
+          "date": "24/01/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Como fazer revisão para concursos públicos?",
+          "id": "K71kF1nxjQc",
+          "url": "https://www.youtube.com/watch?v=K71kF1nxjQc",
+          "status": "a triar"
+        },
+        {
+          "title": "[Dica] Assisto as Aulas mas Erro Muitas Questões | Gerson Aragão",
+          "id": "fmqzE0tMz_s",
+          "url": "https://www.youtube.com/watch?v=fmqzE0tMz_s",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão semanal",
+      "title": "Revisão espaçada: assuntos vistos há 7 e 14 dias",
+      "blocks": [
+        {
+          "key": "61-1",
+          "date": "31/01/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "68-1",
+          "date": "07/02/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "75-1",
+          "date": "14/02/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "82-1",
+          "date": "21/02/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Como fazer revisão para concursos públicos?",
+          "id": "K71kF1nxjQc",
+          "url": "https://www.youtube.com/watch?v=K71kF1nxjQc",
+          "status": "a triar"
+        },
+        {
+          "title": "Revisão espaçada",
+          "id": "rSY9-hM8Rb4",
+          "url": "https://www.youtube.com/watch?v=rSY9-hM8Rb4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão semanal",
+      "title": "Simulado parcial cronometrado + correção comentada",
+      "blocks": [
+        {
+          "key": "89-1",
+          "date": "28/02/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "96-1",
+          "date": "07/03/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "103-1",
+          "date": "14/03/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "110-1",
+          "date": "21/03/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Semana do Concurso Público - Correção do Simulado (Aula 01)",
+          "id": "qAAcurNJbQQ",
+          "url": "https://www.youtube.com/watch?v=qAAcurNJbQQ",
+          "status": "a triar"
+        },
+        {
+          "title": "Como fazer revisão para concursos públicos?",
+          "id": "K71kF1nxjQc",
+          "url": "https://www.youtube.com/watch?v=K71kF1nxjQc",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão semanal",
+      "title": "Revisão das 3 matérias com menor percentual de acerto",
+      "blocks": [
+        {
+          "key": "117-1",
+          "date": "28/03/2027",
+          "shift": "noite"
+        },
+        {
+          "key": "124-1",
+          "date": "04/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Como fazer revisão para concursos públicos?",
+          "id": "K71kF1nxjQc",
+          "url": "https://www.youtube.com/watch?v=K71kF1nxjQc",
+          "status": "a triar"
+        },
+        {
+          "title": "Esse tipo de REVISÃO pode te levar aos 80% DE ACERTO em questões de concurso",
+          "id": "UyS_PIu-CD8",
+          "url": "https://www.youtube.com/watch?v=UyS_PIu-CD8",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão leve",
+      "title": "CTB e Português: caderno de erros e pontos-chave",
+      "blocks": [
+        {
+          "key": "130-0",
+          "date": "10/04/2027",
+          "shift": "manhã"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "Concurso PRF | Tudo sobre CTB em UMA aula! com Paulo Sérgio",
+          "id": "eF_RfQJ2G_c",
+          "url": "https://www.youtube.com/watch?v=eF_RfQJ2G_c",
+          "status": "a triar"
+        },
+        {
+          "title": "CTB em Questões - Aula 01 (Parte I) - Anexo I e Capítulo I",
+          "id": "pujYwQQOzd4",
+          "url": "https://www.youtube.com/watch?v=pujYwQQOzd4",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    },
+    {
+      "subject": "Revisão leve",
+      "title": "RLM, TIC e Regional: fórmulas, conceitos e fatos; logística da prova",
+      "blocks": [
+        {
+          "key": "130-1",
+          "date": "10/04/2027",
+          "shift": "noite"
+        }
+      ],
+      "status": "pendente",
+      "candidates": [
+        {
+          "title": "🟡 Exercícios de Revisão (tudo até aqui) | RLM para Concursos | Aula 09",
+          "id": "fQEB-POR3gg",
+          "url": "https://www.youtube.com/watch?v=fQEB-POR3gg",
+          "status": "a triar"
+        },
+        {
+          "title": "🟡 Números Inteiros e Decimais | RLM para Concursos | Aula 01",
+          "id": "yHQqRb7YMsE",
+          "url": "https://www.youtube.com/watch?v=yHQqRb7YMsE",
+          "status": "a triar"
+        }
+      ],
+      "batch": 4,
+      "research": "consulta_inicial_realizada"
+    }
+  ],
+  "resume": {
+    "batch": 1,
+    "firstUnresolvedBlock": "8-0",
+    "firstUnresolvedTopic": "SNT: composição, finalidade e órgãos; arts. 5º a 13",
+    "action": "Procurar aula que cubra os arts. 5º e 6º, 12 e 13, ou substituta que cubra todo o intervalo. Depois continuar a triagem dos assuntos pendentes do lote 1.",
+    "research": "Busca inicial registrada para todos os lotes. Resultados da busca exigem triagem didática e reprodução confirmada antes do cadastro."
+  }
+}
