@@ -1,0 +1,232 @@
+[
+  {
+    "id": "map-administrativo-organizacao",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-organizacao",
+    "title": "Administração, órgãos e agentes",
+    "branches": [
+      {
+        "label": "Órgão",
+        "items": [
+          "Unidade de competências dentro de uma pessoa."
+        ]
+      },
+      {
+        "label": "Entidade",
+        "items": [
+          "Pessoa jurídica que suporta direitos e obrigações."
+        ]
+      },
+      {
+        "label": "Agente",
+        "items": [
+          "Pessoa física que exerce a função."
+        ]
+      },
+      {
+        "label": "Vínculo",
+        "items": [
+          "Hierarquia interna ou supervisão prevista em lei entre pessoas distintas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-administrativo-principios",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-principios",
+    "title": "Princípios administrativos",
+    "branches": [
+      {
+        "label": "Publicidade",
+        "items": [
+          "Dar conhecimento e permitir controle dentro dos limites legais."
+        ]
+      },
+      {
+        "label": "Motivação",
+        "items": [
+          "Expor por que a decisão foi tomada."
+        ]
+      },
+      {
+        "label": "Eficiência",
+        "items": [
+          "Obter resultado adequado com os recursos disponíveis."
+        ]
+      },
+      {
+        "label": "Proporcionalidade",
+        "items": [
+          "Avaliar finalidade, alternativas e intensidade da restrição."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-administrativo-poderes",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-poderes",
+    "title": "Poderes administrativos e poder de polícia",
+    "branches": [
+      {
+        "label": "Hierarquia",
+        "items": [
+          "Organização e ordens internas."
+        ]
+      },
+      {
+        "label": "Disciplina",
+        "items": [
+          "Infração decorrente de vínculo especial."
+        ]
+      },
+      {
+        "label": "Polícia administrativa",
+        "items": [
+          "Condicionamento de atividade ou direito."
+        ]
+      },
+      {
+        "label": "Regulamento",
+        "items": [
+          "Normas gerais para executar a lei."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-administrativo-atos",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-atos",
+    "title": "Atos administrativos",
+    "branches": [
+      {
+        "label": "Motivo",
+        "items": [
+          "Pressuposto de fato e de direito."
+        ]
+      },
+      {
+        "label": "Motivação",
+        "items": [
+          "Razões expressas da decisão."
+        ]
+      },
+      {
+        "label": "Anulação",
+        "items": [
+          "Ilegalidade."
+        ]
+      },
+      {
+        "label": "Revogação",
+        "items": [
+          "Mérito de ato válido."
+        ]
+      },
+      {
+        "label": "Convalidação",
+        "items": [
+          "Correção de vício sanável."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-administrativo-servicos",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-servicos",
+    "title": "Serviços e bens públicos",
+    "branches": [
+      {
+        "label": "Serviço",
+        "items": [
+          "Atividade prestada à coletividade."
+        ]
+      },
+      {
+        "label": "Bem",
+        "items": [
+          "Patrimônio com ou sem destinação pública específica."
+        ]
+      },
+      {
+        "label": "Afetação",
+        "items": [
+          "Vinculação do bem a um uso público."
+        ]
+      },
+      {
+        "label": "Delegação",
+        "items": [
+          "Transferência da execução pelo instrumento legal."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-administrativo-responsabilidade",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-responsabilidade",
+    "title": "Responsabilidade civil do Estado",
+    "branches": [
+      {
+        "label": "Vítima contra ente",
+        "items": [
+          "Dano, nexo e atuação do agente nessa qualidade."
+        ]
+      },
+      {
+        "label": "Ente contra agente",
+        "items": [
+          "Direito de regresso fundado em dolo ou culpa."
+        ]
+      },
+      {
+        "label": "Causa exclusiva",
+        "items": [
+          "Pode romper o nexo."
+        ]
+      },
+      {
+        "label": "Causa concorrente",
+        "items": [
+          "Pode reduzir a indenização."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-administrativo-guardas",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-guardas",
+    "title": "Estatuto Geral das Guardas Municipais",
+    "branches": [
+      {
+        "label": "Prevenção municipal",
+        "items": [
+          "Proteção, atendimento e cooperação."
+        ]
+      },
+      {
+        "label": "Corregedoria",
+        "items": [
+          "Apuração interna nas hipóteses legais."
+        ]
+      },
+      {
+        "label": "Ouvidoria",
+        "items": [
+          "Canal independente de controle e participação."
+        ]
+      },
+      {
+        "label": "Carreira",
+        "items": [
+          "Ingresso e formação segundo lei."
+        ]
+      }
+    ]
+  }
+]

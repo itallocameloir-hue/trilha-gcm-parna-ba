@@ -1,0 +1,386 @@
+[
+  {
+    "id": "lesson-administrativo-organizacao",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-organizacao",
+    "title": "Administração, órgãos e agentes",
+    "intro": "Quando a prefeitura abre uma escola, a pessoa jurídica responsável pode ser o próprio município. Quando institui uma autarquia, surge outra pessoa jurídica. Essa diferença ajuda a identificar quem pratica o ato e quem responde por ele.",
+    "sections": [
+      {
+        "title": "Estrutura da Administração",
+        "text": "A administração direta reúne órgãos da União, dos estados, do Distrito Federal e dos municípios. Uma secretaria tem competências, recursos e chefia, mas integra a pessoa jurídica do ente. A administração indireta inclui autarquias, fundações públicas, empresas públicas e sociedades de economia mista. A autarquia é pessoa de direito público criada por lei específica. Para empresa pública e sociedade de economia mista, pessoas de direito privado, a lei autoriza a instituição."
+      },
+      {
+        "title": "Distribuição do trabalho",
+        "text": "Na desconcentração, competências se distribuem entre órgãos de uma mesma pessoa. Na descentralização, a execução passa a outra pessoa. Entre o município e uma autarquia há vinculação e controle nos termos da lei. Dentro da mesma estrutura pode existir hierarquia."
+      },
+      {
+        "title": "Quem age",
+        "text": "Agente público é categoria ampla. Inclui titulares de funções políticas, servidores estatutários, empregados públicos regidos pela legislação trabalhista e pessoas que colaboram temporariamente, como um mesário. Cargo, emprego e função descrevem vínculos distintos. A participação ocasional também pode produzir deveres no exercício da atividade."
+      }
+    ],
+    "example": "O município separou uma secretaria em duas e manteve os serviços na mesma pessoa jurídica. Houve desconcentração. Se uma lei criar autarquia para executar parte desses serviços, haverá descentralização e a autarquia terá personalidade própria.",
+    "comparison": [
+      {
+        "label": "Órgão",
+        "text": "Unidade de competências dentro de uma pessoa."
+      },
+      {
+        "label": "Entidade",
+        "text": "Pessoa jurídica que suporta direitos e obrigações."
+      },
+      {
+        "label": "Agente",
+        "text": "Pessoa física que exerce a função."
+      },
+      {
+        "label": "Vínculo",
+        "text": "Hierarquia interna ou supervisão prevista em lei entre pessoas distintas."
+      }
+    ],
+    "attention": "Uma autarquia pode ter autonomia administrativa e ainda se submeter ao controle finalístico previsto em lei. A Lei 9.784 disciplina diretamente o processo federal.",
+    "summary": "Para classificar a organização, identifique a pessoa jurídica, o órgão competente e o agente que efetivamente atuou.",
+    "sources": [
+      {
+        "title": "Constituição Federal • arts. 37 e 84",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Processo administrativo federal • arts. 1º e 11 a 15",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-administrativo-principios",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-principios",
+    "title": "Princípios administrativos",
+    "intro": "Uma decisão pública precisa ter fundamento, finalidade e medida compatíveis com a situação. Um bom resultado, sozinho, não corrige a falta de base legal ou uma escolha feita para favorecer alguém.",
+    "sections": [
+      {
+        "title": "Os cinco princípios expressos",
+        "text": "Legalidade vincula a ação às competências e limites do ordenamento. Impessoalidade protege o fim público e impede favorecimento e promoção pessoal. Moralidade exige lealdade e boa-fé no exercício da função. Publicidade permite controle e admite sigilo nos casos juridicamente protegidos. Eficiência exige planejar recursos e entregar resultados com qualidade."
+      },
+      {
+        "title": "Do princípio à decisão",
+        "text": "Motivar é indicar fatos e fundamentos que levam à decisão. Razoabilidade afasta soluções arbitrárias. Proporcionalidade pergunta se a medida é adequada, necessária e equilibrada diante do direito atingido. A prevalência do interesse público depende do ordenamento e convive com os direitos fundamentais. A indisponibilidade impede que a autoridade trate bens, poderes ou deveres públicos como seus."
+      },
+      {
+        "title": "Correção de erros",
+        "text": "A autotutela permite rever os próprios atos. Diante de ilegalidade, a administração deve examinar a anulação, observados o devido processo, a segurança jurídica e os limites temporais aplicáveis. A revogação envolve mérito de ato válido e tem limites próprios."
+      }
+    ],
+    "example": "Uma chefia divulga o horário de atendimento sem expor o prontuário de quem foi atendido. Há transparência sobre o serviço e proteção à intimidade. Usar essa campanha para promover pessoalmente a autoridade contraria a impessoalidade.",
+    "comparison": [
+      {
+        "label": "Publicidade",
+        "text": "Dar conhecimento e permitir controle dentro dos limites legais."
+      },
+      {
+        "label": "Motivação",
+        "text": "Expor por que a decisão foi tomada."
+      },
+      {
+        "label": "Eficiência",
+        "text": "Obter resultado adequado com os recursos disponíveis."
+      },
+      {
+        "label": "Proporcionalidade",
+        "text": "Avaliar finalidade, alternativas e intensidade da restrição."
+      }
+    ],
+    "attention": "O interesse coletivo não autoriza automaticamente qualquer restrição. O motivo precisa ser verificável e juridicamente pertinente.",
+    "summary": "Compare princípio, fato e efeito da decisão. A mesma situação pode comprometer simultaneamente legalidade, moralidade e impessoalidade.",
+    "sources": [
+      {
+        "title": "Constituição Federal • art. 37, caput e § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Processo administrativo federal • arts. 2º, 50 e 53 a 55",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-administrativo-poderes",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-poderes",
+    "title": "Poderes administrativos e poder de polícia",
+    "intro": "Poderes administrativos são instrumentos para cumprir deveres públicos. O nome do poder depende da relação envolvida e do efeito que a autoridade pretende produzir.",
+    "sections": [
+      {
+        "title": "Organização, disciplina e regulamento",
+        "text": "Hierarquia organiza o trabalho, distribui tarefas e permite supervisão interna. Disciplina envolve apurar e sancionar quem mantém vínculo especial com a administração, observados competência e procedimento. O poder regulamentar detalha a execução da lei nos limites constitucionais. Um regulamento não pode criar livremente infrações ou obrigações reservadas à lei."
+      },
+      {
+        "title": "Poder de polícia",
+        "text": "O poder de polícia administrativa limita ou condiciona direitos e atividades em favor de interesses como segurança, higiene e ordem, nos termos legais. O ciclo costuma ser estudado como ordem, consentimento quando cabível, fiscalização e sanção. Nem todo caso exige consentimento prévio e nem toda fiscalização resulta em sanção."
+      },
+      {
+        "title": "Liberdade de escolha e abuso",
+        "text": "Em uma decisão vinculada, satisfeitos os requisitos, a lei predetermina a providência. Na discricionariedade existe margem legítima de escolha que continua sujeita a finalidade e proporcionalidade. Excesso de poder ocorre ao ultrapassar a competência. Desvio de finalidade ocorre quando uma competência existente serve a fim indevido."
+      }
+    ],
+    "example": "Uma licença é fiscalizada porque existem regras sanitárias aplicáveis a todos os estabelecimentos. A autoridade que usa uma vistoria exclusivamente para perseguir um desafeto pode praticar desvio de finalidade, mesmo tendo atribuição para fiscalizar.",
+    "comparison": [
+      {
+        "label": "Hierarquia",
+        "text": "Organização e ordens internas."
+      },
+      {
+        "label": "Disciplina",
+        "text": "Infração decorrente de vínculo especial."
+      },
+      {
+        "label": "Polícia administrativa",
+        "text": "Condicionamento de atividade ou direito."
+      },
+      {
+        "label": "Regulamento",
+        "text": "Normas gerais para executar a lei."
+      }
+    ],
+    "attention": "O poder de polícia administrativa não se confunde com a investigação penal. Uma autorização genérica para fiscalizar também não permite medidas coercitivas fora dos requisitos legais.",
+    "summary": "Procure o vínculo entre as partes, o objeto da atuação e a finalidade que a lei atribui à autoridade.",
+    "sources": [
+      {
+        "title": "Constituição Federal • arts. 5º, II, LIV e LV, e 37",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Código Tributário Nacional • art. 78",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+      },
+      {
+        "title": "Processo administrativo federal • arts. 2º e 11 a 15",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-administrativo-atos",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-atos",
+    "title": "Atos administrativos",
+    "intro": "O ato administrativo traduz uma decisão concreta ou geral da administração. Para analisar sua validade, descubra quem decidiu, para quê, de que modo, por qual razão e com qual efeito.",
+    "sections": [
+      {
+        "title": "Cinco elementos",
+        "text": "Competência é a atribuição jurídica para decidir. Finalidade é o resultado de interesse público previsto para aquela competência. Forma é o modo de exteriorização e o procedimento exigido. Motivo reúne os fatos e pressupostos jurídicos. Objeto é o conteúdo da decisão, como conceder, autorizar ou sancionar. Motivação é a exposição desses motivos. Se os fatos declarados não existiram, a validade pode ser atingida."
+      },
+      {
+        "title": "Atributos e controle",
+        "text": "A presunção de legitimidade é relativa e comporta prova contrária. A imperatividade permite criar obrigações nos atos que têm essa função. A autoexecutoriedade admite execução administrativa direta nas hipóteses legais ou urgentes cabíveis. Nem todos os atos têm todos esses atributos. Uma multa normalmente exige procedimento próprio de cobrança se o particular não pagar."
+      },
+      {
+        "title": "Revisão",
+        "text": "Anular corrige ilegalidade e em regra atinge a origem do ato. Revogar extingue ato válido por conveniência ou oportunidade com efeitos futuros, observados direitos adquiridos. Convalidar permite sanar vício corrigível nas condições legais. O Judiciário controla legalidade e não substitui a escolha administrativa legítima de mérito."
+      }
+    ],
+    "example": "Uma autorização foi negada com base em vistoria que jamais aconteceu. A falha está no motivo. Se a vistoria ocorreu, mas a decisão não explicou o que constatou quando a lei exige motivação, o problema a investigar é outro.",
+    "comparison": [
+      {
+        "label": "Motivo",
+        "text": "Pressuposto de fato e de direito."
+      },
+      {
+        "label": "Motivação",
+        "text": "Razões expressas da decisão."
+      },
+      {
+        "label": "Anulação",
+        "text": "Ilegalidade."
+      },
+      {
+        "label": "Revogação",
+        "text": "Mérito de ato válido."
+      },
+      {
+        "label": "Convalidação",
+        "text": "Correção de vício sanável."
+      }
+    ],
+    "attention": "A anulação de ato que já produziu efeitos favoráveis exige atenção a contraditório, decadência, boa-fé e segurança jurídica.",
+    "summary": "Na prova, escreva ao lado do caso o elemento defeituoso e o efeito pretendido. Isso ajuda a escolher a forma de revisão.",
+    "sources": [
+      {
+        "title": "Processo administrativo federal • arts. 2º, 50 e 53 a 55",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "title": "Constituição Federal • art. 5º, XXXV, LIV e LV",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-administrativo-servicos",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-servicos",
+    "title": "Serviços e bens públicos",
+    "intro": "Uma praça, uma escola e um imóvel desativado podem pertencer ao município e ter regimes de uso diferentes. No mesmo município, um serviço público pode ser prestado diretamente ou por quem recebeu delegação.",
+    "sections": [
+      {
+        "title": "Prestação e usuários",
+        "text": "A titularidade permanece com o poder público nos serviços delegados. Na concessão há contrato por prazo determinado, precedido de licitação, e execução por conta e risco do concessionário. Na permissão da Lei 8.987 há licitação e contrato de adesão com precariedade. Autorizações dependem do regime setorial. O usuário tem direitos à informação, tratamento adequado, segurança e canais de reclamação. Regularidade, continuidade, eficiência, atualidade, generalidade e modicidade tarifária integram a noção legal de serviço adequado."
+      },
+      {
+        "title": "Classificação dos bens",
+        "text": "Praças e ruas são exemplos de bens de uso comum do povo. Um prédio destinado à escola pública é de uso especial, pois atende a serviço específico. Dominicais compõem o patrimônio disponível, observadas as exigências legais de alienação. Os dois primeiros são inalienáveis enquanto conservarem sua qualificação. A afetação destina o bem a um uso público. A desafetação retira essa destinação nos termos aplicáveis."
+      },
+      {
+        "title": "Utilização por particulares",
+        "text": "Uso comum pode ser gratuito ou remunerado conforme a disciplina do ente. O uso especial por particular exige título adequado, como autorização, permissão ou concessão de uso. Bens públicos não se adquirem por usucapião, inclusive os dominicais."
+      }
+    ],
+    "example": "Uma concessionária opera linhas de ônibus municipais. O contrato transfere a execução do serviço. O município conserva sua titularidade e o dever de fiscalização. Já a instalação de um quiosque em praça envolve título de uso de bem público.",
+    "comparison": [
+      {
+        "label": "Serviço",
+        "text": "Atividade prestada à coletividade."
+      },
+      {
+        "label": "Bem",
+        "text": "Patrimônio com ou sem destinação pública específica."
+      },
+      {
+        "label": "Afetação",
+        "text": "Vinculação do bem a um uso público."
+      },
+      {
+        "label": "Delegação",
+        "text": "Transferência da execução pelo instrumento legal."
+      }
+    ],
+    "attention": "A continuidade tem exceções legais. Interrupções por emergência ou, nas hipóteses legais, após prévio aviso exigem análise do motivo e das condições.",
+    "summary": "Separe a atividade do bem utilizado e a execução do serviço de sua titularidade.",
+    "sources": [
+      {
+        "title": "Constituição Federal • arts. 30, V, e 175",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Concessão e permissão de serviços públicos • arts. 2º, 6º, 7º e 40",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      },
+      {
+        "title": "Direitos dos usuários de serviços públicos • arts. 5º e 6º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+      },
+      {
+        "title": "Código Civil • arts. 98 a 103",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-administrativo-responsabilidade",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-responsabilidade",
+    "title": "Responsabilidade civil do Estado",
+    "intro": "Um dano durante serviço público pode gerar duas relações jurídicas. A vítima pede reparação à pessoa responsável pelo serviço. Depois se examina eventual regresso contra o agente causador.",
+    "sections": [
+      {
+        "title": "Responsabilidade perante a vítima",
+        "text": "A Constituição abrange pessoas jurídicas de direito público e pessoas jurídicas de direito privado prestadoras de serviço público pelos danos de seus agentes nessa qualidade. No regime objetivo, a vítima precisa demonstrar dano e nexo com a atuação imputável ao serviço. Não precisa provar dolo ou culpa pessoal do agente. O Tema 940 do STF orienta que a ação indenizatória nessa hipótese seja ajuizada contra o Estado ou a prestadora."
+      },
+      {
+        "title": "Nexo e excludentes",
+        "text": "Se a conduta exclusiva da vítima foi a causa integral do dano, pode faltar o nexo necessário. Se causas concorrentes contribuíram, a indenização pode ser atenuada conforme a participação causal. A simples menção a um evento externo não resolve o caso. É preciso saber se efetivamente rompeu o nexo e qual era o dever de proteção. Omissões exigem atenção ao dever concreto de agir e ao regime aplicável."
+      },
+      {
+        "title": "Regresso",
+        "text": "O poder público pode buscar do agente o ressarcimento quando comprovar dolo ou culpa. O simples pagamento à vítima não transfere automaticamente a dívida ao servidor. A apuração administrativa disciplinar, se houver, tem objeto próprio."
+      }
+    ],
+    "example": "Um veículo oficial em serviço causa dano ao portão de um morador. O morador demonstra o prejuízo e sua relação com a condução oficial. Em discussão posterior, o ente precisa comprovar culpa ou dolo para cobrar o servidor em regresso.",
+    "comparison": [
+      {
+        "label": "Vítima contra ente",
+        "text": "Dano, nexo e atuação do agente nessa qualidade."
+      },
+      {
+        "label": "Ente contra agente",
+        "text": "Direito de regresso fundado em dolo ou culpa."
+      },
+      {
+        "label": "Causa exclusiva",
+        "text": "Pode romper o nexo."
+      },
+      {
+        "label": "Causa concorrente",
+        "text": "Pode reduzir a indenização."
+      }
+    ],
+    "attention": "Separar os dois pedidos evita atribuir ao agente responsabilidade objetiva pessoal ou aplicar automaticamente ao prejudicado o ônus de provar culpa.",
+    "summary": "Pergunte quem pede a indenização, a quem se dirige e quais elementos essa pessoa deve demonstrar.",
+    "sources": [
+      {
+        "title": "Constituição Federal • art. 37, § 6º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "STF • Tema 940",
+        "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940"
+      }
+    ]
+  },
+  {
+    "id": "lesson-administrativo-guardas",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-guardas",
+    "title": "Estatuto Geral das Guardas Municipais",
+    "intro": "A guarda municipal é instituição civil de proteção municipal preventiva. O Estatuto Geral disciplina princípios, competências, composição e controles e deve ser lido com a Constituição, a jurisprudência e a legislação municipal.",
+    "sections": [
+      {
+        "title": "Atuação",
+        "text": "Entre os princípios estão proteção de direitos fundamentais, preservação da vida, patrulhamento preventivo, compromisso com a evolução social da comunidade e uso progressivo da força. A competência geral abrange bens, serviços, logradouros e instalações municipais. As específicas incluem prevenção, proteção escolar, cooperação e auxílio em situações de emergência. No Tema 656, o STF reconheceu ações municipais de segurança urbana, inclusive policiamento ostensivo e comunitário, respeitadas as demais atribuições e excluída polícia judiciária."
+      },
+      {
+        "title": "Ingresso e formação",
+        "text": "O município pode criar guarda por lei. Os requisitos básicos de investidura incluem nacionalidade brasileira, gozo dos direitos políticos, quitação eleitoral e militar, ensino médio completo, idade mínima de 18 anos, aptidão e idoneidade moral. Lei municipal pode estabelecer outros requisitos. A formação deve ser compatível com as atividades e respeitar o caráter civil."
+      },
+      {
+        "title": "Controles e carreira",
+        "text": "A corregedoria exerce controle interno nas guardas com efetivo superior a cinquenta servidores e em todas as que utilizam arma de fogo. A ouvidoria independente exerce controle externo qualquer que seja o efetivo. O estatuto prevê código de conduta próprio e veda regulamento disciplinar de natureza militar. Os cargos em comissão seguem o art. 15, com a ressalva de direção nos primeiros quatro anos de funcionamento. A competência do Ministério Público reconhecida pelo STF convive com esses controles."
+      }
+    ],
+    "example": "Uma guarda com quarenta integrantes armados precisa de corregedoria pelo critério de uso de arma. A mesma guarda está sujeita à ouvidoria pelo critério independente de efetivo. Uma reclamação de munícipe pode desencadear apuração segundo essas funções.",
+    "comparison": [
+      {
+        "label": "Prevenção municipal",
+        "text": "Proteção, atendimento e cooperação."
+      },
+      {
+        "label": "Corregedoria",
+        "text": "Apuração interna nas hipóteses legais."
+      },
+      {
+        "label": "Ouvidoria",
+        "text": "Canal independente de controle e participação."
+      },
+      {
+        "label": "Carreira",
+        "text": "Ingresso e formação segundo lei."
+      }
+    ],
+    "attention": "Atente ao limite literal superior a cinquenta, à hipótese alternativa do armamento e à independência da ouvidoria.",
+    "summary": "Identifique a competência municipal, os requisitos do agente e o órgão de controle apropriado para a situação.",
+    "sources": [
+      {
+        "title": "Estatuto Geral das Guardas Municipais • arts. 2º a 19",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
+      },
+      {
+        "title": "STF • Tema 656",
+        "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656"
+      },
+      {
+        "title": "Constituição Federal • art. 144, § 8º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ]
+  }
+]

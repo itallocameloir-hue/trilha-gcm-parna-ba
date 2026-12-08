@@ -1,0 +1,154 @@
+[
+  {
+    "id": "card-transito-snt-1",
+    "disciplineId": "transito",
+    "topicId": "transito-snt",
+    "question": "Por que estacionar também integra o conceito de trânsito?",
+    "answer": "Porque a definição legal abrange vários usos da via, inclusive com o veículo imóvel.",
+    "explanation": "A responsabilidade objetiva ainda exige dano e relação causal com o serviço do órgão competente."
+  },
+  {
+    "id": "card-transito-snt-2",
+    "disciplineId": "transito",
+    "topicId": "transito-snt",
+    "question": "Qual é a diferença entre o CONTRAN e um órgão executivo municipal?",
+    "answer": "O primeiro coordena e regulamenta nacionalmente. O segundo executa as competências locais do CTB.",
+    "explanation": "A composição do sistema inclui órgãos julgadores. Ela vai além dos órgãos que fiscalizam na rua."
+  },
+  {
+    "id": "card-transito-snt-3",
+    "disciplineId": "transito",
+    "topicId": "transito-snt",
+    "question": "Quem analisa primeiro o recurso contra uma penalidade municipal?",
+    "answer": "A JARI que funciona junto ao órgão responsável pela penalidade.",
+    "explanation": "A defesa da autuação precede a imposição da penalidade e segue para o órgão autuador."
+  },
+  {
+    "id": "card-transito-snt-4",
+    "disciplineId": "transito",
+    "topicId": "transito-snt",
+    "question": "A passagem de uma rodovia pelo perímetro urbano transfere toda a fiscalização ao município?",
+    "answer": "Não. É preciso identificar a competência legal e os convênios aplicáveis.",
+    "explanation": "Competência concorrente não autoriza ignorar as reservas privativas enumeradas na lei."
+  },
+  {
+    "id": "card-transito-circulacao-1",
+    "disciplineId": "transito",
+    "topicId": "transito-circulacao",
+    "question": "No cruzamento sem sinalização, a preferência é sempre de quem vem pela direita?",
+    "answer": "Há regras próprias para rodovias e rotatórias. A direita resolve os demais casos.",
+    "explanation": "Acionar a seta comunica a intenção e ainda exige avaliar o risco da manobra."
+  },
+  {
+    "id": "card-transito-circulacao-2",
+    "disciplineId": "transito",
+    "topicId": "transito-circulacao",
+    "question": "Que regra muda quando o ciclista desce e empurra a bicicleta?",
+    "answer": "Passa a receber o tratamento de pedestre em direitos e deveres.",
+    "explanation": "Circular de bicicleta em passeio depende da autorização e sinalização previstas no art. 59."
+  },
+  {
+    "id": "card-transito-sinalizacao-1",
+    "disciplineId": "transito",
+    "topicId": "transito-sinalizacao",
+    "question": "Qual comando prevalece se a ordem do agente e o semáforo divergem?",
+    "answer": "A ordem do agente de trânsito.",
+    "explanation": "A placa pode tratar de restrição permanente. A comparação hierárquica importa quando há conflito efetivo entre comandos."
+  },
+  {
+    "id": "card-transito-sinalizacao-2",
+    "disciplineId": "transito",
+    "topicId": "transito-sinalizacao",
+    "question": "Qual função compara fluxos e projeta mudança na geometria de um cruzamento?",
+    "answer": "Engenharia de tráfego.",
+    "explanation": "Atribuir toda operação de trânsito exclusivamente à polícia militar confunde as competências dos órgãos."
+  },
+  {
+    "id": "card-transito-veiculos-1",
+    "disciplineId": "transito",
+    "topicId": "transito-veiculos",
+    "question": "Espécie de passageiros significa que a categoria do veículo é particular?",
+    "answer": "Não. Espécie e categoria descrevem dimensões diferentes.",
+    "explanation": "A simples existência de uma placa não comprova licenciamento válido para o exercício."
+  },
+  {
+    "id": "card-transito-veiculos-2",
+    "disciplineId": "transito",
+    "topicId": "transito-veiculos",
+    "question": "Na regra geral da categoria B, o lugar do motorista entra no limite de oito passageiros?",
+    "answer": "Não. Os oito lugares são contados sem o motorista.",
+    "explanation": "Categoria compatível não afasta o dever de obedecer à sinalização e ceder a preferência legal."
+  },
+  {
+    "id": "card-transito-infracoes-1",
+    "disciplineId": "transito",
+    "topicId": "transito-infracoes",
+    "question": "O proprietário sempre assume pessoalmente toda conduta de direção?",
+    "answer": "Não. O CTB distribui responsabilidades conforme o dever infringido.",
+    "explanation": "A pessoa que recebe uma notificação e quem praticou a infração podem ocupar posições diferentes no processo."
+  },
+  {
+    "id": "card-transito-infracoes-2",
+    "disciplineId": "transito",
+    "topicId": "transito-infracoes",
+    "question": "O que a autoridade deve verificar antes de dar sequência ao auto?",
+    "answer": "Sua consistência e regularidade e as demais exigências legais do procedimento.",
+    "explanation": "Um cargo municipal, por si só, não define a competência de trânsito sobre toda via."
+  },
+  {
+    "id": "card-transito-penalidades-1",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "question": "A remoção do veículo integra o rol de penalidades do art. 256?",
+    "answer": "A remoção está entre as medidas administrativas do art. 269.",
+    "explanation": "É possível que o mesmo dispositivo preveja uma penalidade e uma medida administrativa."
+  },
+  {
+    "id": "card-transito-penalidades-2",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "question": "Que diferença prática distingue retenção de remoção?",
+    "answer": "A retenção busca saneamento e a remoção envolve deslocamento ao depósito.",
+    "explanation": "O agente não pode escolher livremente uma medida mais severa para tornar a sanção exemplar."
+  },
+  {
+    "id": "card-transito-penalidades-3",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "question": "Qual evento o CTB exige dentro de trinta dias para a notificação da autuação?",
+    "answer": "Sua expedição, aferida conforme o art. 281.",
+    "explanation": "O prazo da primeira notificação e o prazo para notificar a penalidade têm objetos e regras distintas."
+  },
+  {
+    "id": "card-transito-penalidades-4",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "question": "É obrigatório pagar antecipadamente uma multa para discutir a penalidade?",
+    "answer": "O recurso administrativo pode ser interposto sem pagamento prévio.",
+    "explanation": "A segunda instância de infração federal tem disciplina própria. Evite estender a regra municipal a todas as situações."
+  },
+  {
+    "id": "card-transito-penalidades-5",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "question": "Uma remoção já executada substitui a notificação da penalidade?",
+    "answer": "Não. A medida imediata e o processo de imposição da penalidade têm funções próprias.",
+    "explanation": "Separe prazos de expedição das notificações e prazos de defesa ou recurso."
+  },
+  {
+    "id": "card-transito-crimes-1",
+    "disciplineId": "transito",
+    "topicId": "transito-crimes",
+    "question": "A recusa ao teste prova sozinha o crime previsto no art. 306?",
+    "answer": "Não. O crime exige a demonstração dos elementos descritos no tipo.",
+    "explanation": "O atendimento à vítima e o registro fiel do que ocorreu importam para a apuração. Inferências genéricas são insuficientes."
+  },
+  {
+    "id": "card-transito-crimes-2",
+    "disciplineId": "transito",
+    "topicId": "transito-crimes",
+    "question": "Qual elemento adicional separa a mera direção sem habilitação da hipótese criminal do art. 309?",
+    "answer": "A geração de perigo de dano em via pública.",
+    "explanation": "O alcance dos crimes de trânsito depende da redação individual de cada artigo."
+  }
+]

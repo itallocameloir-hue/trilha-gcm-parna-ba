@@ -1,0 +1,590 @@
+[
+  {
+    "id": "lesson-transito-snt",
+    "disciplineId": "transito",
+    "topicId": "transito-snt",
+    "title": "Disposições preliminares e Sistema Nacional de Trânsito",
+    "intro": "A rua é usada por quem dirige, caminha, pedala ou conduz animais. O CTB começa definindo essa convivência e atribuindo aos órgãos públicos deveres relacionados à segurança.",
+    "sections": [
+      {
+        "title": "Alcance",
+        "text": "Trânsito envolve circulação, parada, estacionamento e carga ou descarga. A lei alcança vias terrestres abertas à circulação. Também inclui praias abertas à circulação pública, vias internas de condomínios e áreas de estacionamento de estabelecimentos privados de uso coletivo."
+      },
+      {
+        "title": "Responsabilidade",
+        "text": "O direito ao trânsito seguro corresponde a deveres de cada componente do SNT dentro de suas atribuições. O art. 1º prevê responsabilidade objetiva por danos ligados à ação, omissão ou erro em programas, projetos e serviços de segurança do trânsito."
+      },
+      {
+        "title": "Leitura do CTB • arts. 5º a 13",
+        "text": "O Sistema Nacional de Trânsito conecta órgãos que fazem trabalhos diferentes para que uma regra nacional tenha aplicação no município."
+      },
+      {
+        "title": "Estrutura",
+        "text": "O CONTRAN coordena o sistema e edita normas complementares. CETRAN e CONTRANDIFE atuam no plano estadual ou distrital. Órgãos executivos de trânsito e rodoviários existem nos distintos níveis da Federação. Completam a composição legal a Polícia Rodoviária Federal, as polícias militares estaduais e distrital e as JARI."
+      },
+      {
+        "title": "Finalidades",
+        "text": "O sistema trabalha com educação, engenharia, fiscalização, registro, habilitação e julgamento de recursos. Padronizar critérios técnicos e compartilhar dados ajuda a aplicar a política de segurança em diferentes vias."
+      },
+      {
+        "title": "Leitura do CTB • arts. 14 a 17 e 289",
+        "text": "Uma multa pode ser revista dentro da própria Administração. A JARI e o CETRAN participam do sistema com papéis diferentes."
+      },
+      {
+        "title": "Primeira instância",
+        "text": "A Junta Administrativa de Recursos de Infrações funciona junto ao órgão ou entidade executiva de trânsito ou rodoviária. Julga recursos contra as penalidades por ele impostas, pode pedir informações para decidir e informa problemas reiterados observados nas autuações."
+      },
+      {
+        "title": "Conselho estadual",
+        "text": "O CETRAN coordena assuntos estaduais, responde a consultas e aprecia recursos nas hipóteses do CTB. Para penalidade de órgão estadual ou municipal, atua na segunda instância administrativa. O Conselho possui regimento e atribuições mais amplas que a revisão de multas."
+      },
+      {
+        "title": "Leitura do CTB • arts. 21 a 25",
+        "text": "A competência depende da via, do órgão e da infração. Saber que uma ocorrência aconteceu dentro de uma cidade é apenas o primeiro passo."
+      },
+      {
+        "title": "Circunscrição",
+        "text": "O art. 21 trata dos executivos rodoviários da União, estados, Distrito Federal e municípios. O art. 24 reúne atribuições do executivo municipal, como projetar e operar o trânsito, implantar sinalização e realizar fiscalização. O município precisa integrar-se ao SNT para exercer as competências previstas."
+      },
+      {
+        "title": "Repartição",
+        "text": "O art. 24-A estabelece fiscalização concorrente estadual, distrital e municipal, preservando os grupos privativos definidos nos arts. 22 e 24. O art. 25 permite convênios de delegação entre órgãos executivos para melhorar eficiência e segurança."
+      }
+    ],
+    "example": "Um supermercado abre seu estacionamento aos clientes. A natureza privada do imóvel, por si só, não afasta as regras de trânsito naquele espaço coletivo.\n\nUma regra técnica nacional de sinalização pode orientar o projeto de uma avenida municipal. O município executa o projeto dentro de sua circunscrição.\n\nUma motorista recorre de multa municipal e perde na JARI. Se recorrer novamente no prazo, o julgamento de segunda instância caberá ao CETRAN do estado.\n\nUma rodovia federal atravessa o perímetro urbano. O endereço do fato não basta para concluir que toda providência compete ao município. Confira a circunscrição e eventual convênio.",
+    "comparison": [
+      {
+        "label": "Uso da via",
+        "text": "Pessoas, veículos e animais podem participar do trânsito."
+      },
+      {
+        "label": "Segurança",
+        "text": "O planejamento deve priorizar a vida, a saúde e o meio ambiente."
+      },
+      {
+        "label": "Normatização",
+        "text": "O CONTRAN define diretrizes e padrões nacionais."
+      },
+      {
+        "label": "Execução",
+        "text": "O órgão competente implementa serviços e fiscaliza no seu âmbito."
+      },
+      {
+        "label": "Recurso",
+        "text": "O órgão julgador examina a contestação da penalidade."
+      },
+      {
+        "label": "JARI",
+        "text": "Primeiro julgamento de recurso contra a penalidade."
+      },
+      {
+        "label": "CETRAN",
+        "text": "Julgamento subsequente nos casos previstos e outras funções no estado."
+      },
+      {
+        "label": "Regra concorrente",
+        "text": "Mais de um nível executivo pode fiscalizar conforme o CTB."
+      },
+      {
+        "label": "Reserva privativa",
+        "text": "O Código destaca infrações específicas. A delegação depende de convênio."
+      }
+    ],
+    "attention": "A responsabilidade objetiva ainda exige dano e relação causal com o serviço do órgão competente.\n\nA composição do sistema inclui órgãos julgadores. Ela vai além dos órgãos que fiscalizam na rua.\n\nA defesa da autuação precede a imposição da penalidade e segue para o órgão autuador.\n\nCompetência concorrente não autoriza ignorar as reservas privativas enumeradas na lei.",
+    "summary": "Verifique o uso da área, os usuários envolvidos e a atribuição do órgão. Associe cada órgão a uma função e ao alcance territorial de sua competência. Distinga defesa inicial, primeiro recurso e segunda instância. Leia primeiro os arts. 21 e 24, depois confira as ressalvas do art. 24-A.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 1º a 4º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 5º a 13",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 14 a 17 e 289",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 21 a 25",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-transito-circulacao",
+    "disciplineId": "transito",
+    "topicId": "transito-circulacao",
+    "title": "Circulação, pedestres e educação",
+    "intro": "A circulação segura depende de decisões tomadas antes de iniciar uma manobra. A preferência disciplina conflitos, mas convive com um dever contínuo de cuidado.",
+    "sections": [
+      {
+        "title": "Dever de cuidado",
+        "text": "Antes de sair, confira condições essenciais do veículo e combustível suficiente. Durante a condução, mantenha atenção e domínio, distância de segurança e velocidade compatível com o ambiente. Avise previamente uma mudança de direção e verifique se ela pode ocorrer com segurança."
+      },
+      {
+        "title": "Cruzamento",
+        "text": "Na ausência de sinalização, tem preferência quem circula na rodovia quando apenas um dos fluxos vem dela, depois quem circula pela rotatória e, nos demais casos, quem vem pela direita. A aproximação exige prudência que permita parar."
+      },
+      {
+        "title": "Leitura do CTB • arts. 29, 58 a 59 e 68 a 79",
+        "text": "Há diferenças de vulnerabilidade entre quem ocupa a via. Pedestres, ciclistas e condutores precisam conhecer onde circular e quem deve protegê-los."
+      },
+      {
+        "title": "Compartilhamento",
+        "text": "O CTB estabelece dever de proteção dos maiores aos menores, dos motorizados aos não motorizados e de todos aos pedestres. Onde inexistem ciclovia, ciclofaixa ou acostamento utilizável, a bicicleta circula nos bordos da pista nas condições do art. 58. O ciclista desmontado que empurra a bicicleta equipara-se ao pedestre."
+      },
+      {
+        "title": "Travessia e educação",
+        "text": "A pessoa deve usar passagem próxima nas condições legais, observar o fluxo e concluir a travessia. A proteção especial de quem já iniciou a travessia subsiste diante da mudança do sinal. Educação para o trânsito é direito de todos e dever prioritário dos integrantes do sistema."
+      }
+    ],
+    "example": "O sinal fica verde, mas os veículos parados à frente impedem sair do cruzamento. O condutor deve aguardar para evitar bloquear o fluxo transversal.\n\nUma criança iniciou regularmente a travessia e o sinal mudou antes que alcançasse a calçada. Os condutores devem permitir que ela termine com segurança.",
+    "comparison": [
+      {
+        "label": "Preferência",
+        "text": "Define quem passa primeiro perante os demais fluxos."
+      },
+      {
+        "label": "Prudência",
+        "text": "Exige avaliar pessoas, visibilidade e espaço disponível."
+      },
+      {
+        "label": "Pedestre",
+        "text": "Tem prioridade de proteção e deveres ao atravessar."
+      },
+      {
+        "label": "Ciclista montado",
+        "text": "Conduz veículo e obedece às regras da circulação."
+      },
+      {
+        "label": "Ciclista a pé",
+        "text": "Enquanto empurra a bicicleta, equipara-se ao pedestre."
+      }
+    ],
+    "attention": "Acionar a seta comunica a intenção e ainda exige avaliar o risco da manobra.\n\nCircular de bicicleta em passeio depende da autorização e sinalização previstas no art. 59.",
+    "summary": "Verifique sinalização, prioridade e possibilidade real de completar a passagem. Relacione cada modo de deslocamento à regra de proteção e ao espaço de circulação.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 26 a 45",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 29, 58 a 59 e 68 a 79",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-transito-sinalizacao",
+    "disciplineId": "transito",
+    "topicId": "transito-sinalizacao",
+    "title": "Sinalização e engenharia de tráfego",
+    "intro": "A sinalização torna visíveis ordens, advertências e orientações. Quando dois comandos entram em conflito, o CTB define qual prevalece.",
+    "sections": [
+      {
+        "title": "Espécies",
+        "text": "Há sinais verticais como placas, horizontais como marcas no pavimento, dispositivos auxiliares, sinais luminosos e sonoros e gestos do agente e do condutor. A ordem transmitida deve estar visível e permitir reação segura."
+      },
+      {
+        "title": "Precedência",
+        "text": "A determinação do agente prevalece. As indicações do semáforo prevalecem sobre os demais sinais e os sinais prevalecem sobre as regras gerais. A insuficiência ou incorreção da sinalização impede sanção por sua inobservância nas condições do art. 90."
+      },
+      {
+        "title": "Leitura do CTB • arts. 20 a 25, 91 a 95 e Anexo I",
+        "text": "Recuperar a fluidez de uma via, planejar um cruzamento e autuar uma infração são atividades relacionadas, com finalidades distintas."
+      },
+      {
+        "title": "Planejar e operar",
+        "text": "Engenharia estuda características da via, fluxos e riscos e propõe melhorias. Operação acompanha o trânsito em tempo real e ajusta seu funcionamento diante de eventos e interrupções. Obras que perturbem a livre circulação exigem observância de autorização e sinalização."
+      },
+      {
+        "title": "Observar e fiscalizar",
+        "text": "A fiscalização verifica cumprimento das regras no âmbito da competência do órgão. Policiamento ostensivo de trânsito, na definição do Anexo I, é função das polícias militares voltada à segurança pública. Quando há fiscalização por policial militar, observe os termos do convênio exigido pelo art. 23."
+      }
+    ],
+    "example": "Um agente habilitado determina parada em um cruzamento com luz verde para permitir a passagem de um fluxo transversal. O condutor obedece ao agente.\n\nEm uma feira, o técnico projeta o desvio, a equipe organiza a circulação e o agente habilitado registra infração constatada. Uma só situação pode envolver as três funções.",
+    "comparison": [
+      {
+        "label": "Agente",
+        "text": "Pode determinar comportamento diverso do sinal existente."
+      },
+      {
+        "label": "Semáforo",
+        "text": "Orienta antes das demais indicações."
+      },
+      {
+        "label": "Sinalização local",
+        "text": "Orienta antes das regras gerais."
+      },
+      {
+        "label": "Engenharia",
+        "text": "Estuda e projeta."
+      },
+      {
+        "label": "Operação",
+        "text": "Coordena o fluxo concreto."
+      },
+      {
+        "label": "Fiscalização",
+        "text": "Verifica cumprimento das regras e documenta infrações."
+      }
+    ],
+    "attention": "A placa pode tratar de restrição permanente. A comparação hierárquica importa quando há conflito efetivo entre comandos.\n\nAtribuir toda operação de trânsito exclusivamente à polícia militar confunde as competências dos órgãos.",
+    "summary": "Identifique a espécie do sinal e confira a precedência do art. 89. Identifique a finalidade de cada ato antes de escolher o órgão ou a função.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 80 a 90",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 20 a 25, 91 a 95 e Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-transito-veiculos",
+    "disciplineId": "transito",
+    "topicId": "transito-veiculos",
+    "title": "Veículos, documentos e habilitação",
+    "intro": "Um veículo pode ser identificado pela espécie, categoria e tração. Cada classificação responde a uma pergunta e interfere no cumprimento de exigências específicas.",
+    "sections": [
+      {
+        "title": "Identificar e classificar",
+        "text": "Tração descreve o meio de propulsão, como automotor, humana ou animal. Espécie distingue funções, como passageiros, carga e misto. Categoria contempla a destinação, como particular, aluguel e oficial. Placa e caracteres de identificação vinculam a unidade ao cadastro."
+      },
+      {
+        "title": "Regularidade",
+        "text": "O registro estabelece o vínculo cadastral e exige atualização em hipóteses como transferência de propriedade. O licenciamento anual habilita o veículo a circular sob as condições legais. Equipamentos obrigatórios dependem da espécie e regulamentação, e seu funcionamento precisa ser mantido."
+      },
+      {
+        "title": "Leitura do CTB • arts. 140 a 145, 29 e 89",
+        "text": "A habilitação relaciona aptidão do condutor ao veículo. Para responder a um caso, procure o peso, a lotação, a quantidade de rodas e a composição."
+      },
+      {
+        "title": "Requisitos",
+        "text": "O candidato deve ser penalmente imputável, saber ler e escrever e possuir documento de identidade ou equivalente. A habilitação depende das avaliações e demais requisitos vigentes para a categoria pretendida."
+      },
+      {
+        "title": "Categorias",
+        "text": "A corresponde a veículos motorizados de duas ou três rodas. B contempla veículos fora da categoria A dentro de 3.500 kg de peso bruto total e até oito lugares de passageiros, ressalvadas exceções legais. C abrange transporte de carga acima do limite, D trata de transporte de passageiros excedente a oito lugares e E contempla combinações nas condições do art. 143."
+      }
+    ],
+    "example": "Dois carros do mesmo modelo podem ter categorias diferentes se um for oficial e outro particular. Isso não muda sua espécie de veículo de passageiros.\n\nUm veículo leva oito passageiros além do motorista e satisfaz o limite de peso da B. O assento do motorista fica fora da contagem de passageiros usada nessa classificação.",
+    "comparison": [
+      {
+        "label": "Registro",
+        "text": "Vincula o veículo a dados e proprietário."
+      },
+      {
+        "label": "Licenciamento",
+        "text": "É a regularização periódica para circulação."
+      },
+      {
+        "label": "Segurança",
+        "text": "Abrange equipamentos e condições de funcionamento."
+      },
+      {
+        "label": "Peso bruto total",
+        "text": "Decisivo na fronteira usual entre B e C."
+      },
+      {
+        "label": "Lotação",
+        "text": "D considera lugares de passageiros, excluído o motorista."
+      },
+      {
+        "label": "Combinação",
+        "text": "A unidade acoplada pode alterar a categoria necessária."
+      }
+    ],
+    "attention": "A simples existência de uma placa não comprova licenciamento válido para o exercício.\n\nCategoria compatível não afasta o dever de obedecer à sinalização e ceder a preferência legal.",
+    "summary": "Cruze classificação, cadastro, condições de uso e licenciamento. Identifique as características efetivas do veículo antes de classificar a habilitação.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 96 a 105, 114 a 117, 120 e 130 a 133",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 140 a 145, 29 e 89",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-transito-infracoes",
+    "disciplineId": "transito",
+    "topicId": "transito-infracoes",
+    "title": "Infrações, competência e autuação",
+    "intro": "Infração de trânsito é a inobservância de preceito do Código ou de legislação complementar, sujeita a penalidades e a medidas administrativas quando previstas.",
+    "sections": [
+      {
+        "title": "Identificação do responsável",
+        "text": "O condutor responde pelos atos de direção. Ao proprietário cabem obrigações como conservação, regularização e habilitação compatível de quem recebe a direção. Embarcador e transportador podem responder nas hipóteses próprias relacionadas à carga."
+      },
+      {
+        "title": "Competência",
+        "text": "Após identificar o tipo, consulte os arts. 22, 24 e 24-A para distinguir fiscalização concorrente e privativa. Para apurar a responsabilidade, o órgão examina o fato e o procedimento de indicação do condutor, quando cabível."
+      },
+      {
+        "title": "Leitura do CTB • arts. 280 e 281",
+        "text": "O auto de infração registra um fato para análise administrativa. Sua validade depende da competência do agente e das informações essenciais."
+      },
+      {
+        "title": "Conteúdo",
+        "text": "O art. 280 exige tipificação, local, data e hora, caracteres da placa e outros dados de identificação do veículo, identificação do órgão e do agente ou equipamento que comprova a infração. O prontuário do condutor e sua assinatura entram nas condições previstas em lei."
+      },
+      {
+        "title": "Competência e controle",
+        "text": "O § 4º admite servidores civis estatutários ou celetistas e policial militar designado, respeitada a competência da autoridade sobre a via. A autoridade verifica consistência e regularidade do auto, inclusive quando o fato foi registrado por equipamento regulamentado."
+      }
+    ],
+    "example": "Um motorista avança o sinal vermelho com veículo de outra pessoa. A conduta de dirigir é atribuível ao motorista. Um defeito de regularização do veículo exige análise da obrigação do proprietário.\n\nUm motorista não foi abordado após infração documentada por equipamento regulamentado. A ausência da assinatura, cuja coleta depende da possibilidade, não invalida sozinha o registro.",
+    "comparison": [
+      {
+        "label": "Direção",
+        "text": "Quem conduzia praticou o comportamento ao volante."
+      },
+      {
+        "label": "Regularização",
+        "text": "O proprietário tem deveres próprios relativos ao veículo."
+      },
+      {
+        "label": "Carga",
+        "text": "Embarcador e transportador têm responsabilidades específicas."
+      },
+      {
+        "label": "Autuação",
+        "text": "Documenta o fato e sua tipificação."
+      },
+      {
+        "label": "Julgamento da consistência",
+        "text": "Verifica se o registro pode seguir para o processo."
+      }
+    ],
+    "attention": "A pessoa que recebe uma notificação e quem praticou a infração podem ocupar posições diferentes no processo.\n\nUm cargo municipal, por si só, não define a competência de trânsito sobre toda via.",
+    "summary": "Comece pelo fato, encontre o dever e então identifique o sujeito responsável. Confira agente, circunscrição, materialidade e campos exigidos pelo art. 280.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 161, 257 e 24 a 25",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 280 e 281",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-transito-penalidades",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "title": "Penalidades, medidas e recursos",
+    "intro": "A penalidade é uma resposta administrativa à infração. Para encontrá-la, consulte a descrição específica da conduta e o rol do art. 256.",
+    "sections": [
+      {
+        "title": "Quais consequências existem",
+        "text": "O Código prevê advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH ou da permissão e frequência obrigatória a curso de reciclagem. A antiga penalidade de apreensão do veículo foi revogada."
+      },
+      {
+        "title": "Aplicação individualizada",
+        "text": "A autoridade atua dentro de sua competência e deve respeitar o direito de defesa. A gravidade da infração influencia multa e pontuação. Determinados tipos prevêem suspensão específica. A advertência escrita segue os requisitos cumulativos do art. 267."
+      },
+      {
+        "title": "Leitura do CTB • arts. 269 a 274",
+        "text": "Uma irregularidade pode exigir providência imediata para proteger a circulação ou permitir a regularização do veículo."
+      },
+      {
+        "title": "Retenção",
+        "text": "O veículo permanece no local para saneamento quando a infração prevê essa medida. Se o problema for resolvido, segue liberado. Se a solução imediata for impossível, observe as condições legais de segurança para liberação e os prazos de regularização."
+      },
+      {
+        "title": "Remoção e documentos",
+        "text": "Na remoção, o veículo é levado a depósito nas hipóteses legais. O recolhimento de um documento exige previsão específica e recibo. Registros eletrônicos seguem a disciplina própria. A medida aplicada deve corresponder à hipótese do Código."
+      },
+      {
+        "title": "Leitura do CTB • arts. 280 a 282-A",
+        "text": "O processo transforma uma ocorrência documentada em decisão sujeita a defesa. A notificação da autuação e a notificação da penalidade cumprem funções distintas."
+      },
+      {
+        "title": "Primeira fase",
+        "text": "A autoridade recebe o auto e examina regularidade. Se for inconsistente ou irregular ou se a notificação da autuação não for expedida no prazo legal de trinta dias, cabe arquivamento nas hipóteses do art. 281. O interessado pode apresentar defesa prévia observando o prazo da notificação."
+      },
+      {
+        "title": "Segunda fase",
+        "text": "Se a defesa for rejeitada ou não for apresentada, a autoridade pode impor a penalidade e expedir nova notificação, com oportunidade de recurso. O art. 282 disciplina prazos próprios, inclusive conforme a existência de defesa prévia."
+      },
+      {
+        "title": "Leitura do CTB • arts. 281-A e 282 a 290",
+        "text": "Um recurso útil identifica a decisão impugnada e o órgão que pode revê-la. A defesa da autuação questiona a primeira imputação."
+      },
+      {
+        "title": "Percurso",
+        "text": "A defesa prévia permite apontar problemas de identificação, enquadramento ou circunstâncias. Uma vez imposta a penalidade, o recurso é apresentado perante a autoridade que a impôs e segue à JARI. Para decisões sobre penalidades municipais ou estaduais, a segunda instância compete ao CETRAN ou ao CONTRANDIFE no Distrito Federal."
+      },
+      {
+        "title": "Admissibilidade",
+        "text": "Verifique prazo, legitimidade e razões. O recurso tempestivo e apresentado por parte legítima possui efeito suspensivo nos termos do art. 285. O recolhimento antecipado da multa é dispensável para recorrer."
+      },
+      {
+        "title": "Leitura do CTB • arts. 24, 24-A, 257, 269 e 280 a 290",
+        "text": "Uma questão integrada costuma reunir quatro decisões independentes. A ordem da análise evita escolher uma resposta correta para uma pergunta diferente."
+      },
+      {
+        "title": "Da ocorrência ao responsável",
+        "text": "Primeiro identifique a via e a atribuição do órgão. Em seguida, identifique o dever violado e a pessoa responsável por ele. Só então relacione o fato ao artigo e às consequências previstas."
+      },
+      {
+        "title": "Do registro ao recurso",
+        "text": "O agente documenta o fato. A autoridade verifica o auto, assegura a defesa e decide sobre a penalidade. A análise passa a órgãos de recurso se o interessado questionar a sanção. Medidas administrativas podem ocorrer antes do julgamento, nos limites legais."
+      }
+    ],
+    "example": "Uma infração leve ou média punível com multa admite a disciplina do art. 267 quando o infrator não cometeu outra infração nos últimos doze meses. Verifique esse histórico antes de concluir que será aplicada multa.\n\nAo identificar falha que pode ser sanada no local, a equipe confere o artigo aplicável e a efetiva regularização antes de liberar o veículo.\n\nUma questão informa que a notificação da autuação foi expedida dentro dos trinta dias e chegou depois. A data da expedição é a referência do requisito do art. 281.\n\nUma pessoa recebe a notificação da penalidade municipal e apresenta recurso com documentos. A autoridade que recebe dá andamento ao julgamento pela JARI.\n\nUm enunciado descreve estacionamento irregular, remoção prevista e recurso contra multa. A remoção é medida administrativa, o auto documenta o fato e a JARI examina o primeiro recurso da penalidade.",
+    "comparison": [
+      {
+        "label": "Suspensão",
+        "text": "Interrompe o direito de dirigir pelo prazo aplicável."
+      },
+      {
+        "label": "Cassação",
+        "text": "Retira o documento ou a permissão nas hipóteses legais."
+      },
+      {
+        "label": "Multa",
+        "text": "Impõe obrigação pecuniária."
+      },
+      {
+        "label": "Retenção",
+        "text": "Busca resolver a irregularidade nos termos do art. 270."
+      },
+      {
+        "label": "Remoção",
+        "text": "Leva a depósito nos termos do art. 271."
+      },
+      {
+        "label": "Recolhimento",
+        "text": "Atinge documentos indicados na lei."
+      },
+      {
+        "label": "Autuação",
+        "text": "Informa a imputação e abre a oportunidade de defesa."
+      },
+      {
+        "label": "Penalidade",
+        "text": "Comunica a sanção imposta e permite recorrer."
+      },
+      {
+        "label": "Defesa prévia",
+        "text": "Discute a autuação antes da penalidade."
+      },
+      {
+        "label": "Primeiro recurso",
+        "text": "Submete a sanção à JARI."
+      },
+      {
+        "label": "Segundo recurso",
+        "text": "Segue ao órgão competente do art. 289."
+      },
+      {
+        "label": "Competência",
+        "text": "Quem pode atuar naquela via e infração?"
+      },
+      {
+        "label": "Responsabilidade",
+        "text": "Quem tinha o dever violado?"
+      },
+      {
+        "label": "Procedimento",
+        "text": "A qual fase pertence a decisão mencionada?"
+      }
+    ],
+    "attention": "É possível que o mesmo dispositivo preveja uma penalidade e uma medida administrativa.\n\nO agente não pode escolher livremente uma medida mais severa para tornar a sanção exemplar.\n\nO prazo da primeira notificação e o prazo para notificar a penalidade têm objetos e regras distintas.\n\nA segunda instância de infração federal tem disciplina própria. Evite estender a regra municipal a todas as situações.\n\nSepare prazos de expedição das notificações e prazos de defesa ou recurso.",
+    "summary": "Leia separadamente os campos de penalidade e medida na descrição de cada infração. Identifique o objetivo imediato e o dispositivo que autoriza a providência. Organize uma linha temporal com fato, autuação, expedições e decisões. Separe recebimento, instrução e julgamento para identificar as autoridades. Reconstrua o percurso do fato até o eventual encerramento da instância administrativa.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 256 a 268",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 269 a 274",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 280 a 282-A",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 281-A e 282 a 290",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 24, 24-A, 257, 269 e 280 a 290",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-transito-crimes",
+    "disciplineId": "transito",
+    "topicId": "transito-crimes",
+    "title": "Crimes de trânsito",
+    "intro": "Uma infração administrativa e um crime de trânsito têm pressupostos diferentes. A leitura começa pelos elementos que a lei penal exige da conduta.",
+    "sections": [
+      {
+        "title": "Crimes com resultado",
+        "text": "Homicídio culposo e lesão corporal culposa na direção de veículo automotor exigem resultado e culpa. Compare o resultado efetivo e o nexo com a conduta. Omissão de socorro e afastamento do local para fugir à responsabilidade têm elementos e finalidades próprios."
+      },
+      {
+        "title": "Capacidade alterada",
+        "text": "O art. 306 trata de dirigir com capacidade psicomotora alterada por álcool ou substância psicoativa. A lei admite distintos meios de comprovação, inclusive sinais e prova testemunhal nas condições previstas. A recusa administrativa a teste possui enquadramento próprio."
+      },
+      {
+        "title": "Leitura do CTB • arts. 307 a 312-B",
+        "text": "Condutas de trânsito aparentemente próximas têm exigências penais diferentes. Um detalhe recorrente nas provas é a necessidade de perigo concreto."
+      },
+      {
+        "title": "Habilitação e entrega da direção",
+        "text": "No art. 309, dirigir veículo automotor em via pública sem habilitação ou com direito cassado exige geração de perigo de dano. Na entrega ou permissão de direção a pessoa nas condições do art. 310, o foco muda para quem entrega, permite ou confia. O art. 311 trata de velocidade incompatível em locais específicos com geração de perigo."
+      },
+      {
+        "title": "Preservação da apuração",
+        "text": "O art. 312 trata da alteração artificial de estado de lugar, coisa ou pessoa em sinistro com vítima, com a finalidade específica de induzir a erro agente policial, perito ou juiz. O art. 312-A disciplina penas restritivas de direitos em hipóteses da lei e o art. 312-B remete a casos específicos dos arts. 302 e 303."
+      }
+    ],
+    "example": "Um motorista recusa o teste. A recusa pode produzir efeitos administrativos. Para responsabilização penal pelo art. 306 é necessário demonstrar os elementos daquele crime.\n\nUma pessoa sem CNH conduz em via pública sem qualquer perigo de dano demonstrado. A infração administrativa pode subsistir, mas o enunciado não preenche o elemento de perigo do art. 309.",
+    "comparison": [
+      {
+        "label": "Infração",
+        "text": "Examine o tipo administrativo e a penalidade específica."
+      },
+      {
+        "label": "Crime",
+        "text": "Confira conduta, circunstâncias, resultado quando exigido e provas."
+      },
+      {
+        "label": "Art. 309",
+        "text": "Examinar a direção do veículo e o perigo causado."
+      },
+      {
+        "label": "Art. 310",
+        "text": "Examinar a conduta da pessoa que entrega, permite ou confia a direção."
+      },
+      {
+        "label": "Art. 312",
+        "text": "Verificar alteração artificial e finalidade de enganar."
+      }
+    ],
+    "attention": "O atendimento à vítima e o registro fiel do que ocorreu importam para a apuração. Inferências genéricas são insuficientes.\n\nO alcance dos crimes de trânsito depende da redação individual de cada artigo.",
+    "summary": "Compare fatos provados com o tipo penal e com a infração administrativa separadamente. Na revisão, anote sujeito, verbo central, perigo ou resultado e finalidade exigida.",
+    "sources": [
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 291 a 308",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "title": "Código de Trânsito Brasileiro • arts. 307 a 312-B",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      }
+    ]
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "card-administrativo-organizacao-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-organizacao",
+    "question": "Uma secretaria precisa de personalidade própria para emitir atos?",
+    "answer": "Não. O titular atua pelas competências do órgão, e os atos são imputados à pessoa jurídica que ele integra.",
+    "explanation": "A repartição de tarefas não cria automaticamente nova pessoa."
+  },
+  {
+    "id": "card-administrativo-organizacao-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-organizacao",
+    "question": "A criação de duas diretorias em uma secretaria é descentralização?",
+    "answer": "É desconcentração.",
+    "explanation": "A atividade permanece dentro da mesma pessoa jurídica."
+  },
+  {
+    "id": "card-administrativo-principios-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-principios",
+    "question": "Divulgar o resultado dispensa explicar uma sanção?",
+    "answer": "Não. A publicação dá publicidade e a motivação apresenta os fundamentos da decisão.",
+    "explanation": "A pessoa atingida precisa entender o que foi considerado para poder contestar."
+  },
+  {
+    "id": "card-administrativo-principios-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-principios",
+    "question": "Qual pergunta esclarece a necessidade de uma restrição?",
+    "answer": "Se existe alternativa igualmente eficaz e menos restritiva.",
+    "explanation": "A adequação, por sua vez, pergunta se a medida pode atingir o fim pretendido."
+  },
+  {
+    "id": "card-administrativo-poderes-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-poderes",
+    "question": "Multar um estabelecimento por infração sanitária é poder disciplinar?",
+    "answer": "Em regra é exercício de polícia administrativa.",
+    "explanation": "A sanção decorre de obrigação geral da atividade fiscalizada."
+  },
+  {
+    "id": "card-administrativo-poderes-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-poderes",
+    "question": "Como distinguir excesso de poder de desvio de finalidade?",
+    "answer": "No excesso o agente ultrapassa sua competência. No desvio usa a competência para fim indevido.",
+    "explanation": "A finalidade real pode ser demonstrada pelas circunstâncias do caso."
+  },
+  {
+    "id": "card-administrativo-atos-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-atos",
+    "question": "Uma nova gestão pode chamar de revogação a retirada de um ato por ilegalidade?",
+    "answer": "A retirada por ilegalidade é anulação.",
+    "explanation": "O nome correto depende do fundamento real da decisão."
+  },
+  {
+    "id": "card-administrativo-atos-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-atos",
+    "question": "A presunção de legitimidade impede o cidadão de contestar o ato?",
+    "answer": "Não. A presunção é relativa.",
+    "explanation": "É possível apresentar prova e pedir revisão administrativa ou judicial."
+  },
+  {
+    "id": "card-administrativo-servicos-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-servicos",
+    "question": "Um terreno municipal dominical pode ser adquirido por usucapião?",
+    "answer": "Não. A vedação se aplica aos bens públicos.",
+    "explanation": "Possibilidade de alienação, quando admitida e formalizada, é questão distinta."
+  },
+  {
+    "id": "card-administrativo-servicos-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-servicos",
+    "question": "Uma concessão de serviço transfere ao contratado a titularidade do serviço?",
+    "answer": "Transfere a execução contratada.",
+    "explanation": "O poder concedente mantém atribuições de regulação e controle."
+  },
+  {
+    "id": "card-administrativo-responsabilidade-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-responsabilidade",
+    "question": "Responsabilidade objetiva dispensa a demonstração de nexo causal?",
+    "answer": "Não. Dispensa prova de culpa para a pretensão objetiva, mas o nexo continua necessário.",
+    "explanation": "O simples fato de ter ocorrido um dano não identifica seu responsável."
+  },
+  {
+    "id": "card-administrativo-responsabilidade-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-responsabilidade",
+    "question": "Qual elemento subjetivo é necessário no regresso?",
+    "answer": "Dolo ou culpa do agente.",
+    "explanation": "A relação entre ente e servidor segue pressupostos próprios."
+  },
+  {
+    "id": "card-administrativo-guardas-1",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-guardas",
+    "question": "Uma guarda com cinquenta ou menos integrantes e uso de arma dispensa corregedoria?",
+    "answer": "Não. O uso de arma de fogo é critério independente do efetivo.",
+    "explanation": "A exigência também alcança guardas com mais de cinquenta integrantes."
+  },
+  {
+    "id": "card-administrativo-guardas-2",
+    "disciplineId": "administrativo",
+    "topicId": "administrativo-guardas",
+    "question": "O reconhecimento de policiamento comunitário inclui atividade de polícia judiciária?",
+    "answer": "O Tema 656 exclui essa atividade.",
+    "explanation": "A atuação municipal deve respeitar as atribuições dos demais órgãos."
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "map-rlm-proposicoes",
+    "topicId": "rlm-proposicoes",
+    "disciplineId": "rlm",
+    "title": "Proposições e tabelas-verdade",
+    "branches": [
+      {
+        "label": "Tautologia",
+        "items": [
+          "a coluna final só contém V, como P ou não P."
+        ]
+      },
+      {
+        "label": "Contradição",
+        "items": [
+          "a coluna final só contém F, como P e não P."
+        ]
+      },
+      {
+        "label": "Contingência",
+        "items": [
+          "a coluna final contém V e F."
+        ]
+      },
+      {
+        "label": "Equivalência",
+        "items": [
+          "duas colunas coincidem em todas as linhas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-rlm-argumentos",
+    "topicId": "rlm-argumentos",
+    "disciplineId": "rlm",
+    "title": "Argumentação, diagramas e sequências",
+    "branches": [
+      {
+        "label": "Modus ponens",
+        "items": [
+          "de P → Q e P segue Q."
+        ]
+      },
+      {
+        "label": "Modus tollens",
+        "items": [
+          "de P → Q e não Q segue não P."
+        ]
+      },
+      {
+        "label": "Afirmação do consequente",
+        "items": [
+          "de Q, isoladamente, não se obtém P."
+        ]
+      },
+      {
+        "label": "Negação do antecedente",
+        "items": [
+          "de não P, isoladamente, não se obtém não Q."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-rlm-numeros",
+    "topicId": "rlm-numeros",
+    "disciplineId": "rlm",
+    "title": "Operações e divisibilidade",
+    "branches": [
+      {
+        "label": "MDC",
+        "items": [
+          "maior tamanho ou quantidade que divide os grupos sem resto."
+        ]
+      },
+      {
+        "label": "MMC",
+        "items": [
+          "menor múltiplo positivo que satisfaz os ciclos."
+        ]
+      },
+      {
+        "label": "Fração equivalente",
+        "items": [
+          "multiplicar numerador e denominador por um mesmo fator não nulo preserva o valor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-rlm-equacoes",
+    "topicId": "rlm-equacoes",
+    "disciplineId": "rlm",
+    "title": "Equações e inequações",
+    "branches": [
+      {
+        "label": "Equação",
+        "items": [
+          "encontre valores que produzem igualdade."
+        ]
+      },
+      {
+        "label": "Inequação",
+        "items": [
+          "descreva o conjunto de valores permitido."
+        ]
+      },
+      {
+        "label": "Domínio",
+        "items": [
+          "exclua soluções incompatíveis com a grandeza inicial."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-rlm-proporcoes",
+    "topicId": "rlm-proporcoes",
+    "disciplineId": "rlm",
+    "title": "Proporcionalidade e porcentagem",
+    "branches": [
+      {
+        "label": "Proporção direta",
+        "items": [
+          "dobrar a primeira grandeza dobra a segunda, com os demais fatores fixos."
+        ]
+      },
+      {
+        "label": "Proporção inversa",
+        "items": [
+          "dobrar a primeira reduz a segunda à metade."
+        ]
+      },
+      {
+        "label": "Pontos percentuais",
+        "items": [
+          "diferença aritmética entre duas taxas na mesma escala."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-rlm-contagem",
+    "topicId": "rlm-contagem",
+    "disciplineId": "rlm",
+    "title": "Contagem e probabilidade",
+    "branches": [
+      {
+        "label": "Permutação",
+        "items": [
+          "ordenar todos os elementos distintos."
+        ]
+      },
+      {
+        "label": "Arranjo",
+        "items": [
+          "escolher e ordenar uma parte."
+        ]
+      },
+      {
+        "label": "Combinação",
+        "items": [
+          "escolher uma parte sem cargos ou ordem."
+        ]
+      },
+      {
+        "label": "Reposição",
+        "items": [
+          "o elemento sorteado pode voltar a aparecer."
+        ]
+      }
+    ]
+  }
+]

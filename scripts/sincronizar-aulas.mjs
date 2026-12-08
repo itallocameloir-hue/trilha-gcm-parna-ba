@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 const root = new URL('../', import.meta.url);
 const catalog = JSON.parse(fs.readFileSync(new URL('catalogo-videoaulas.json', root), 'utf8'));
-const path = new URL('index.html', root);
+const path = new URL('assets/legacy.js', root);
 let html = fs.readFileSync(path, 'utf8');
 const days = JSON.parse(html.match(/const days=(\[.*?\]);/s)[1]);
 const primary = {}, notes = {}, supplements = {};

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "card-rlm-proposicoes-1",
+    "topicId": "rlm-proposicoes",
+    "disciplineId": "rlm",
+    "question": "Qual é a única linha falsa de P → Q?",
+    "answer": "P verdadeira e Q falsa.",
+    "explanation": "Uma condição suficiente satisfeita exige a consequência prometida."
+  },
+  {
+    "id": "card-rlm-proposicoes-2",
+    "topicId": "rlm-proposicoes",
+    "disciplineId": "rlm",
+    "question": "Como negar “todas as salas foram vistoriadas”?",
+    "answer": "Pelo menos uma sala não foi vistoriada.",
+    "explanation": "Basta um contraexemplo para derrubar a afirmação universal."
+  },
+  {
+    "id": "card-rlm-argumentos-1",
+    "topicId": "rlm-argumentos",
+    "disciplineId": "rlm",
+    "question": "Todo fiscal é servidor. Uma pessoa é servidora. É possível concluir que é fiscal?",
+    "answer": "Não. O conjunto dos servidores pode reunir outras funções.",
+    "explanation": "O diagrama autoriza a inclusão em apenas uma direção."
+  },
+  {
+    "id": "card-rlm-argumentos-2",
+    "topicId": "rlm-argumentos",
+    "disciplineId": "rlm",
+    "question": "Na sequência 2, 6, 12, 20, mantendo diferenças pares sucessivas, qual o próximo termo?",
+    "answer": "30.",
+    "explanation": "As diferenças 4, 6 e 8 são seguidas por 10."
+  },
+  {
+    "id": "card-rlm-numeros-1",
+    "topicId": "rlm-numeros",
+    "disciplineId": "rlm",
+    "question": "Qual é o resultado de 24 ÷ 4 × 2?",
+    "answer": "12.",
+    "explanation": "Multiplicação e divisão têm a mesma prioridade e se resolvem da esquerda para a direita."
+  },
+  {
+    "id": "card-rlm-numeros-2",
+    "topicId": "rlm-numeros",
+    "disciplineId": "rlm",
+    "question": "Por que √((−5)²) vale 5?",
+    "answer": "O quadrado é 25, cuja raiz principal é 5.",
+    "explanation": "A raiz principal de um quadrado é o módulo da base."
+  },
+  {
+    "id": "card-rlm-equacoes-1",
+    "topicId": "rlm-equacoes",
+    "disciplineId": "rlm",
+    "question": "O valor 3 pertence à solução de 2x+1<7?",
+    "answer": "Não. A solução é x<3.",
+    "explanation": "Em x=3 os dois lados valem 7 e a desigualdade é estrita."
+  },
+  {
+    "id": "card-rlm-equacoes-2",
+    "topicId": "rlm-equacoes",
+    "disciplineId": "rlm",
+    "question": "Qual intervalo satisfaz (x−1)(x−4)<0?",
+    "answer": "1<x<4.",
+    "explanation": "Entre as raízes apenas um fator é negativo."
+  },
+  {
+    "id": "card-rlm-proporcoes-1",
+    "topicId": "rlm-proporcoes",
+    "disciplineId": "rlm",
+    "question": "Um valor sobe 10% e cai 10%. Quanto fica de um inicial de R$ 100?",
+    "answer": "R$ 99.",
+    "explanation": "100 × 1,10 × 0,90 = 99."
+  },
+  {
+    "id": "card-rlm-proporcoes-2",
+    "topicId": "rlm-proporcoes",
+    "disciplineId": "rlm",
+    "question": "Quatro pessoas revisam uma lista em seis horas. Quanto levariam oito com igual produtividade?",
+    "answer": "Três horas.",
+    "explanation": "O trabalho total é de 24 pessoas-hora, se comporta divisão uniforme."
+  },
+  {
+    "id": "card-rlm-contagem-1",
+    "topicId": "rlm-contagem",
+    "disciplineId": "rlm",
+    "question": "Um crachá usa uma de três cores e um de quatro símbolos. Quantas combinações visuais?",
+    "answer": "Doze.",
+    "explanation": "Há quatro símbolos disponíveis para cada uma das três cores."
+  },
+  {
+    "id": "card-rlm-contagem-2",
+    "topicId": "rlm-contagem",
+    "disciplineId": "rlm",
+    "question": "Em dois lançamentos independentes de moeda justa, qual a chance de pelo menos uma cara?",
+    "answer": "3/4.",
+    "explanation": "Apenas duas coroas deixam de atender à condição, com probabilidade 1/4."
+  }
+]

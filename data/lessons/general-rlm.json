@@ -1,0 +1,254 @@
+[
+  {
+    "id": "lesson-rlm-proposicoes",
+    "topicId": "rlm-proposicoes",
+    "disciplineId": "rlm",
+    "title": "Proposições e tabelas-verdade",
+    "intro": "Uma proposição declara algo a que se pode atribuir verdadeiro ou falso. “A escala está publicada” é uma proposição, mesmo quando o leitor desconhece a escala. “Publique a escala” é uma ordem. Em “x chegou cedo”, falta dizer quem é x ou quantificar os valores que pode assumir.",
+    "sections": [
+      {
+        "title": "Conectivos",
+        "text": "Para montar a tabela de duas proposições, escreva os pares VV, VF, FV e FF. A conjunção P e Q vale V apenas em VV. A disjunção inclusiva P ou Q vale F apenas em FF. O ou exclusivo vale V em VF e FV. O bicondicional P se e somente se Q vale V quando ambas têm o mesmo valor. Com n proposições independentes, a tabela completa usa 2ⁿ linhas."
+      },
+      {
+        "title": "Condição e negação",
+        "text": "“Se P, então Q” só falha em VF. P é condição suficiente para Q, e Q é necessária para P. A negação afirma P e não Q. A contrapositiva “se não Q, então não P” mantém a tabela original. Pela lei de De Morgan, negar que P e Q acontecem juntos permite que falhe pelo menos um dos dois. Negar P ou Q exige que os dois falhem."
+      }
+    ],
+    "example": "“Se o protocolo foi encerrado, então há decisão registrada.” Um protocolo encerrado sem decisão refuta a regra. Encontrar uma decisão em um processo ainda aberto nada diz contra a regra. A proposição original também pode ser escrita como “o protocolo não foi encerrado ou há decisão”.",
+    "comparison": [
+      {
+        "label": "Tautologia",
+        "text": "a coluna final só contém V, como P ou não P."
+      },
+      {
+        "label": "Contradição",
+        "text": "a coluna final só contém F, como P e não P."
+      },
+      {
+        "label": "Contingência",
+        "text": "a coluna final contém V e F."
+      },
+      {
+        "label": "Equivalência",
+        "text": "duas colunas coincidem em todas as linhas."
+      }
+    ],
+    "attention": "Trocar P e Q em uma condicional geralmente altera a relação. “Se chove, o piso molha” não torna toda molhadura prova de chuva.",
+    "summary": "Identifique as declarações simples, monte as combinações e procure o caso que violaria a afirmação.",
+    "sources": [
+      {
+        "title": "IFRN — Fundamentos de Lógica e Algoritmo",
+        "url": "https://memoria.ifrn.edu.br/handle/1044/819"
+      }
+    ]
+  },
+  {
+    "id": "lesson-rlm-argumentos",
+    "topicId": "rlm-argumentos",
+    "disciplineId": "rlm",
+    "title": "Argumentação, diagramas e sequências",
+    "intro": "Um argumento apresenta premissas para sustentar uma conclusão. A validade depende da relação entre elas. Pergunte se seria possível manter todas as premissas verdadeiras e, ainda assim, ter conclusão falsa. Um único cenário assim demonstra a invalidade.",
+    "sections": [
+      {
+        "title": "Inclusão e interseção",
+        "text": "Desenhe “todo A é B” com a região A dentro de B. “Algum B é C” exige ao menos um elemento na interseção de B e C. Esse elemento pode ficar fora de A. Por isso essas duas premissas, juntas, não garantem que algum A seja C. Em lógica de predicados, dizer que todo A é B, isoladamente, tampouco garante a existência de um A."
+      },
+      {
+        "title": "Sequências",
+        "text": "Observe diferenças, quocientes, alternâncias e ciclos. Em A, C, F, J, as posições 1, 3, 6 e 10 crescem de 2, 3 e 4. Mantida a regra, a próxima posição é 15, letra O. Em figuras, conte lados, examine rotação, alternância de preenchimento e repetição. Um prefixo finito pode admitir várias regras. Use as condições do enunciado e a regularidade indicada."
+      }
+    ],
+    "example": "“Se o pedido foi aprovado, ele tem número de registro. O pedido não tem número de registro.” Admitir aprovação tornaria a primeira premissa falsa. Conclui-se que o pedido não foi aprovado, por modus tollens. Já a presença de número pode resultar de outra etapa.",
+    "comparison": [
+      {
+        "label": "Modus ponens",
+        "text": "de P → Q e P segue Q."
+      },
+      {
+        "label": "Modus tollens",
+        "text": "de P → Q e não Q segue não P."
+      },
+      {
+        "label": "Afirmação do consequente",
+        "text": "de Q, isoladamente, não se obtém P."
+      },
+      {
+        "label": "Negação do antecedente",
+        "text": "de não P, isoladamente, não se obtém não Q."
+      }
+    ],
+    "attention": "Uma conclusão verdadeira no mundo pode decorrer de um argumento inválido. Para testar, varie o cenário mantendo as premissas verdadeiras.",
+    "summary": "Para argumentos, procure contraexemplos. Para sequências, aplique a mesma regra a todas as transições e teste o termo seguinte.",
+    "sources": [
+      {
+        "title": "IFRN — Fundamentos de Lógica e Algoritmo",
+        "url": "https://memoria.ifrn.edu.br/handle/1044/819"
+      }
+    ]
+  },
+  {
+    "id": "lesson-rlm-numeros",
+    "topicId": "rlm-numeros",
+    "disciplineId": "rlm",
+    "title": "Operações e divisibilidade",
+    "intro": "Números naturais contam objetos. Inteiros acrescentam valores negativos. Racionais são razões entre inteiros com denominador diferente de zero e incluem decimais finitos ou periódicos. Reais incluem também irracionais, como a raiz quadrada de 2. Um mesmo número pode pertencer a vários desses conjuntos.",
+    "sections": [
+      {
+        "title": "Ordem de cálculo",
+        "text": "Resolva agrupamentos internos, potências e raízes, depois multiplicações e divisões, por fim adições e subtrações. Dentro do mesmo nível siga da esquerda para a direita. Em −3², o expoente atinge o 3 e o valor é −9. Em (−3)², o resultado é 9. A raiz quadrada principal é não negativa, por isso √(a²) equivale ao módulo de a."
+      },
+      {
+        "title": "Divisibilidade",
+        "text": "Na decomposição em primos, o MDC reúne os fatores comuns com os menores expoentes. O MMC reúne todos os fatores com os maiores expoentes. Como 18 = 2 × 3² e 24 = 2³ × 3, os resultados são 6 e 72. Teste o divisor dividindo os dois números sem resto e teste o múltiplo verificando se ambos o dividem."
+      }
+    ],
+    "example": "Há 18 cones azuis e 24 laranjas. Para montar o maior número de kits idênticos sem sobras, use MDC(18,24) = 6. Cada kit terá três azuis e quatro laranjas. Se duas verificações começam juntas e se repetem a cada 18 e 24 minutos, a próxima coincidência ocorre em 72 minutos.",
+    "comparison": [
+      {
+        "label": "MDC",
+        "text": "maior tamanho ou quantidade que divide os grupos sem resto."
+      },
+      {
+        "label": "MMC",
+        "text": "menor múltiplo positivo que satisfaz os ciclos."
+      },
+      {
+        "label": "Fração equivalente",
+        "text": "multiplicar numerador e denominador por um mesmo fator não nulo preserva o valor."
+      }
+    ],
+    "attention": "O quadrado de uma soma inclui o termo cruzado. Para a=2 e b=3, (a+b)² vale 25, enquanto a²+b² vale 13.",
+    "summary": "Anote unidades, respeite a precedência e escolha entre divisão exata e coincidência de ciclos.",
+    "sources": [
+      {
+        "title": "IMPA/OBMEP — Matemática: módulos e exercícios",
+        "url": "https://portaldaobmep.impa.br/index.php/modulo/lista?serie=2"
+      }
+    ]
+  },
+  {
+    "id": "lesson-rlm-equacoes",
+    "topicId": "rlm-equacoes",
+    "disciplineId": "rlm",
+    "title": "Equações e inequações",
+    "intro": "A incógnita representa uma quantidade ainda desconhecida. Escreva o que ela mede e sua unidade antes de efetuar operações. Equações pedem os valores que tornam os dois lados iguais. Inequações selecionam valores acima, abaixo ou nos limites definidos.",
+    "sections": [
+      {
+        "title": "Isolamento",
+        "text": "Em 4x+6=30, subtrair 6 dos dois lados preserva a igualdade. Dividir os dois por 4 fornece x=6. Na inequação −2x+8≥14, subtrair 8 leva a −2x≥6. Dividir por −2 inverte o sentido e resulta em x≤−3. Verifique as pontas e se a quantidade só pode assumir inteiros."
+      },
+      {
+        "title": "Segundo grau",
+        "text": "Escreva ax²+bx+c=0, com a diferente de zero. O discriminante b²−4ac indica, nos reais, duas raízes distintas quando positivo, uma raiz dupla quando zero e nenhuma raiz real quando negativo. As raízes são (−b±√Δ)/(2a). Para inequações quadráticas, marque as raízes no eixo e teste o sinal em cada intervalo. Igualdade na fronteira depende do sinal ≤ ou ≥."
+      }
+    ],
+    "example": "Uma placa retangular tem comprimento dois metros maior que a largura. Sua área vale 24 m². Se x é a largura, x(x+2)=24, que se rearranja em (x−4)(x+6)=0. As raízes são 4 e −6. Só 4 m serve como largura. O comprimento é 6 m.",
+    "comparison": [
+      {
+        "label": "Equação",
+        "text": "encontre valores que produzem igualdade."
+      },
+      {
+        "label": "Inequação",
+        "text": "descreva o conjunto de valores permitido."
+      },
+      {
+        "label": "Domínio",
+        "text": "exclua soluções incompatíveis com a grandeza inicial."
+      }
+    ],
+    "attention": "Dividir por uma expressão que contém a incógnita pode eliminar a solução em que a expressão é zero. Em x(x−2)=0, dividir por x apagaria a raiz zero.",
+    "summary": "Traduza o enunciado, resolva a relação, confira por substituição e devolva a resposta na unidade pedida.",
+    "sources": [
+      {
+        "title": "IMPA/OBMEP — Matemática: módulos e exercícios",
+        "url": "https://portaldaobmep.impa.br/index.php/modulo/lista?serie=2"
+      }
+    ]
+  },
+  {
+    "id": "lesson-rlm-proporcoes",
+    "topicId": "rlm-proporcoes",
+    "disciplineId": "rlm",
+    "title": "Proporcionalidade e porcentagem",
+    "intro": "Uma razão compara duas quantidades por divisão. Uma proporção afirma igualdade entre razões. Nos problemas, o primeiro passo é descobrir o que se conserva. Com ritmo constante, produção por hora permanece fixa. Para dividir uma tarefa fixa entre equipes de mesmo rendimento, o produto número de equipes × tempo permanece constante.",
+    "sections": [
+      {
+        "title": "Regras de três e divisão",
+        "text": "Se cinco pessoas revisam 60 cadastros em duas horas, a produtividade é 60/(5×2)=6 cadastros por pessoa-hora. Três pessoas em quatro horas revisam 72, mantida a produtividade. Na divisão direta de 90 em razão 2:3:4, cada parte vale 10 e as parcelas são 20, 30 e 40. Na divisão inversa a 2 e 3, use pesos 1/2 e 1/3, equivalentes a 3:2."
+      },
+      {
+        "title": "Porcentagem e médias",
+        "text": "Uma taxa de 15% representa 15/100 da base. Aumentar equivale a multiplicar por 1,15. Reduzir 15% equivale a multiplicar por 0,85. Mudanças sucessivas se compõem por multiplicação. Na média simples, divida a soma pela quantidade de observações. Na ponderada, multiplique cada valor pelo peso e divida pela soma dos pesos."
+      }
+    ],
+    "example": "Um setor acertou 8 de 10 questões e outro acertou 6 de 20. Para a taxa conjunta, some acertos e tentativas: 14/30, aproximadamente 46,7%. A média aritmética de 80% e 30% daria 55%, tratando grupos de tamanhos diferentes como equivalentes.",
+    "comparison": [
+      {
+        "label": "Proporção direta",
+        "text": "dobrar a primeira grandeza dobra a segunda, com os demais fatores fixos."
+      },
+      {
+        "label": "Proporção inversa",
+        "text": "dobrar a primeira reduz a segunda à metade."
+      },
+      {
+        "label": "Pontos percentuais",
+        "text": "diferença aritmética entre duas taxas na mesma escala."
+      }
+    ],
+    "attention": "De 20% para 25% há aumento de 5 pontos percentuais e crescimento relativo de 25% sobre a taxa inicial.",
+    "summary": "Escolha a base, converta as unidades, procure a taxa constante e use pesos compatíveis com o tamanho de cada grupo.",
+    "sources": [
+      {
+        "title": "IMPA/OBMEP — Matemática: módulos e exercícios",
+        "url": "https://portaldaobmep.impa.br/index.php/modulo/lista?serie=2"
+      }
+    ]
+  },
+  {
+    "id": "lesson-rlm-contagem",
+    "topicId": "rlm-contagem",
+    "disciplineId": "rlm",
+    "title": "Contagem e probabilidade",
+    "intro": "Imagine a escolha de pessoas para uma comissão ou escala. Trocar Ana e Bia pode criar outra equipe de trabalho ou apenas outra escrita da mesma dupla. A ordem, a possibilidade de repetição e a distinção dos objetos determinam o método de contagem.",
+    "sections": [
+      {
+        "title": "Etapas e grupos",
+        "text": "Se um resultado exige uma escolha de cada etapa, multiplique as quantidades disponíveis em cada etapa. Se basta um caso ou outro e eles são disjuntos, some. Para ordenar n elementos distintos, use n!. Para ordenar k dentre n sem repetição, use n!/(n−k)!. Para formar grupos de k sem cargos, divida também por k!, pois toda ordem interna corresponde ao mesmo grupo."
+      },
+      {
+        "title": "Probabilidade",
+        "text": "Com resultados equiprováveis e em número finito, calcule casos favoráveis divididos pelo total. Conte ambos com a mesma convenção de ordem. O evento contrário tem probabilidade 1−P(A). Sem reposição, o total disponível muda depois de cada retirada e a segunda probabilidade depende da primeira."
+      }
+    ],
+    "example": "Entre cinco servidores, escolher chefe e substituto produz 5×4=20 resultados. Escolher dois representantes com a mesma função produz dez pares. Em sorteio uniforme de dois desses cinco, se dois têm credenciamento especial, a chance de sortear ambos é (2/5)×(1/4)=1/10.",
+    "comparison": [
+      {
+        "label": "Permutação",
+        "text": "ordenar todos os elementos distintos."
+      },
+      {
+        "label": "Arranjo",
+        "text": "escolher e ordenar uma parte."
+      },
+      {
+        "label": "Combinação",
+        "text": "escolher uma parte sem cargos ou ordem."
+      },
+      {
+        "label": "Reposição",
+        "text": "o elemento sorteado pode voltar a aparecer."
+      }
+    ],
+    "attention": "Uma lista de resultados possíveis só autoriza dividir por sua quantidade quando todos são igualmente prováveis. As somas de dois dados não têm a mesma frequência.",
+    "summary": "Descreva um resultado individual, identifique restrições e conte total e favoráveis pelo mesmo procedimento.",
+    "sources": [
+      {
+        "title": "IMPA/OBMEP — Introdução à probabilidade",
+        "url": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=46&tipo=1"
+      }
+    ]
+  }
+]

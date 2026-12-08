@@ -1,0 +1,1840 @@
+{
+ "blocks": {
+  "0-0": [
+   "penal-teoria"
+  ],
+  "0-1": [
+   "constitucional-principios"
+  ],
+  "1-0": [
+   "transito-snt"
+  ],
+  "1-1": [
+   "administrativo-organizacao"
+  ],
+  "2-0": [
+   "port-leitura"
+  ],
+  "2-1": [
+   "dh-fundamentos"
+  ],
+  "3-0": [
+   "penal-teoria"
+  ],
+  "3-1": [
+   "municipal-organica"
+  ],
+  "4-0": [
+   "rlm-proposicoes"
+  ],
+  "4-1": [
+   "tic-computador"
+  ],
+  "5-0": [
+   "regional-historia"
+  ],
+  "5-1": [
+   "penal-teoria",
+   "constitucional-principios",
+   "transito-snt",
+   "administrativo-organizacao",
+   "port-leitura",
+   "dh-fundamentos",
+   "municipal-organica",
+   "rlm-proposicoes",
+   "tic-computador"
+  ],
+  "6-0": [
+   "transito-snt"
+  ],
+  "6-1": [
+   "port-leitura"
+  ],
+  "7-0": [
+   "penal-teoria"
+  ],
+  "7-1": [
+   "constitucional-principios"
+  ],
+  "8-0": [
+   "transito-snt"
+  ],
+  "8-1": [
+   "administrativo-organizacao"
+  ],
+  "9-0": [
+   "port-leitura"
+  ],
+  "9-1": [
+   "dh-fundamentos"
+  ],
+  "10-0": [
+   "penal-teoria"
+  ],
+  "10-1": [
+   "municipal-organica"
+  ],
+  "11-0": [
+   "rlm-proposicoes"
+  ],
+  "11-1": [
+   "tic-computador"
+  ],
+  "12-0": [
+   "regional-historia",
+   "regional-territorio",
+   "regional-organizacao"
+  ],
+  "12-1": [
+   "transito-snt",
+   "port-leitura",
+   "penal-teoria",
+   "constitucional-principios",
+   "administrativo-organizacao",
+   "dh-fundamentos",
+   "municipal-organica",
+   "rlm-proposicoes",
+   "tic-computador"
+  ],
+  "13-0": [
+   "transito-snt"
+  ],
+  "13-1": [
+   "port-leitura"
+  ],
+  "14-0": [
+   "penal-teoria"
+  ],
+  "14-1": [
+   "constitucional-principios"
+  ],
+  "15-0": [
+   "transito-snt"
+  ],
+  "15-1": [
+   "administrativo-principios"
+  ],
+  "16-0": [
+   "port-coesao"
+  ],
+  "16-1": [
+   "dh-fundamentos"
+  ],
+  "17-0": [
+   "penal-teoria"
+  ],
+  "17-1": [
+   "municipal-organica"
+  ],
+  "18-0": [
+   "rlm-proposicoes"
+  ],
+  "18-1": [
+   "tic-escritorio"
+  ],
+  "19-0": [
+   "regional-territorio"
+  ],
+  "19-1": [
+   "transito-snt",
+   "port-leitura",
+   "penal-teoria",
+   "constitucional-principios",
+   "administrativo-principios",
+   "port-coesao",
+   "dh-fundamentos",
+   "municipal-organica",
+   "rlm-proposicoes",
+   "tic-escritorio"
+  ],
+  "20-0": [
+   "transito-snt"
+  ],
+  "20-1": [
+   "port-coesao"
+  ],
+  "21-0": [
+   "penal-ilicitude"
+  ],
+  "21-1": [
+   "constitucional-principios",
+   "constitucional-remedios"
+  ],
+  "22-0": [
+   "transito-snt"
+  ],
+  "22-1": [
+   "administrativo-poderes"
+  ],
+  "23-0": [
+   "port-coesao",
+   "port-leitura"
+  ],
+  "23-1": [
+   "dh-sistema"
+  ],
+  "24-0": [
+   "penal-ilicitude"
+  ],
+  "24-1": [
+   "municipal-criacao"
+  ],
+  "25-0": [
+   "rlm-argumentos"
+  ],
+  "25-1": [
+   "tic-escritorio"
+  ],
+  "26-0": [
+   "regional-territorio"
+  ],
+  "26-1": [
+   "transito-snt",
+   "port-coesao",
+   "penal-ilicitude",
+   "constitucional-principios",
+   "constitucional-remedios",
+   "administrativo-poderes",
+   "port-leitura",
+   "dh-sistema",
+   "municipal-criacao",
+   "rlm-argumentos",
+   "tic-escritorio"
+  ],
+  "27-0": [
+   "transito-snt"
+  ],
+  "27-1": [
+   "port-coesao",
+   "port-leitura"
+  ],
+  "28-0": [
+   "penal-ilicitude"
+  ],
+  "28-1": [
+   "constitucional-direitos"
+  ],
+  "29-0": [
+   "transito-circulacao"
+  ],
+  "29-1": [
+   "administrativo-poderes"
+  ],
+  "30-0": [
+   "port-sintaxe"
+  ],
+  "30-1": [
+   "dh-sistema"
+  ],
+  "31-0": [
+   "penal-ilicitude"
+  ],
+  "31-1": [
+   "municipal-jornada"
+  ],
+  "32-0": [
+   "rlm-argumentos"
+  ],
+  "32-1": [
+   "tic-escritorio"
+  ],
+  "33-0": [
+   "regional-territorio"
+  ],
+  "33-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "34-0": [
+   "transito-circulacao"
+  ],
+  "34-1": [
+   "port-sintaxe"
+  ],
+  "35-0": [
+   "penal-ilicitude"
+  ],
+  "35-1": [
+   "constitucional-direitos"
+  ],
+  "36-0": [
+   "transito-circulacao"
+  ],
+  "36-1": [
+   "administrativo-poderes",
+   "administrativo-atos"
+  ],
+  "37-0": [
+   "port-concordancia"
+  ],
+  "37-1": [
+   "dh-sistema"
+  ],
+  "38-0": [
+   "penal-ilicitude"
+  ],
+  "38-1": [
+   "municipal-estrutura"
+  ],
+  "39-0": [
+   "rlm-numeros"
+  ],
+  "39-1": [
+   "tic-redes"
+  ],
+  "40-0": [
+   "regional-territorio"
+  ],
+  "40-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "41-0": [
+   "transito-circulacao"
+  ],
+  "41-1": [
+   "port-concordancia"
+  ],
+  "42-0": [
+   "penal-pessoa"
+  ],
+  "42-1": [
+   "constitucional-federacao"
+  ],
+  "43-0": [
+   "transito-sinalizacao"
+  ],
+  "43-1": [
+   "administrativo-atos"
+  ],
+  "44-0": [
+   "port-morfologia"
+  ],
+  "44-1": [
+   "dh-sistema",
+   "dh-fundamentos",
+   "dh-custodia"
+  ],
+  "45-0": [
+   "penal-pessoa"
+  ],
+  "45-1": [
+   "municipal-estrutura"
+  ],
+  "46-0": [
+   "rlm-numeros"
+  ],
+  "46-1": [
+   "tic-redes"
+  ],
+  "47-0": [
+   "regional-cultura"
+  ],
+  "47-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "48-0": [
+   "transito-sinalizacao"
+  ],
+  "48-1": [
+   "port-morfologia"
+  ],
+  "49-0": [
+   "penal-pessoa"
+  ],
+  "49-1": [
+   "constitucional-federacao"
+  ],
+  "50-0": [
+   "transito-sinalizacao"
+  ],
+  "50-1": [
+   "administrativo-atos"
+  ],
+  "51-0": [
+   "port-morfologia"
+  ],
+  "51-1": [
+   "dh-prisoes"
+  ],
+  "52-0": [
+   "penal-pessoa"
+  ],
+  "52-1": [
+   "municipal-estrutura"
+  ],
+  "53-0": [
+   "rlm-proporcoes"
+  ],
+  "53-1": [
+   "tic-redes"
+  ],
+  "54-0": [
+   "regional-cultura"
+  ],
+  "54-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "55-0": [
+   "transito-sinalizacao"
+  ],
+  "55-1": [
+   "port-morfologia"
+  ],
+  "56-0": [
+   "penal-patrimonio"
+  ],
+  "56-1": [
+   "constitucional-federacao"
+  ],
+  "57-0": [
+   "transito-infracoes"
+  ],
+  "57-1": [
+   "administrativo-servicos"
+  ],
+  "58-0": [
+   "port-sintaxe"
+  ],
+  "58-1": [
+   "dh-prisoes"
+  ],
+  "59-0": [
+   "penal-patrimonio"
+  ],
+  "59-1": [
+   "municipal-estrutura"
+  ],
+  "60-0": [
+   "rlm-proporcoes"
+  ],
+  "60-1": [
+   "tic-nuvem"
+  ],
+  "61-0": [
+   "regional-organizacao"
+  ],
+  "61-1": [
+   "regional-cultura",
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "62-0": [
+   "transito-infracoes"
+  ],
+  "62-1": [
+   "port-sintaxe"
+  ],
+  "63-0": [
+   "penal-patrimonio"
+  ],
+  "63-1": [
+   "constitucional-servidores"
+  ],
+  "64-0": [
+   "transito-infracoes"
+  ],
+  "64-1": [
+   "administrativo-servicos"
+  ],
+  "65-0": [
+   "port-sintaxe"
+  ],
+  "65-1": [
+   "dh-prisoes"
+  ],
+  "66-0": [
+   "penal-patrimonio"
+  ],
+  "66-1": [
+   "municipal-estatuto"
+  ],
+  "67-0": [
+   "rlm-proporcoes"
+  ],
+  "67-1": [
+   "tic-seguranca"
+  ],
+  "68-0": [
+   "regional-economia"
+  ],
+  "68-1": [
+   "regional-organizacao",
+   "regional-cultura",
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "69-0": [
+   "transito-infracoes"
+  ],
+  "69-1": [
+   "port-sintaxe"
+  ],
+  "70-0": [
+   "penal-administracao"
+  ],
+  "70-1": [
+   "constitucional-servidores"
+  ],
+  "71-0": [
+   "transito-penalidades"
+  ],
+  "71-1": [
+   "administrativo-servicos"
+  ],
+  "72-0": [
+   "port-sintaxe"
+  ],
+  "72-1": [
+   "dh-buscas"
+  ],
+  "73-0": [
+   "penal-administracao"
+  ],
+  "73-1": [
+   "municipal-estatuto"
+  ],
+  "74-0": [
+   "rlm-proporcoes"
+  ],
+  "74-1": [
+   "tic-seguranca"
+  ],
+  "75-0": [
+   "regional-economia"
+  ],
+  "75-1": [
+   "regional-economia",
+   "regional-organizacao",
+   "regional-cultura",
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "76-0": [
+   "transito-penalidades"
+  ],
+  "76-1": [
+   "port-sintaxe"
+  ],
+  "77-0": [
+   "penal-administracao"
+  ],
+  "77-1": [
+   "constitucional-seguranca"
+  ],
+  "78-0": [
+   "transito-penalidades"
+  ],
+  "78-1": [
+   "administrativo-servicos"
+  ],
+  "79-0": [
+   "port-concordancia"
+  ],
+  "79-1": [
+   "dh-buscas"
+  ],
+  "80-0": [
+   "penal-administracao"
+  ],
+  "80-1": [
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto"
+  ],
+  "81-0": [
+   "rlm-equacoes"
+  ],
+  "81-1": [
+   "tic-seguranca"
+  ],
+  "82-0": [
+   "regional-historia",
+   "regional-territorio"
+  ],
+  "82-1": [
+   "regional-economia",
+   "regional-organizacao",
+   "regional-cultura",
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "83-0": [
+   "transito-penalidades"
+  ],
+  "83-1": [
+   "port-concordancia"
+  ],
+  "84-0": [
+   "penal-especial"
+  ],
+  "84-1": [
+   "constitucional-seguranca"
+  ],
+  "85-0": [
+   "transito-penalidades",
+   "transito-infracoes"
+  ],
+  "85-1": [
+   "administrativo-responsabilidade"
+  ],
+  "86-0": [
+   "port-concordancia"
+  ],
+  "86-1": [
+   "dh-custodia"
+  ],
+  "87-0": [
+   "penal-especial"
+  ],
+  "87-1": [
+   "municipal-organica"
+  ],
+  "88-0": [
+   "rlm-equacoes"
+  ],
+  "88-1": [
+   "tic-seguranca"
+  ],
+  "89-0": [
+   "regional-territorio",
+   "regional-economia"
+  ],
+  "89-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "90-0": [
+   "transito-penalidades",
+   "transito-infracoes"
+  ],
+  "90-1": [
+   "port-concordancia"
+  ],
+  "91-0": [
+   "penal-armas-drogas"
+  ],
+  "91-1": [
+   "constitucional-remedios"
+  ],
+  "92-0": [
+   "transito-penalidades"
+  ],
+  "92-1": [
+   "administrativo-responsabilidade"
+  ],
+  "93-0": [
+   "port-ortografia"
+  ],
+  "93-1": [
+   "dh-custodia"
+  ],
+  "94-0": [
+   "penal-armas-drogas"
+  ],
+  "94-1": [
+   "municipal-jornada",
+   "municipal-criacao"
+  ],
+  "95-0": [
+   "rlm-contagem"
+  ],
+  "95-1": [
+   "tic-ia"
+  ],
+  "96-0": [
+   "regional-cultura",
+   "regional-organizacao"
+  ],
+  "96-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "97-0": [
+   "transito-penalidades"
+  ],
+  "97-1": [
+   "port-ortografia"
+  ],
+  "98-0": [
+   "penal-protecao"
+  ],
+  "98-1": [
+   "constitucional-principios",
+   "constitucional-remedios"
+  ],
+  "99-0": [
+   "transito-veiculos"
+  ],
+  "99-1": [
+   "administrativo-guardas"
+  ],
+  "100-0": [
+   "port-reescrita"
+  ],
+  "100-1": [
+   "dh-custodia"
+  ],
+  "101-0": [
+   "penal-protecao"
+  ],
+  "101-1": [
+   "municipal-estrutura"
+  ],
+  "102-0": [
+   "rlm-contagem"
+  ],
+  "102-1": [
+   "tic-ia"
+  ],
+  "103-0": [
+   "regional-economia"
+  ],
+  "103-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "104-0": [
+   "transito-veiculos"
+  ],
+  "104-1": [
+   "port-reescrita"
+  ],
+  "105-0": [
+   "penal-armas-drogas"
+  ],
+  "105-1": [
+   "constitucional-federacao"
+  ],
+  "106-0": [
+   "transito-veiculos",
+   "transito-circulacao",
+   "transito-sinalizacao"
+  ],
+  "106-1": [
+   "administrativo-guardas"
+  ],
+  "107-0": [
+   "port-reescrita"
+  ],
+  "107-1": [
+   "dh-custodia"
+  ],
+  "108-0": [
+   "penal-armas-drogas"
+  ],
+  "108-1": [
+   "municipal-estatuto"
+  ],
+  "109-0": [
+   "rlm-numeros",
+   "rlm-proporcoes"
+  ],
+  "109-1": [
+   "tic-ia"
+  ],
+  "110-0": [
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia"
+  ],
+  "110-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "111-0": [
+   "transito-veiculos",
+   "transito-circulacao",
+   "transito-sinalizacao"
+  ],
+  "111-1": [
+   "port-reescrita"
+  ],
+  "112-0": [
+   "penal-especial",
+   "penal-protecao"
+  ],
+  "112-1": [
+   "constitucional-servidores",
+   "constitucional-seguranca"
+  ],
+  "113-0": [
+   "transito-crimes"
+  ],
+  "113-1": [
+   "administrativo-guardas"
+  ],
+  "114-0": [
+   "port-leitura"
+  ],
+  "114-1": [
+   "dh-juizados"
+  ],
+  "115-0": [
+   "penal-especial",
+   "penal-protecao"
+  ],
+  "115-1": [
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto"
+  ],
+  "116-0": [
+   "rlm-proposicoes"
+  ],
+  "116-1": [
+   "tic-ia"
+  ],
+  "117-0": [
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia"
+  ],
+  "117-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "118-0": [
+   "transito-crimes"
+  ],
+  "118-1": [
+   "port-leitura"
+  ],
+  "119-0": [
+   "penal-patrimonio",
+   "penal-pessoa",
+   "penal-administracao"
+  ],
+  "119-1": [
+   "constitucional-seguranca",
+   "constitucional-principios",
+   "constitucional-servidores",
+   "constitucional-federacao"
+  ],
+  "120-0": [
+   "transito-crimes",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades"
+  ],
+  "120-1": [
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-responsabilidade"
+  ],
+  "121-0": [
+   "port-sintaxe",
+   "port-concordancia",
+   "port-morfologia",
+   "port-ortografia"
+  ],
+  "121-1": [
+   "dh-juizados"
+  ],
+  "122-0": [
+   "penal-patrimonio",
+   "penal-pessoa",
+   "penal-administracao"
+  ],
+  "122-1": [
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto"
+  ],
+  "123-0": [
+   "rlm-numeros",
+   "rlm-proporcoes",
+   "rlm-equacoes",
+   "rlm-contagem"
+  ],
+  "123-1": [
+   "tic-seguranca",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-ia"
+  ],
+  "124-0": [
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia"
+  ],
+  "124-1": [
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita",
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia",
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas",
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca",
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-pessoa",
+   "penal-patrimonio",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao",
+   "dh-fundamentos",
+   "dh-sistema",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-juizados"
+  ],
+  "125-0": [
+   "transito-crimes",
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades"
+  ],
+  "125-1": [
+   "port-sintaxe",
+   "port-concordancia",
+   "port-morfologia",
+   "port-ortografia"
+  ],
+  "126-0": [
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao"
+  ],
+  "126-1": [
+   "constitucional-principios",
+   "constitucional-direitos",
+   "constitucional-remedios",
+   "constitucional-federacao",
+   "constitucional-servidores",
+   "constitucional-seguranca"
+  ],
+  "127-0": [
+   "transito-snt",
+   "transito-infracoes",
+   "transito-penalidades"
+  ],
+  "127-1": [
+   "administrativo-organizacao",
+   "administrativo-principios",
+   "administrativo-poderes",
+   "administrativo-atos",
+   "administrativo-servicos",
+   "administrativo-responsabilidade",
+   "administrativo-guardas"
+  ],
+  "128-0": [
+   "port-leitura",
+   "port-coesao",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-morfologia"
+  ],
+  "128-1": [
+   "dh-fundamentos",
+   "dh-prisoes",
+   "dh-buscas",
+   "dh-custodia",
+   "dh-sistema",
+   "dh-juizados"
+  ],
+  "129-0": [
+   "penal-teoria",
+   "penal-ilicitude",
+   "penal-administracao",
+   "penal-especial",
+   "penal-armas-drogas",
+   "penal-protecao"
+  ],
+  "129-1": [
+   "municipal-organica",
+   "municipal-criacao",
+   "municipal-jornada",
+   "municipal-estrutura",
+   "municipal-estatuto"
+  ],
+  "130-0": [
+   "transito-snt",
+   "transito-circulacao",
+   "transito-sinalizacao",
+   "transito-veiculos",
+   "transito-infracoes",
+   "transito-penalidades",
+   "transito-crimes",
+   "port-leitura",
+   "port-ortografia",
+   "port-coesao",
+   "port-morfologia",
+   "port-sintaxe",
+   "port-concordancia",
+   "port-reescrita"
+  ],
+  "130-1": [
+   "rlm-proposicoes",
+   "rlm-argumentos",
+   "rlm-numeros",
+   "rlm-equacoes",
+   "rlm-proporcoes",
+   "rlm-contagem",
+   "tic-computador",
+   "tic-escritorio",
+   "tic-redes",
+   "tic-nuvem",
+   "tic-seguranca",
+   "tic-ia",
+   "regional-historia",
+   "regional-territorio",
+   "regional-cultura",
+   "regional-organizacao",
+   "regional-economia"
+  ]
+ }
+}

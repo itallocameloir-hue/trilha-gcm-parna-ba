@@ -1,0 +1,106 @@
+[
+  {
+    "id": "card-port-leitura-1",
+    "topicId": "port-leitura",
+    "disciplineId": "port",
+    "question": "Em “a via voltou a receber ônibus”, que informação fica pressuposta?",
+    "answer": "Os ônibus já haviam circulado ali e houve uma interrupção.",
+    "explanation": "O verbo “voltar” marca retomada. O motivo da interrupção permanece aberto."
+  },
+  {
+    "id": "card-port-leitura-2",
+    "topicId": "port-leitura",
+    "disciplineId": "port",
+    "question": "“Poucos usuários reclamaram” equivale a “ninguém ficou insatisfeito”?",
+    "answer": "Não. Uma frase trata da quantidade de reclamações e a outra afirma ausência total de insatisfação.",
+    "explanation": "Nem toda pessoa insatisfeita reclama."
+  },
+  {
+    "id": "card-port-leitura-3",
+    "topicId": "port-leitura",
+    "disciplineId": "port",
+    "question": "Um boletim traz uma descrição do veículo. Qual é o gênero e qual é a sequência?",
+    "answer": "Boletim é o gênero e descrição é a sequência daquele trecho.",
+    "explanation": "A classificação de uma parte não substitui a do documento inteiro."
+  },
+  {
+    "id": "card-port-ortografia-1",
+    "topicId": "port-ortografia",
+    "disciplineId": "port",
+    "question": "Por que “micro-ondas” e “autoescola” têm grafias diferentes?",
+    "answer": "No primeiro caso coincidem as vogais da fronteira. No segundo são diferentes.",
+    "explanation": "A regra geral admite particularidades conforme o prefixo."
+  },
+  {
+    "id": "card-port-coesao-1",
+    "topicId": "port-coesao",
+    "disciplineId": "port",
+    "question": "Qual relação “ainda que” introduz em “ainda que chova, haverá atendimento”?",
+    "answer": "Concessão.",
+    "explanation": "A chuva é um possível obstáculo insuficiente para impedir o atendimento."
+  },
+  {
+    "id": "card-port-morfologia-1",
+    "topicId": "port-morfologia",
+    "disciplineId": "port",
+    "question": "Em “falou baixo”, por que “baixo” fica invariável?",
+    "answer": "Modifica o modo de falar, com valor adverbial.",
+    "explanation": "Em “muros baixos”, qualifica o substantivo e concorda com ele."
+  },
+  {
+    "id": "card-port-morfologia-2",
+    "topicId": "port-morfologia",
+    "disciplineId": "port",
+    "question": "O que “já tinha fechado” indica em “a loja já tinha fechado quando chegamos”?",
+    "answer": "O fechamento ocorreu antes da chegada, ambos no passado.",
+    "explanation": "“Tinha fechado” é forma composta do mais-que-perfeito do indicativo."
+  },
+  {
+    "id": "card-port-sintaxe-1",
+    "topicId": "port-sintaxe",
+    "disciplineId": "port",
+    "question": "Em “aguardamos que a via seja aberta”, o que o teste com “isso” revela?",
+    "answer": "A oração completa o verbo aguardar como objeto direto.",
+    "explanation": "“Aguardamos isso” preserva a estrutura e evidencia a função substantiva."
+  },
+  {
+    "id": "card-port-sintaxe-2",
+    "topicId": "port-sintaxe",
+    "disciplineId": "port",
+    "question": "As vírgulas podem alterar quais moradores são descritos em uma oração adjetiva?",
+    "answer": "Sim. Elas distinguem o comentário explicativo da restrição a determinado grupo.",
+    "explanation": "Compare “os moradores, que chegaram cedo” com “os moradores que chegaram cedo”."
+  },
+  {
+    "id": "card-port-concordancia-1",
+    "topicId": "port-concordancia",
+    "disciplineId": "port",
+    "question": "“Podem haver atrasos” está adequado à norma-padrão?",
+    "answer": "A forma esperada é “pode haver atrasos”.",
+    "explanation": "Haver com sentido de existir transmite a impessoalidade ao auxiliar."
+  },
+  {
+    "id": "card-port-concordancia-2",
+    "topicId": "port-concordancia",
+    "disciplineId": "port",
+    "question": "Por que “voltou à escola” tem crase e “voltou a estudar” não?",
+    "answer": "Escola admite artigo feminino e o verbo estudar não.",
+    "explanation": "Nas duas frases, o primeiro verbo pode introduzir a preposição “a”."
+  },
+  {
+    "id": "card-port-concordancia-3",
+    "topicId": "port-concordancia",
+    "disciplineId": "port",
+    "question": "“Nunca identificou-se” corresponde ao padrão formal esperado?",
+    "answer": "A construção esperada é “nunca se identificou”.",
+    "explanation": "O advérbio negativo antecede o verbo sem pausa e atrai o pronome."
+  },
+  {
+    "id": "card-port-reescrita-1",
+    "topicId": "port-reescrita",
+    "disciplineId": "port",
+    "question": "“Caso chova, o acesso fechará” pode ser reescrito com “porque choveu”?",
+    "answer": "Não. A reescrita transforma hipótese futura em causa passada.",
+    "explanation": "A relação lógica e a referência temporal precisam permanecer."
+  }
+]

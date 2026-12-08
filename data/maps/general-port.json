@@ -1,0 +1,190 @@
+[
+  {
+    "id": "map-port-leitura",
+    "topicId": "port-leitura",
+    "disciplineId": "port",
+    "title": "Interpretação, tipos e gêneros de texto",
+    "branches": [
+      {
+        "label": "Informação explícita e inferência",
+        "items": [
+          "Dado explícito — aparece diretamente na passagem.",
+          "Inferência — conclusão sustentada pela combinação das pistas.",
+          "Extrapolação — conclusão que exige uma informação externa."
+        ]
+      },
+      {
+        "label": "Gêneros textuais e tipos de sequência",
+        "items": [
+          "Relatório — registra e organiza observações.",
+          "Ofício — formaliza uma comunicação institucional.",
+          "Instrução — orienta o leitor a executar uma ação."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-port-ortografia",
+    "topicId": "port-ortografia",
+    "disciplineId": "port",
+    "title": "Ortografia e acentuação",
+    "branches": [
+      {
+        "label": "Pôde",
+        "items": [
+          "pretérito."
+        ]
+      },
+      {
+        "label": "Pode",
+        "items": [
+          "presente."
+        ]
+      },
+      {
+        "label": "Pôr",
+        "items": [
+          "verbo."
+        ]
+      },
+      {
+        "label": "Por",
+        "items": [
+          "preposição."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-port-coesao",
+    "topicId": "port-coesao",
+    "disciplineId": "port",
+    "title": "Coesão textual",
+    "branches": [
+      {
+        "label": "Anáfora",
+        "items": [
+          "retoma elemento já mencionado."
+        ]
+      },
+      {
+        "label": "Catáfora",
+        "items": [
+          "anuncia algo especificado depois."
+        ]
+      },
+      {
+        "label": "Elipse",
+        "items": [
+          "omite termo recuperável no contexto."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-port-morfologia",
+    "topicId": "port-morfologia",
+    "disciplineId": "port",
+    "title": "Classes de palavras e verbos",
+    "branches": [
+      {
+        "label": "Classes de palavras em contexto",
+        "items": [
+          "Classe gramatical — natureza da palavra em uso.",
+          "Função sintática — relação que ela mantém na oração."
+        ]
+      },
+      {
+        "label": "Tempos, modos e vozes verbais",
+        "items": [
+          "Voz ativa — sujeito geralmente pratica a ação.",
+          "Passiva analítica — sujeito recebe a ação, com auxiliar e particípio.",
+          "Reflexiva — o sujeito pratica e recebe a ação."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-port-sintaxe",
+    "topicId": "port-sintaxe",
+    "disciplineId": "port",
+    "title": "Coordenação, subordinação e pontuação",
+    "branches": [
+      {
+        "label": "Termos da oração, coordenação e subordinação",
+        "items": [
+          "Coordenação — mesma posição sintática.",
+          "Subordinada substantiva — função típica de substantivo.",
+          "Adjetiva — modifica um nome.",
+          "Adverbial — acrescenta circunstância."
+        ]
+      },
+      {
+        "label": "Pontuação e efeitos de sentido",
+        "items": [
+          "Vocativo — chamamento.",
+          "Aposto explicativo — esclarece a identidade de um termo.",
+          "Restrição — seleciona parte de um grupo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-port-concordancia",
+    "topicId": "port-concordancia",
+    "disciplineId": "port",
+    "title": "Concordância, regência, crase e colocação pronominal",
+    "branches": [
+      {
+        "label": "Concordância verbal e nominal",
+        "items": [
+          "Vende-se material — material é sujeito singular.",
+          "Vendem-se materiais — materiais é sujeito plural.",
+          "Precisa-se de materiais — o verbo com preposição permanece no singular."
+        ]
+      },
+      {
+        "label": "Regência e crase",
+        "items": [
+          "Assistir ao evento — presenciar.",
+          "Assistir o paciente — prestar assistência, regência transitiva direta admitida.",
+          "Obedecer à ordem — verbo com preposição e nome com artigo."
+        ]
+      },
+      {
+        "label": "Pronomes átonos e colocação pronominal",
+        "items": [
+          "Próclise — não se identificou.",
+          "Ênclise — identifique-se.",
+          "Mesóclise — identificar-se-á."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-port-reescrita",
+    "topicId": "port-reescrita",
+    "disciplineId": "port",
+    "title": "Significação e reescrita",
+    "branches": [
+      {
+        "label": "Paráfrase",
+        "items": [
+          "reorganiza uma informação preservada."
+        ]
+      },
+      {
+        "label": "Resumo",
+        "items": [
+          "seleciona informações principais."
+        ]
+      },
+      {
+        "label": "Citação",
+        "items": [
+          "reproduz palavras atribuídas à fonte."
+        ]
+      }
+    ]
+  }
+]

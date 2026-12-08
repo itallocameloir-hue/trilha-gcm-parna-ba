@@ -1,0 +1,406 @@
+[
+  {
+    "id": "lesson-port-leitura",
+    "topicId": "port-leitura",
+    "disciplineId": "port",
+    "title": "Interpretação, tipos e gêneros de texto",
+    "intro": "Uma testemunha afirma que a praça estava sem iluminação quando chegou. O registro comprova o que ela relatou. Para atribuir uma causa à falha ou determinar quando começou, seria necessário outro dado. Em prova, a diferença entre o que está escrito e o que apenas parece provável decide muitas questões.",
+    "sections": [
+      {
+        "title": "Evidência no texto",
+        "text": "Comece pelo verbo do comando. Localizar pede recuperar um dado. Inferir exige combinar pistas. Identificar a finalidade exige reconhecer a ação que o autor pretende realizar junto ao leitor. Um detalhe pode ser verdadeiro sem resumir a ideia central. Para encontrar o tema, procure o elemento retomado em mais de uma passagem."
+      },
+      {
+        "title": "Limite da leitura",
+        "text": "Marque quem enuncia, quando e com que grau de certeza. “Segundo a equipe” atribui a informação. “Possivelmente” indica hipótese. “Todos” muda o alcance de “alguns”. Uma alternativa que apaga a origem do relato, transforma possibilidade em certeza ou inclui uma causa sem pista altera o sentido."
+      },
+      {
+        "title": "Gêneros textuais e tipos de sequência",
+        "text": "Um relatório pode narrar uma sequência de fatos e descrever o local no mesmo documento. Gênero é a forma de comunicação ligada a uma atividade social, com destinatário, objetivo e convenções reconhecíveis. Tipo textual descreve como um trecho organiza a linguagem."
+      },
+      {
+        "title": "Reconhecer o gênero",
+        "text": "Um ofício comunica formalmente um assunto entre órgãos ou a um destinatário externo. Uma comunicação interna articula setores. Um relatório reúne observações, procedimentos e resultados. Um boletim ou registro de ocorrência documenta fatos e relatos, com circunstâncias relevantes e atribuição das informações."
+      },
+      {
+        "title": "Identificar a sequência",
+        "text": "Narrar organiza acontecimentos no tempo. Descrever apresenta características. Explicar torna compreensível um funcionamento. Argumentar sustenta uma posição com razões. Instruir orienta uma ação. O tipo predominante atende ao objetivo do trecho e pode mudar entre os parágrafos."
+      }
+    ],
+    "example": "“Às 19h, o portão continuava fechado. A abertura estava prevista para as 18h.” Pode-se inferir atraso em relação à previsão. O texto permite identificar o estado do portão naquele horário, mas deixa em aberto o motivo e a hora em que ele abriu.\n\n“Às 14h a equipe chegou à escola. A grade lateral estava empenada. Solicitamos vistoria.” A chegada é narrativa, a característica da grade é descritiva e o pedido expressa a finalidade prática da comunicação.",
+    "comparison": [
+      {
+        "label": "Dado explícito",
+        "text": "aparece diretamente na passagem."
+      },
+      {
+        "label": "Inferência",
+        "text": "conclusão sustentada pela combinação das pistas."
+      },
+      {
+        "label": "Extrapolação",
+        "text": "conclusão que exige uma informação externa."
+      },
+      {
+        "label": "Relatório",
+        "text": "registra e organiza observações."
+      },
+      {
+        "label": "Ofício",
+        "text": "formaliza uma comunicação institucional."
+      },
+      {
+        "label": "Instrução",
+        "text": "orienta o leitor a executar uma ação."
+      }
+    ],
+    "attention": "A expressão “só então” situa um fato em relação a outro. Não permite, sozinha, dizer que um causou o outro.\n\nUm texto formal pode incluir a fala de uma testemunha. Ao parafraseá-la, mantenha explícita a autoria do relato.",
+    "summary": "Observe tema, finalidade, fonte da afirmação e alcance das palavras antes de aceitar uma conclusão.\n\nPara identificar gênero, observe a situação de uso. Para identificar tipo, examine a organização do trecho.",
+    "sources": [
+      {
+        "title": "Presidência da República — Manual de Redação",
+        "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html"
+      }
+    ]
+  },
+  {
+    "id": "lesson-port-ortografia",
+    "topicId": "port-ortografia",
+    "disciplineId": "port",
+    "title": "Ortografia e acentuação",
+    "intro": "A grafia oficial combina regularidades e formas convencionadas. Para decidir a acentuação, pronuncie a palavra, encontre a sílaba tônica e observe sua terminação. A letra usada para um som e o uso do hífen exigem análise própria.",
+    "sections": [
+      {
+        "title": "Acentos",
+        "text": "Todas as proparoxítonas recebem acento, como “público”. Oxítonas terminadas em a, e, o, em e ens, com as flexões pertinentes, recebem acento, como “café” e “parabéns”. Nas paroxítonas, compare “fácil” com “casa”. O hiato pode justificar acento em i ou u tônicos, como “saída”, sob condições específicas. Ditongos abertos em paroxítonas como “ideia” perderam o acento."
+      },
+      {
+        "title": "Formação e grafia",
+        "text": "Prefixos terminados na mesma vogal que inicia o segundo elemento geralmente pedem hífen, como “micro-ondas”. Com vogais diferentes ocorre junção, como “autoescola”. Antes de r ou s, em formações como “antirracismo”, duplica-se a consoante. Há prefixos e palavras com regras especiais. Uma consulta ao vocabulário ortográfico resolve palavras sem regra produtiva."
+      }
+    ],
+    "example": "“Sessão” nomeia uma reunião ou período de atividade, “seção” uma divisão e “cessão” o ato de ceder. Em “a cessão do espaço foi aprovada na sessão”, o contexto determina a escrita das duas palavras.",
+    "comparison": [
+      {
+        "label": "Pôde",
+        "text": "pretérito."
+      },
+      {
+        "label": "Pode",
+        "text": "presente."
+      },
+      {
+        "label": "Pôr",
+        "text": "verbo."
+      },
+      {
+        "label": "Por",
+        "text": "preposição."
+      }
+    ],
+    "attention": "“Ele tem” e “eles têm” mantêm distinção gráfica. O fim de alguns acentos diferenciais não eliminou todos eles.",
+    "summary": "Separe a decisão em três perguntas: qual é a palavra pretendida, onde recai a tonicidade e como ela foi formada?",
+    "sources": [
+      {
+        "title": "Acordo Ortográfico da Língua Portuguesa — Decreto nº 6.583/2008",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-port-coesao",
+    "topicId": "port-coesao",
+    "disciplineId": "port",
+    "title": "Coesão textual",
+    "intro": "Um leitor acompanha um texto quando entende de quem se fala, quais fatos se relacionam e o que cada frase acrescenta. A coesão constrói ligações visíveis na linguagem. A coerência depende da compatibilidade entre as ideias e do contexto.",
+    "sections": [
+      {
+        "title": "Retomar sem perder o referente",
+        "text": "Um pronome pode retomar um nome anterior. Um termo mais abrangente pode retomar um específico, como “ambulância” e “veículo”. A repetição de uma palavra técnica pode ser necessária para manter precisão. Evite trocar o nome por um pronome quando há dois antecedentes igualmente plausíveis."
+      },
+      {
+        "title": "Escolher a relação",
+        "text": "“Porque” pode apresentar causa ou explicação, “portanto” introduz conclusão, “embora” sinaliza concessão, “se” condição e “em seguida” sucessão temporal. Identifique primeiro a relação entre as ideias e só então teste o conector. Duas frases podem estar unidas por conjunção e continuar contraditórias."
+      }
+    ],
+    "example": "“O acesso foi liberado, embora o reparo ainda não tivesse terminado.” A conclusão do reparo seria uma expectativa para a liberação. “Porque” inverteria o papel do segundo fato, passando a apresentá-lo como justificativa.",
+    "comparison": [
+      {
+        "label": "Anáfora",
+        "text": "retoma elemento já mencionado."
+      },
+      {
+        "label": "Catáfora",
+        "text": "anuncia algo especificado depois."
+      },
+      {
+        "label": "Elipse",
+        "text": "omite termo recuperável no contexto."
+      }
+    ],
+    "attention": "Em “a servidora avisou a moradora de que sua bolsa fora achada”, a posse é ambígua. Escreva “a bolsa da moradora” quando for esse o fato.",
+    "summary": "Retome referentes claros, confira a relação semântica dos conectores e mantenha a progressão das informações.",
+    "sources": [
+      {
+        "title": "Presidência da República — Manual de Redação",
+        "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html"
+      }
+    ]
+  },
+  {
+    "id": "lesson-port-morfologia",
+    "topicId": "port-morfologia",
+    "disciplineId": "port",
+    "title": "Classes de palavras e verbos",
+    "intro": "Em “os guardas fazem a guarda do prédio”, a palavra guarda nomeia ora pessoas, ora a atividade de vigilância. A classificação depende do uso. Comece perguntando o que a palavra acompanha, modifica, nomeia ou liga.",
+    "sections": [
+      {
+        "title": "Nomes e determinantes",
+        "text": "Substantivo nomeia seres, ações ou ideias. Adjetivo caracteriza o nome. Artigo define ou indefine um substantivo. Numeral indica quantidade ou ordem. Pronome representa ou acompanha um nome e pode indicar posse, pessoa ou referência. Em “os três novos agentes”, os três primeiros termos determinam ou qualificam “agentes”."
+      },
+      {
+        "title": "Verbos, modificadores e ligações",
+        "text": "Verbo organiza a oração e expressa ação, estado ou fenômeno. Advérbio modifica verbo, adjetivo ou outro advérbio e pode indicar intensidade, tempo ou modo. Preposição liga termos por dependência. Conjunção liga termos ou orações. Interjeição expressa uma reação, geralmente sem integrar a estrutura sintática de outra oração."
+      },
+      {
+        "title": "Tempos, modos e vozes verbais",
+        "text": "O verbo situa fatos no tempo e revela como o enunciador os apresenta. Em um registro, trocar “viu” por “teria visto” altera a certeza atribuída à observação. Tempo, modo e voz respondem a perguntas diferentes."
+      },
+      {
+        "title": "Tempo e aspecto",
+        "text": "O pretérito perfeito apresenta o fato como concluído (“a equipe registrou”). O imperfeito oferece pano de fundo, duração ou hábito (“a equipe registrava”). O mais-que-perfeito indica anterioridade a outro fato passado, como em “já havia saído quando o portão fechou”. O futuro do pretérito admite consequência condicionada ou informação apresentada com reserva, a depender do contexto."
+      },
+      {
+        "title": "Modo e relação entre orações",
+        "text": "Indicativo apresenta o fato como afirmado. Subjuntivo expressa, entre outros valores, hipótese ou condição. Imperativo formula ordem, conselho ou pedido. Em “se ele vier, registraremos o fato”, há futuro do subjuntivo e futuro do presente. Em “se ele viesse, registraríamos”, o imperfeito do subjuntivo combina com futuro do pretérito."
+      }
+    ],
+    "example": "Em “os pedidos chegaram cedo”, “cedo” modifica o verbo. Em “o agente atento registrou o fato”, “atento” qualifica o nome. Em “o agente estava atento”, a classe permanece adjetivo e a função passa a predicativo.\n\n“A equipe isolou a passagem” e “a passagem foi isolada pela equipe” descrevem a mesma ação no passado. A segunda frase põe em destaque quem recebeu a ação. “A passagem será isolada” muda o tempo e já não descreve o fato concluído.",
+    "comparison": [
+      {
+        "label": "Classe gramatical",
+        "text": "natureza da palavra em uso."
+      },
+      {
+        "label": "Função sintática",
+        "text": "relação que ela mantém na oração."
+      },
+      {
+        "label": "Voz ativa",
+        "text": "sujeito geralmente pratica a ação."
+      },
+      {
+        "label": "Passiva analítica",
+        "text": "sujeito recebe a ação, com auxiliar e particípio."
+      },
+      {
+        "label": "Reflexiva",
+        "text": "o sujeito pratica e recebe a ação."
+      }
+    ],
+    "attention": "“Bastante” varia quando determina substantivo com sentido de muitos (“bastantes motivos”). Fica invariável ao intensificar um adjetivo (“motivos bastante claros”).\n\nNa norma-padrão, com “se” condicional, escreva “se eu vir o aviso” (ver) e “se eu vier amanhã” (vir).",
+    "summary": "Localize primeiro o núcleo e observe a relação que as demais palavras estabelecem com ele.\n\nVerifique quem age, quando a ação ocorre, se está concluída e com que grau de certeza foi apresentada.",
+    "sources": [
+      {
+        "title": "Presidência da República — Manual de Redação",
+        "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html"
+      }
+    ]
+  },
+  {
+    "id": "lesson-port-sintaxe",
+    "topicId": "port-sintaxe",
+    "disciplineId": "port",
+    "title": "Coordenação, subordinação e pontuação",
+    "intro": "Para analisar um período, encontre os verbos e suas locuções. “Deve comparecer” funciona como um único núcleo verbal. Uma oração pode desempenhar a função de um substantivo, qualificar um nome ou acrescentar uma circunstância a outra.",
+    "sections": [
+      {
+        "title": "Do núcleo aos complementos",
+        "text": "Em “a fiscal entregou o aviso ao morador”, “a fiscal” é sujeito, “o aviso” é objeto direto e “ao morador” é indireto. Um adjunto como “pela manhã” acrescenta circunstância. O predicativo atribui estado ou característica. Na inversão “chegaram os relatórios”, o sujeito continua sendo “os relatórios”."
+      },
+      {
+        "title": "Relações no período",
+        "text": "Orações coordenadas são sintaticamente independentes e podem somar, opor, alternar, concluir ou explicar. Na subordinação, uma oração desempenha função em relação a outra. “É preciso que todos assinem” tem oração substantiva subjetiva. “O cadastro que venceu foi revisto” contém oração adjetiva restritiva. “Quando abriu, a fila andou” traz subordinada adverbial temporal."
+      },
+      {
+        "title": "Pontuação e efeitos de sentido",
+        "text": "A pontuação indica limites entre unidades de sentido. Em “servidores, confiram o aviso”, a vírgula isola o vocativo. Em “os servidores conferiram o aviso”, o sujeito se liga diretamente ao verbo."
+      },
+      {
+        "title": "Delimitar e destacar",
+        "text": "Use vírgulas para intercalações, enumerações, explicações e deslocamentos em contextos pertinentes. Não separe sujeito e verbo ou verbo e complemento por mera pausa respiratória. Os dois-pontos podem anunciar esclarecimento, lista ou citação. O ponto e vírgula separa partes complexas de uma enumeração ou orações relacionadas que já contêm vírgulas."
+      },
+      {
+        "title": "Restringir ou explicar",
+        "text": "“Os portões que estavam danificados foram trocados” seleciona um subconjunto. “Os portões, que estavam danificados, foram trocados” apresenta o dano como explicação sobre o conjunto referido. A pontuação muda a extensão do grupo afetado e pode alterar a resposta de interpretação."
+      }
+    ],
+    "example": "Em “os setores revisaram e aprovaram o texto”, a conjunção coordena ações. Já em “os setores informaram que aprovaram o texto”, a segunda oração completa o verbo informar e admite substituição por “isso”.\n\nEm “a servidora, depois da vistoria, enviou o relatório”, as duas vírgulas delimitam a intercalação. Retire a expressão inteira e leia “a servidora enviou o relatório”. Falta de uma das vírgulas pode deixar um corte indevido.",
+    "comparison": [
+      {
+        "label": "Coordenação",
+        "text": "mesma posição sintática."
+      },
+      {
+        "label": "Subordinada substantiva",
+        "text": "função típica de substantivo."
+      },
+      {
+        "label": "Adjetiva",
+        "text": "modifica um nome."
+      },
+      {
+        "label": "Adverbial",
+        "text": "acrescenta circunstância."
+      },
+      {
+        "label": "Vocativo",
+        "text": "chamamento."
+      },
+      {
+        "label": "Aposto explicativo",
+        "text": "esclarece a identidade de um termo."
+      },
+      {
+        "label": "Restrição",
+        "text": "seleciona parte de um grupo."
+      }
+    ],
+    "attention": "Um mesmo “que” pode ser conjunção integrante (“disse que saiu”) ou pronome relativo (“o agente que saiu”). No segundo caso há antecedente e função dentro da oração.\n\nEm “vamos atender, pessoal”, a vírgula marca chamamento. Em “vamos atender pessoal do setor”, “pessoal” integra o complemento.",
+    "summary": "Localize os núcleos verbais, identifique a função dos grupos e teste a dependência antes de classificar.\n\nIdentifique os termos que se ligam diretamente e só então decida se há um segmento intercalado, deslocado ou explicativo.",
+    "sources": [
+      {
+        "title": "Presidência da República — Manual de Redação",
+        "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html"
+      }
+    ]
+  },
+  {
+    "id": "lesson-port-concordancia",
+    "topicId": "port-concordancia",
+    "disciplineId": "port",
+    "title": "Concordância, regência, crase e colocação pronominal",
+    "intro": "Na concordância, a forma de uma palavra responde às características de outra. O verbo geralmente concorda com o núcleo do sujeito. Adjetivos, artigos e outros determinantes acompanham o nome em número e, quando pertinente, gênero.",
+    "sections": [
+      {
+        "title": "Localizar o controlador",
+        "text": "Em “a lista de ocorrências chegou”, o núcleo é “lista”. A expressão entre o nome e o verbo não comanda a concordância. Em “chegaram a ficha e o envelope”, há sujeito composto e o plural é apropriado. A posição posterior do sujeito pode admitir variações previstas pela gramática."
+      },
+      {
+        "title": "Estruturas impessoais",
+        "text": "Haver no sentido de existir e fazer com indicação de tempo decorrido permanecem no singular. Essa impessoalidade alcança o auxiliar (“deve haver pedidos”). O verbo existir tem sujeito e concorda com ele (“devem existir pedidos”). Em passiva sintética, “registraram-se ocorrências” equivale a “ocorrências foram registradas”."
+      },
+      {
+        "title": "Regência e crase",
+        "text": "Regência é a relação pela qual uma palavra pede complemento com ou sem preposição. Antes de decidir sobre o acento grave, é preciso descobrir se o termo anterior exige “a” e se o seguinte admite artigo feminino ou começa por um demonstrativo compatível."
+      },
+      {
+        "title": "Investigar os dois lados",
+        "text": "Quem obedece, obedece a algo. Com “a norma”, obtém-se “obedece à norma”. Quem respeita, respeita algo. Em “respeita a norma” há somente artigo. Um nome também pode exigir preposição, como “favorável à proposta”. A troca por nome masculino ajuda quando o determinante se mantém: favorável ao acordo."
+      },
+      {
+        "title": "Casos frequentes",
+        "text": "Locuções femininas consagradas como “à tarde” e “às pressas” levam acento grave. Diante de verbo, ocorre apenas preposição em “começou a trabalhar”. Em “referiu-se àquela reunião”, “a” se une ao início de “aquela”. Em “o posto a que fui”, o relativo “que” por si só não oferece artigo para a fusão."
+      },
+      {
+        "title": "Pronomes átonos e colocação pronominal",
+        "text": "Pronomes átonos retomam participantes sem acento tônico próprio. Para escolher entre “o” e “lhe”, descubra a função do termo substituído. Para posicionar o pronome, observe o ambiente sintático e o registro formal pedido."
+      },
+      {
+        "title": "Função e posição",
+        "text": "Em “vi o servidor”, a retomada formal é “vi-o”. Em “entreguei o ofício ao servidor”, o destinatário pode ser retomado em “entreguei-lhe o ofício”. Próclise vem antes do verbo, ênclise depois e mesóclise no interior de certas formas de futuro. A mesóclise é característica de registro formal e cede lugar à próclise quando há elemento atrativo."
+      },
+      {
+        "title": "Palavras que atraem",
+        "text": "Uma negação ligada ao verbo favorece ou exige próclise no padrão formal (“não o enviamos”). Pronomes relativos e conjunções subordinativas também podem atrair (“quando se apresentou”). No início absoluto de uma frase, o padrão formal prefere “apresente-se”. A conversa espontânea no Brasil admite usos diferentes."
+      }
+    ],
+    "example": "“Havia duas salas disponíveis”. “Havia” é impessoal. “Disponíveis” concorda com “salas”. Trocando haver por existir, obtém-se “existiam duas salas disponíveis”.\n\n“A equipe informou a alteração à diretora.” O conteúdo informado é complemento direto e a destinatária recebe a preposição. Também é possível “informou a diretora da alteração”, mudando a estrutura dos complementos.\n\nPara tornar formal “me avisaram que o portão abriu”, escreva “avisaram-me de que o portão abriu” ou “a equipe me avisou de que o portão abriu”. Confira tanto a posição do pronome quanto a regência de avisar.",
+    "comparison": [
+      {
+        "label": "Vende-se material",
+        "text": "material é sujeito singular."
+      },
+      {
+        "label": "Vendem-se materiais",
+        "text": "materiais é sujeito plural."
+      },
+      {
+        "label": "Precisa-se de materiais",
+        "text": "o verbo com preposição permanece no singular."
+      },
+      {
+        "label": "Assistir ao evento",
+        "text": "presenciar."
+      },
+      {
+        "label": "Assistir o paciente",
+        "text": "prestar assistência, regência transitiva direta admitida."
+      },
+      {
+        "label": "Obedecer à ordem",
+        "text": "verbo com preposição e nome com artigo."
+      },
+      {
+        "label": "Próclise",
+        "text": "não se identificou."
+      },
+      {
+        "label": "Ênclise",
+        "text": "identifique-se."
+      },
+      {
+        "label": "Mesóclise",
+        "text": "identificar-se-á."
+      }
+    ],
+    "attention": "“Anexas seguem as fichas” admite flexão do adjetivo. A locução “em anexo” permanece invariável.\n\nUma palavra feminina não basta para justificar a crase. Observe o artigo no contexto: “a partir de” contém o verbo partir.\n\nApós formas terminadas em r, s ou z, “o/a” pode surgir como “lo/la”, com supressão da consoante, como em “registrá-lo”.",
+    "summary": "Descubra o núcleo responsável pela flexão e verifique se o verbo é pessoal, impessoal ou está em passiva com “se”.\n\nLocalize o termo regente, identifique a preposição e verifique o determinante seguinte.\n\nA escolha do pronome depende da função do complemento. Sua posição depende da construção e do padrão solicitado.",
+    "sources": [
+      {
+        "title": "Presidência da República — Manual de Redação",
+        "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html"
+      }
+    ]
+  },
+  {
+    "id": "lesson-port-reescrita",
+    "topicId": "port-reescrita",
+    "disciplineId": "port",
+    "title": "Significação e reescrita",
+    "intro": "Reescrever exige controlar tanto a correção gramatical quanto a informação conservada. Um termo pode ser sinônimo em uma frase e deixar de sê-lo em outra. “Banco” indica instituição ou assento conforme os demais elementos do texto.",
+    "sections": [
+      {
+        "title": "Significado e alcance",
+        "text": "O significado literal corresponde ao uso direto da palavra. O figurado depende de deslocamento, como em “uma onda de pedidos”. Antônimos estabelecem oposição em algum aspecto. Na equivalência entre frases, confira negação, quantidade, tempo, agente, condição e relação lógica. “Deve” e “pode” exprimem graus diferentes de obrigação ou possibilidade."
+      },
+      {
+        "title": "Mudanças de estrutura e registro",
+        "text": "Ao passar da ativa para a passiva, preserve agente, paciente, tempo e modalidade. Na troca de ordem, observe a área alcançada por “só” e “até”. Na passagem de relato oral a documento formal, elimine gírias e ambiguidades sem transformar avaliação pessoal em fato observado."
+      }
+    ],
+    "example": "“Só a recepção confirmou a vistoria” identifica um único setor que confirmou. “A recepção só confirmou a vistoria” pode limitar a ação executada ou seu objeto, conforme o contexto. Mover uma palavra curta pode mudar a resposta.",
+    "comparison": [
+      {
+        "label": "Paráfrase",
+        "text": "reorganiza uma informação preservada."
+      },
+      {
+        "label": "Resumo",
+        "text": "seleciona informações principais."
+      },
+      {
+        "label": "Citação",
+        "text": "reproduz palavras atribuídas à fonte."
+      }
+    ],
+    "attention": "“Nem todos chegaram” admite que alguns chegaram. “Ninguém chegou” exclui todas as chegadas.",
+    "summary": "Compare as condições em que cada frase seria verdadeira e verifique se a formalidade combina com quem escreve e com quem lê.",
+    "sources": [
+      {
+        "title": "Presidência da República — Manual de Redação",
+        "url": "https://www4.planalto.gov.br/centrodeestudos/pages/assuntos/manual-de-redacao-da-presidencia-da-republica.html"
+      }
+    ]
+  }
+]

@@ -1,0 +1,459 @@
+{
+  "version": 2,
+  "checked": "2026-12-05",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/2f965454-7ae4-4db9-9a9d-c937e0281f1d.pdf",
+  "exam": {
+    "questionCount": 60,
+    "alternatives": 5,
+    "durationMinutes": 240,
+    "maxScore": 100,
+    "minimumScore": 60,
+    "minimumByGroup": null,
+    "annulledFullCredit": true,
+    "sections": "3.1.3, 3.1.4, 3.2.5 e 3.3.1.5",
+    "edition": "02/12/2026"
+  },
+  "disciplines": [
+    {
+      "id": "port",
+      "title": "Língua Portuguesa",
+      "group": "geral",
+      "count": 10,
+      "weight": 1.5,
+      "topics": [
+        {
+          "id": "port-leitura",
+          "title": "Interpretação, tipos e gêneros de texto",
+          "scope": "Inferência, sentido global, relatórios, ofícios, comunicações e registros de ocorrência"
+        },
+        {
+          "id": "port-ortografia",
+          "title": "Ortografia e acentuação",
+          "scope": "Emprego das letras, acentuação e hífen"
+        },
+        {
+          "id": "port-coesao",
+          "title": "Coesão textual",
+          "scope": "Referência, substituição, repetição, conectores e sequência"
+        },
+        {
+          "id": "port-morfologia",
+          "title": "Classes de palavras e verbos",
+          "scope": "Valor contextual das classes, tempos e modos"
+        },
+        {
+          "id": "port-sintaxe",
+          "title": "Coordenação, subordinação e pontuação",
+          "scope": "Termos e orações, relações sintáticas e efeito dos sinais"
+        },
+        {
+          "id": "port-concordancia",
+          "title": "Concordância, regência, crase e colocação pronominal",
+          "scope": "Concordância verbal e nominal, regência verbal e nominal, emprego de pronomes átonos"
+        },
+        {
+          "id": "port-reescrita",
+          "title": "Significação e reescrita",
+          "scope": "Substituição lexical, reorganização de períodos, equivalência de sentido e níveis de formalidade"
+        }
+      ],
+      "resources": {
+        "questions": 98,
+        "lessons": 7,
+        "maps": 7,
+        "cards": 13
+      }
+    },
+    {
+      "id": "rlm",
+      "title": "Raciocínio Lógico e Matemático",
+      "group": "geral",
+      "count": 5,
+      "weight": 1,
+      "topics": [
+        {
+          "id": "rlm-proposicoes",
+          "title": "Proposições e tabelas-verdade",
+          "scope": "Conectivos, equivalências, negações, tautologia, contradição e contingência"
+        },
+        {
+          "id": "rlm-argumentos",
+          "title": "Argumentação, diagramas e sequências",
+          "scope": "Validade, diagramas lógicos e padrões numéricos, alfabéticos e figurais"
+        },
+        {
+          "id": "rlm-numeros",
+          "title": "Operações e divisibilidade",
+          "scope": "Reais, potências, radicais, expressões, múltiplos, divisores, MMC e MDC"
+        },
+        {
+          "id": "rlm-equacoes",
+          "title": "Equações e inequações",
+          "scope": "Primeiro e segundo graus e problemas"
+        },
+        {
+          "id": "rlm-proporcoes",
+          "title": "Proporcionalidade e porcentagem",
+          "scope": "Razão, proporção, divisão direta e inversa, média, regras de três simples e composta"
+        },
+        {
+          "id": "rlm-contagem",
+          "title": "Contagem e probabilidade",
+          "scope": "Princípios de contagem, arranjos, permutações, combinações e problemas"
+        }
+      ],
+      "resources": {
+        "questions": 140,
+        "lessons": 6,
+        "maps": 6,
+        "cards": 12
+      }
+    },
+    {
+      "id": "tic",
+      "title": "Conhecimentos de Tecnologia da Informação e Comunicação",
+      "group": "geral",
+      "count": 5,
+      "weight": 1,
+      "topics": [
+        {
+          "id": "tic-computador",
+          "title": "Computador, sistema operacional e arquivos",
+          "scope": "Hardware, software, periféricos, organização de arquivos, pastas e programas"
+        },
+        {
+          "id": "tic-escritorio",
+          "title": "Editores, planilhas e apresentações",
+          "scope": "Operações, recursos e conceitos em suítes livres e proprietárias"
+        },
+        {
+          "id": "tic-redes",
+          "title": "Redes, internet e correio eletrônico",
+          "scope": "LAN, MAN, WAN, comunicação, meios físicos e sem fio, modem, switch, roteador, AP, intranet, busca e navegação"
+        },
+        {
+          "id": "tic-nuvem",
+          "title": "Armazenamento, compartilhamento e backup",
+          "scope": "Serviços em nuvem, sincronização e cópias de segurança"
+        },
+        {
+          "id": "tic-seguranca",
+          "title": "Segurança da informação e fraudes",
+          "scope": "Confidencialidade, integridade, disponibilidade, acesso, senhas, malware, phishing, golpes em mensagens e pagamentos, orientação à vítima"
+        },
+        {
+          "id": "tic-ia",
+          "title": "Inteligência artificial e registros de ocorrência",
+          "scope": "Aprendizado de máquina, IA generativa, comandos, limites, erro e viés, videomonitoramento e manuseio de registros e imagens"
+        }
+      ],
+      "resources": {
+        "questions": 82
+      }
+    },
+    {
+      "id": "regional",
+      "title": "Conhecimentos Regionais de Parnaíba",
+      "group": "geral",
+      "count": 5,
+      "weight": 1,
+      "topics": [
+        {
+          "id": "regional-historia",
+          "title": "Povoamento e formação histórica",
+          "scope": "Origem, evolução política e administrativa de Parnaíba"
+        },
+        {
+          "id": "regional-territorio",
+          "title": "Território, população e ambiente",
+          "scope": "Localização, limites, relevo, clima, hidrografia do rio e delta, vegetação, divisão territorial e população"
+        },
+        {
+          "id": "regional-cultura",
+          "title": "Cultura e patrimônio",
+          "scope": "Festas, personalidades e patrimônio histórico, artístico e arquitetônico"
+        },
+        {
+          "id": "regional-organizacao",
+          "title": "Organização municipal e símbolos",
+          "scope": "Estrutura política e administrativa e símbolos oficiais"
+        },
+        {
+          "id": "regional-economia",
+          "title": "Economia de Parnaíba",
+          "scope": "Comércio, serviços, turismo, agropecuária e extrativismo"
+        }
+      ],
+      "resources": {}
+    },
+    {
+      "id": "municipal",
+      "title": "Legislação Municipal",
+      "group": "geral",
+      "count": 5,
+      "weight": 1,
+      "topics": [
+        {
+          "id": "municipal-organica",
+          "title": "Lei Orgânica de Parnaíba",
+          "scope": "Competências, poderes e composição, administração e servidores municipais"
+        },
+        {
+          "id": "municipal-criacao",
+          "title": "Criação e atribuições da Guarda Civil",
+          "scope": "Lei 1.989/2003, organização e alteração do art. 2º, § 1º pela Lei 2.128/2005"
+        },
+        {
+          "id": "municipal-jornada",
+          "title": "Regime de trabalho e escalas",
+          "scope": "Lei 1.989/2003, arts. 28 a 31"
+        },
+        {
+          "id": "municipal-estrutura",
+          "title": "Estrutura da Guarda e ingresso",
+          "scope": "LC 023/2013 e 010/2017, com LC 014/2017, 020/2018, 053/2021 e 096/2025"
+        },
+        {
+          "id": "municipal-estatuto",
+          "title": "Estatuto dos servidores de Parnaíba",
+          "scope": "Lei 1.366/1992: deveres, proibições, responsabilidades e regime disciplinar"
+        }
+      ],
+      "resources": {}
+    },
+    {
+      "id": "transito",
+      "title": "Legislação de Trânsito",
+      "group": "especifico",
+      "count": 10,
+      "weight": 2.5,
+      "topics": [
+        {
+          "id": "transito-snt",
+          "title": "Disposições preliminares e Sistema Nacional de Trânsito",
+          "scope": "CTB arts. 1º a 25: segurança, responsabilidade, órgãos e competências, CETRAN, JARI, municípios e convênios"
+        },
+        {
+          "id": "transito-circulacao",
+          "title": "Circulação, pedestres e educação",
+          "scope": "Conduta, prioridades, não motorizados, cidadania e educação"
+        },
+        {
+          "id": "transito-sinalizacao",
+          "title": "Sinalização e engenharia de tráfego",
+          "scope": "Espécies, hierarquia, operação, fiscalização e policiamento ostensivo"
+        },
+        {
+          "id": "transito-veiculos",
+          "title": "Veículos, documentos e habilitação",
+          "scope": "Classificação, segurança, registro, licenciamento, identificação, requisitos e categorias"
+        },
+        {
+          "id": "transito-infracoes",
+          "title": "Infrações, competência e autuação",
+          "scope": "Responsabilidade, competência municipal, auto e agente designado, art. 280 § 4º"
+        },
+        {
+          "id": "transito-penalidades",
+          "title": "Penalidades, medidas e recursos",
+          "scope": "Aplicação, remoção, retenção, recolhimento, notificação, defesa, JARI e CETRAN"
+        },
+        {
+          "id": "transito-crimes",
+          "title": "Crimes de trânsito",
+          "scope": "CTB arts. 291 a 312-B"
+        }
+      ],
+      "resources": {
+        "questions": 120,
+        "lessons": 7,
+        "maps": 7,
+        "cards": 19
+      }
+    },
+    {
+      "id": "administrativo",
+      "title": "Direito Administrativo",
+      "group": "especifico",
+      "count": 5,
+      "weight": 1.5,
+      "topics": [
+        {
+          "id": "administrativo-organizacao",
+          "title": "Administração, órgãos e agentes",
+          "scope": "Administração direta e indireta, órgãos e espécies de agentes públicos"
+        },
+        {
+          "id": "administrativo-principios",
+          "title": "Princípios administrativos",
+          "scope": "Princípios do art. 37, supremacia, indisponibilidade, razoabilidade, proporcionalidade, motivação e autotutela"
+        },
+        {
+          "id": "administrativo-poderes",
+          "title": "Poderes administrativos e poder de polícia",
+          "scope": "Hierarquia, disciplina, regulamento, polícia, ciclo, limites, discricionariedade, abuso e desvio"
+        },
+        {
+          "id": "administrativo-atos",
+          "title": "Atos administrativos",
+          "scope": "Elementos, atributos, presunção, imperatividade, autoexecutoriedade, vinculação, anulação e revogação"
+        },
+        {
+          "id": "administrativo-servicos",
+          "title": "Serviços e bens públicos",
+          "scope": "Princípios, prestação, delegação e usuários; bens de uso comum, especial e dominicais, afetação, regime e uso por particular"
+        },
+        {
+          "id": "administrativo-responsabilidade",
+          "title": "Responsabilidade civil do Estado",
+          "scope": "CF art. 37 § 6º, excludentes, atenuantes, regresso e atuação dos agentes de segurança"
+        },
+        {
+          "id": "administrativo-guardas",
+          "title": "Estatuto Geral das Guardas Municipais",
+          "scope": "Lei 13.022/2014: princípios, competências, investidura, direitos, vedações, corregedoria e ouvidoria"
+        }
+      ],
+      "resources": {
+        "questions": 120,
+        "lessons": 7,
+        "maps": 7,
+        "cards": 14
+      }
+    },
+    {
+      "id": "constitucional",
+      "title": "Direito Constitucional",
+      "group": "especifico",
+      "count": 5,
+      "weight": 2.5,
+      "topics": [
+        {
+          "id": "constitucional-principios",
+          "title": "Princípios fundamentais e direitos individuais",
+          "scope": "CF arts. 1º a 5º, igualdade, intimidade, domicílio, comunicações, processo e prisão"
+        },
+        {
+          "id": "constitucional-direitos",
+          "title": "Direitos sociais, nacionalidade e direitos políticos",
+          "scope": "CF arts. 6º, 12 a 16"
+        },
+        {
+          "id": "constitucional-remedios",
+          "title": "Remédios constitucionais",
+          "scope": "Habeas corpus, habeas data, mandados de segurança e injunção e ação popular"
+        },
+        {
+          "id": "constitucional-federacao",
+          "title": "Organização do Estado e competências",
+          "scope": "CF arts. 18, 19, 21 a 24, 29 a 31"
+        },
+        {
+          "id": "constitucional-servidores",
+          "title": "Administração pública e servidores",
+          "scope": "CF arts. 37 a 41: concurso, acumulação, estabilidade, direitos e princípios"
+        },
+        {
+          "id": "constitucional-seguranca",
+          "title": "Segurança pública e segurança viária",
+          "scope": "CF art. 144 com ênfase nos §§ 8º e 10"
+        }
+      ],
+      "resources": {
+        "questions": 120
+      }
+    },
+    {
+      "id": "penal",
+      "title": "Direito Penal",
+      "group": "especifico",
+      "count": 5,
+      "weight": 2.5,
+      "topics": [
+        {
+          "id": "penal-teoria",
+          "title": "Lei penal e teoria do crime",
+          "scope": "Aplicação, conduta, resultado, nexo e tipicidade, consumação, tentativa, desistência, arrependimentos e crime impossível"
+        },
+        {
+          "id": "penal-ilicitude",
+          "title": "Ilicitude, culpabilidade e concursos",
+          "scope": "Excludentes, excesso, imputabilidade, menoridade, emoção, paixão, embriaguez, concurso de pessoas e crimes"
+        },
+        {
+          "id": "penal-pessoa",
+          "title": "Crimes contra a pessoa e a liberdade",
+          "scope": "Vida, lesões, perigo e rixa, constrangimento, ameaça, sequestro, cárcere, domicílio, perseguição e violência psicológica"
+        },
+        {
+          "id": "penal-patrimonio",
+          "title": "Patrimônio, dignidade sexual, fé e paz públicas",
+          "scope": "Furto, roubo, extorsão, dano, apropriação, estelionato, receptação; estupro, importunação, assédio e registro íntimo; documentos falsos e falsa identidade; paz pública"
+        },
+        {
+          "id": "penal-administracao",
+          "title": "Crimes contra a Administração Pública",
+          "scope": "Peculato, concussão, corrupção ativa e passiva, prevaricação, violência arbitrária, condescendência, advocacia administrativa, resistência, desobediência e desacato"
+        },
+        {
+          "id": "penal-especial",
+          "title": "Racismo, hediondos, tortura e abuso de autoridade",
+          "scope": "Leis 7.716/1989 e 14.532/2023, 8.072/1990, 9.455/1997 e 13.869/2019; sujeitos, dolo específico, tipos e efeitos"
+        },
+        {
+          "id": "penal-armas-drogas",
+          "title": "Estatuto do Desarmamento e Lei de Drogas",
+          "scope": "Lei 10.826/2003: SINARM, registro, posse, porte, art. 6º, III e IV e §§, arts. 12 a 21; Lei 11.343/2006, arts. 28, 33 a 40"
+        },
+        {
+          "id": "penal-protecao",
+          "title": "Violência doméstica e estatutos de proteção",
+          "scope": "Lei 11.340/2006, formas, medidas, arts. 12-C e 24-A; ECA arts. 103 a 109, 112 a 125 e Título VII; Lei 10.741/2003 arts. 93 a 108; crimes e infrações da Lei 13.146/2015"
+        }
+      ],
+      "resources": {
+        "questions": 120
+      }
+    },
+    {
+      "id": "dh",
+      "title": "Direitos Humanos",
+      "group": "especifico",
+      "count": 5,
+      "weight": 1.5,
+      "topics": [
+        {
+          "id": "dh-fundamentos",
+          "title": "Fundamentos e Declaração Universal",
+          "scope": "Universalidade, indivisibilidade, interdependência, dignidade, igualdade, vida, liberdade, segurança e proibição da tortura e da prisão arbitrária"
+        },
+        {
+          "id": "dh-sistema",
+          "title": "Sistema interamericano e Constituição",
+          "scope": "Convenção Americana, Comissão e Corte, garantias e proteção judicial, CF art. 5º §§ 2º e 3º, atendimento de vítimas sem discriminação"
+        },
+        {
+          "id": "dh-prisoes",
+          "title": "Modalidades de prisão e flagrante",
+          "scope": "Preventiva, temporária, CPP arts. 301 a 310, flagrante preparado e esperado, Súmula 145 do STF, comunicação, auto e nota de culpa"
+        },
+        {
+          "id": "dh-buscas",
+          "title": "Busca pessoal e domiciliar",
+          "scope": "CPP arts. 240 a 250, fundada suspeita e limites constitucionais"
+        },
+        {
+          "id": "dh-custodia",
+          "title": "Controle judicial e direitos sob custódia",
+          "scope": "Presunção de inocência, audiência, relaxamento, liberdade provisória, habeas corpus, informação, silêncio, advogado, identificação, integridade, Regras de Mandela e SV 11"
+        },
+        {
+          "id": "dh-juizados",
+          "title": "Juizados e apreensão de adolescente",
+          "scope": "Lei 9.099/1995 arts. 69 a 76 e ECA arts. 171 a 178"
+        }
+      ],
+      "resources": {}
+    }
+  ]
+}

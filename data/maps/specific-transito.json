@@ -1,0 +1,358 @@
+[
+  {
+    "id": "map-transito-snt",
+    "disciplineId": "transito",
+    "topicId": "transito-snt",
+    "title": "Disposições preliminares e Sistema Nacional de Trânsito",
+    "branches": [
+      {
+        "label": "Uso da via",
+        "items": [
+          "Pessoas, veículos e animais podem participar do trânsito."
+        ]
+      },
+      {
+        "label": "Segurança",
+        "items": [
+          "O planejamento deve priorizar a vida, a saúde e o meio ambiente."
+        ]
+      },
+      {
+        "label": "Normatização",
+        "items": [
+          "O CONTRAN define diretrizes e padrões nacionais."
+        ]
+      },
+      {
+        "label": "Execução",
+        "items": [
+          "O órgão competente implementa serviços e fiscaliza no seu âmbito."
+        ]
+      },
+      {
+        "label": "Recurso",
+        "items": [
+          "O órgão julgador examina a contestação da penalidade."
+        ]
+      },
+      {
+        "label": "JARI",
+        "items": [
+          "Primeiro julgamento de recurso contra a penalidade."
+        ]
+      },
+      {
+        "label": "CETRAN",
+        "items": [
+          "Julgamento subsequente nos casos previstos e outras funções no estado."
+        ]
+      },
+      {
+        "label": "Regra concorrente",
+        "items": [
+          "Mais de um nível executivo pode fiscalizar conforme o CTB."
+        ]
+      },
+      {
+        "label": "Reserva privativa",
+        "items": [
+          "O Código destaca infrações específicas. A delegação depende de convênio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-transito-circulacao",
+    "disciplineId": "transito",
+    "topicId": "transito-circulacao",
+    "title": "Circulação, pedestres e educação",
+    "branches": [
+      {
+        "label": "Preferência",
+        "items": [
+          "Define quem passa primeiro perante os demais fluxos."
+        ]
+      },
+      {
+        "label": "Prudência",
+        "items": [
+          "Exige avaliar pessoas, visibilidade e espaço disponível."
+        ]
+      },
+      {
+        "label": "Pedestre",
+        "items": [
+          "Tem prioridade de proteção e deveres ao atravessar."
+        ]
+      },
+      {
+        "label": "Ciclista montado",
+        "items": [
+          "Conduz veículo e obedece às regras da circulação."
+        ]
+      },
+      {
+        "label": "Ciclista a pé",
+        "items": [
+          "Enquanto empurra a bicicleta, equipara-se ao pedestre."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-transito-sinalizacao",
+    "disciplineId": "transito",
+    "topicId": "transito-sinalizacao",
+    "title": "Sinalização e engenharia de tráfego",
+    "branches": [
+      {
+        "label": "Agente",
+        "items": [
+          "Pode determinar comportamento diverso do sinal existente."
+        ]
+      },
+      {
+        "label": "Semáforo",
+        "items": [
+          "Orienta antes das demais indicações."
+        ]
+      },
+      {
+        "label": "Sinalização local",
+        "items": [
+          "Orienta antes das regras gerais."
+        ]
+      },
+      {
+        "label": "Engenharia",
+        "items": [
+          "Estuda e projeta."
+        ]
+      },
+      {
+        "label": "Operação",
+        "items": [
+          "Coordena o fluxo concreto."
+        ]
+      },
+      {
+        "label": "Fiscalização",
+        "items": [
+          "Verifica cumprimento das regras e documenta infrações."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-transito-veiculos",
+    "disciplineId": "transito",
+    "topicId": "transito-veiculos",
+    "title": "Veículos, documentos e habilitação",
+    "branches": [
+      {
+        "label": "Registro",
+        "items": [
+          "Vincula o veículo a dados e proprietário."
+        ]
+      },
+      {
+        "label": "Licenciamento",
+        "items": [
+          "É a regularização periódica para circulação."
+        ]
+      },
+      {
+        "label": "Segurança",
+        "items": [
+          "Abrange equipamentos e condições de funcionamento."
+        ]
+      },
+      {
+        "label": "Peso bruto total",
+        "items": [
+          "Decisivo na fronteira usual entre B e C."
+        ]
+      },
+      {
+        "label": "Lotação",
+        "items": [
+          "D considera lugares de passageiros, excluído o motorista."
+        ]
+      },
+      {
+        "label": "Combinação",
+        "items": [
+          "A unidade acoplada pode alterar a categoria necessária."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-transito-infracoes",
+    "disciplineId": "transito",
+    "topicId": "transito-infracoes",
+    "title": "Infrações, competência e autuação",
+    "branches": [
+      {
+        "label": "Direção",
+        "items": [
+          "Quem conduzia praticou o comportamento ao volante."
+        ]
+      },
+      {
+        "label": "Regularização",
+        "items": [
+          "O proprietário tem deveres próprios relativos ao veículo."
+        ]
+      },
+      {
+        "label": "Carga",
+        "items": [
+          "Embarcador e transportador têm responsabilidades específicas."
+        ]
+      },
+      {
+        "label": "Autuação",
+        "items": [
+          "Documenta o fato e sua tipificação."
+        ]
+      },
+      {
+        "label": "Julgamento da consistência",
+        "items": [
+          "Verifica se o registro pode seguir para o processo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-transito-penalidades",
+    "disciplineId": "transito",
+    "topicId": "transito-penalidades",
+    "title": "Penalidades, medidas e recursos",
+    "branches": [
+      {
+        "label": "Suspensão",
+        "items": [
+          "Interrompe o direito de dirigir pelo prazo aplicável."
+        ]
+      },
+      {
+        "label": "Cassação",
+        "items": [
+          "Retira o documento ou a permissão nas hipóteses legais."
+        ]
+      },
+      {
+        "label": "Multa",
+        "items": [
+          "Impõe obrigação pecuniária."
+        ]
+      },
+      {
+        "label": "Retenção",
+        "items": [
+          "Busca resolver a irregularidade nos termos do art. 270."
+        ]
+      },
+      {
+        "label": "Remoção",
+        "items": [
+          "Leva a depósito nos termos do art. 271."
+        ]
+      },
+      {
+        "label": "Recolhimento",
+        "items": [
+          "Atinge documentos indicados na lei."
+        ]
+      },
+      {
+        "label": "Autuação",
+        "items": [
+          "Informa a imputação e abre a oportunidade de defesa."
+        ]
+      },
+      {
+        "label": "Penalidade",
+        "items": [
+          "Comunica a sanção imposta e permite recorrer."
+        ]
+      },
+      {
+        "label": "Defesa prévia",
+        "items": [
+          "Discute a autuação antes da penalidade."
+        ]
+      },
+      {
+        "label": "Primeiro recurso",
+        "items": [
+          "Submete a sanção à JARI."
+        ]
+      },
+      {
+        "label": "Segundo recurso",
+        "items": [
+          "Segue ao órgão competente do art. 289."
+        ]
+      },
+      {
+        "label": "Competência",
+        "items": [
+          "Quem pode atuar naquela via e infração?"
+        ]
+      },
+      {
+        "label": "Responsabilidade",
+        "items": [
+          "Quem tinha o dever violado?"
+        ]
+      },
+      {
+        "label": "Procedimento",
+        "items": [
+          "A qual fase pertence a decisão mencionada?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-transito-crimes",
+    "disciplineId": "transito",
+    "topicId": "transito-crimes",
+    "title": "Crimes de trânsito",
+    "branches": [
+      {
+        "label": "Infração",
+        "items": [
+          "Examine o tipo administrativo e a penalidade específica."
+        ]
+      },
+      {
+        "label": "Crime",
+        "items": [
+          "Confira conduta, circunstâncias, resultado quando exigido e provas."
+        ]
+      },
+      {
+        "label": "Art. 309",
+        "items": [
+          "Examinar a direção do veículo e o perigo causado."
+        ]
+      },
+      {
+        "label": "Art. 310",
+        "items": [
+          "Examinar a conduta da pessoa que entrega, permite ou confia a direção."
+        ]
+      },
+      {
+        "label": "Art. 312",
+        "items": [
+          "Verificar alteração artificial e finalidade de enganar."
+        ]
+      }
+    ]
+  }
+]
